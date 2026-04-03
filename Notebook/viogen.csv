@@ -1,0 +1,1001 @@
+victime number,case year,case ID,province,viogen active in province?,name,general,cases in C.A.,cases in province,cases in locality,victim nationality,victim european?,victim west european?,victim spanish?,agressor nationality,agressor european?,agressor west european?,agressor spanish?,victim age,agressor age,relationship,in relationship?,married?,method,total children,children?,total minor children,minor children?,agressor response,previous denunciation,protection order,FN (Denuncia pero no proteccion),proxy had a risk score via had previous denunciation?,predicted outcome,real outcome,viogen active in that year?
+Víctima no 1 / 2003,"2,003",7-I-2003 / Fuengirola (Madrid),Madrid,1,D.Y.V.C.,1,1,1,1,Colombia,0,0,0,Suecia,1,1,0,28,34,Novios,1,0,Arrojada al vacío,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 2 / 2003,"2,003",11-I-2003 / Moià (Barcelona),Barcelona,0,R.M.C.,2,1,1,1,España,1,1,1,España,1,1,1,35,57,Cónyuges,1,1,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 3 / 2003,"2,003",14-I-2003 / Los Realejos (S.C. Tenerife),S.C. Tenerife,1,Z.B.A.,3,1,1,1,España,1,1,1,España,1,1,1,35,53,Compañeros,1,0,Arma blanca,4,1,4,1,Detenido,No,No,0,0,0,1,0
+Víctima no 4 / 2003,"2,003",14-I-2003 / Terrassa (Barcelona),Barcelona,0,M.L.P.,4,2,2,1,España,1,1,1,España,1,1,1,28,33,Cónyuges,1,1,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 5 / 2003,"2,003",19-I-2003 / Adra (Almería),Almería,1,I.R.M.D.,5,2,1,1,España,1,1,1,España,1,1,1,40,51,Cónyuges,1,1,Arma blanca,8,1,2,1,Se entrega,,,0,0,0,1,0
+Víctima no 6 / 2003,"2,003",23-I-2003 / L'Hospitalet (Barcelona),Barcelona,0,S.S.G.,6,3,3,1,España,1,1,1,,0,0,0,31,23,Ex novios,0,0,Arma blanca,,0,,0,Huido,,,0,0,0,1,0
+Víctima no 7 / 2003,"2,003",26-I-2003 / Sto. Domingo de la Calzada (La Rioja),La Rioja,1,C.A.P.,7,1,1,1,España,1,1,1,Marruecos,0,0,0,34,32,Ex compañeros,0,0,Arma blanca,3,1,3,1,Detenido,Sí,,0,1,0,1,0
+Víctima no 8 / 2003,"2,003",28-I-2003 / Pinos Puente (Granada),Granada,1,E.S.T.,8,3,1,1,España,1,1,1,España,1,1,1,80,82,Cónyuges,1,1,Arma de fuego,5,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 9 / 2003,"2,003",2-II-2003 / Logroño (La Rioja),La Rioja,1,M.P.,9,2,2,1,España,1,1,1,España,1,1,1,30,33,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 10 / 2003,"2,003",3-II-2003 / Málaga,Málaga,1,R.N.M.,10,3,2,1,España,1,1,1,España,1,1,1,76,73,Cónyuges,1,1,Ahorcada,4,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 11 / 2003,"2,003",10-II-2003 / Mugardos (A Coruña),A Coruña,1,M.C.R.M.,11,1,1,1,España,1,1,1,España,1,1,1,,,Cónyuges,1,1,Golpes con objeto,11,1,0,0,Detenido,No consta,No consta,0,0,0,1,0
+Víctima no 12 / 2003,"2,003",18-I-2003 / Tarragona,Tarragona,1,G.S.S.,12,4,1,1,España,1,1,1,España,1,1,1,28,32,Ex novios,0,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 13 / 2003,"2,003",4-III-2003 / Madrid,Madrid,1,M.P.F.,13,1,1,1,España,1,1,1,España,1,1,1,71,73,Cónyuges,1,1,Arma blanca,4,1,0,0,Se entrega,No consta,No consta,0,0,0,1,0
+Víctima no 14 / 2003,"2,003",15-III-2003 / Linares (Jaén),Jaén,1,E.M.B.,14,5,1,1,España,1,1,1,España,1,1,1,28,31,Ex compañeros,0,0,Estrangulamiento,1,1,1,1,Se entrega,No consta,No consta,0,0,0,1,0
+Víctima no 15 / 2003,"2,003",17-III-2003 / Molina de Segura (Murcia),Murcia,1,I.C.M.,15,1,1,1,España,1,1,1,España,1,1,1,28,44,Compañeros,1,0,Estrangulamiento,1,1,1,1,Suicidio,No consta,No consta,0,0,0,1,0
+Víctima no 16 / 2003,"2,003",14-III-2003 / A Coruña,A Coruña,1,A.B.B.,16,2,2,1,España,1,1,1,España,1,1,1,55,,Cónyuges,1,1,Golpes,,0,,0,Detenido,No consta,No consta,0,0,0,1,0
+Víctima no 17 / 2003,"2,003",23-III-2003 / Martos (Jaén),Jaén,1,M.H.C.,17,6,2,1,España,1,1,1,España,1,1,1,39,39,Ex cónyuges,0,0,Estrangulamiento,2,1,2,1,Detenido,SÍ,No consta,0,1,0,1,0
+Víctima no 18 / 2003,"2,003",26-III-2003 / La Línea de la Concepción (Cádiz),Cádiz,1,I.M.R.R.,18,7,1,1,España,1,1,1,España,1,1,1,38,54,Compañeros,1,0,Arma de fuego,5,1,3,1,Suicidio,No consta,No consta,0,0,0,1,0
+Víctima no 19 / 2003,"2,003",1-IV-2003 / Ansoáin (Navarra),Navarra,1,D.A.G.,19,1,1,1,Ecuador,0,0,0,R. Dominicana,0,0,0,39,45,Compañeros,1,0,Arma blanca,3,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 20 / 2003,"2,003",5-IV-2003 / València,València,1,M.J.H.T.,20,1,1,1,España,1,1,1,España,1,1,1,38,4,Cónyuges,1,1,Arma blanca,3,1,2,1,Detenido,Sí,No consta,0,1,0,1,0
+Víctima no 21 / 2003,"2,003",5-IV-2003 / Los Montesinos (Alicante),Alicante,1,D.C.M.,21,2,1,1,Ecuador,0,0,0,España,1,1,1,16,21,Novios,1,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 22 / 2003,"2,003",12-IV-2003 / Barcelona,Barcelona,0,S.B.V.,22,5,4,1,España,1,1,1,,0,0,0,42,35,Compañeros,1,0,Arma blanca,2,1,2,1,Se entrega,No consta,No consta,0,0,0,1,0
+Víctima no 23 / 2003,"2,003",13-IV-2003 / Gáldar (Las Palmas),Las Palmas,1,Y.R.R.,23,2,1,1,Ecuador,0,0,0,España,1,1,1,25,29,Compañeros,1,0,Quemada,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 24 / 2003,"2,003",5-V-2003 / Girona,Girona,0,L.R.M.P.,24,6,1,1,Colombia,0,0,0,Colombia,0,0,0,34,39,Compañeros,1,0,Arma blanca,2,1,2,1,Detenido,,,0,0,0,1,0
+Víctima no 25 / 2003,"2,003",7-V-2003 / Albacete,Albacete,1,M.D.,25,1,1,1,España,1,1,1,España,1,1,1,43,53,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 26 / 2003,"2,003",10-V-2003/ Reus (Tarragona),Tarragona,1,M.D.A.M.,26,7,2,1,España,1,1,1,Bélgica,1,1,0,48,47,Ex compañeros,0,0,Golpes con objeto,2,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 27 / 2003,"2,003",21-V-2003 / Aldaia (Valencia),Valencia,1,M.J.R.A.,27,3,2,1,España,1,1,1,España,1,1,1,28,,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,Sí,,0,1,0,1,0
+Víctima no 28 / 2003,"2,003",21-V-2003 / Gijón (Asturias),Asturias,1,M.S.R.J.,28,1,1,1,España,1,1,1,España,1,1,1,30,31,Ex novios,0,0,Golpes,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 29 / 2003,"2,003",23-V-2003 / La Puebla de Híjar (Teruel),Teruel,1,P.M.C.,29,1,1,1,España,1,1,1,España,1,1,1,29,34,Cónyuges,1,1,Arma de fuego,3,1,3,1,Se entrega,Sí,,0,1,0,1,0
+Víctima no 30 / 2003,"2,003",29-V-2003 / Moaña (Pontevedra),Pontevedra,1,C.F.C.,30,3,1,1,España,1,1,1,España,1,1,1,39,44,Cónyuges,1,1,Arma de fuego,2,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 31 / 2003,"2,003",1-VI-2003 / Zaragoza,Zaragoza,1,M.R.T.B.,31,2,1,1,España,1,1,1,España,1,1,1,35,39,Cónyuges,1,1,Arma blanca,8,1,7,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 32 / 2003,"2,003",9-VI-2003 / Murcia,Murcia,1,F.N.C.,32,2,2,1,Brasil,0,0,0,Ecuador,0,0,0,39,27,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 33 / 2003,"2,003",10-VI-2003 / Barcelona,Barcelona,0,A.M.F.E.,33,8,5,2,España,1,1,1,España,1,1,1,52,49,Ex compañeros,0,0,Golpes con objeto,,0,,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 34 / 2003,"2,003",12-VI-2003 / Ceuta,Ceuta,1,M.V.C.G.,34,1,1,1,España,1,1,1,España,1,1,1,35,39,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 35 / 2003,"2,003",20-VI-2003 / Almería,Almería,1,Z.I.,35,8,2,1,España,1,1,1,España,1,1,1,47,31,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 36 / 2003,"2,003",22-VI-2003 / Guijuelo (Salamanca),Salamanca,1,F.M.M.,36,1,1,1,España,1,1,1,España,1,1,1,45,54,Cónyuges,1,1,Arma de fuego,5,1,3,1,Suicidio,Sí,,0,1,0,1,0
+Víctima no 37 / 2003,"2,003",27-VI-2003 / Guissona (Lleida),Lleida,0,T.G.S.,37,9,1,1,España,1,1,1,España,1,1,1,65,66,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 38 / 2003,"2,003",30-VI-2003 / Ames (A Coruña),A Coruña,1,C.A.G.,38,4,3,1,España,1,1,1,España,1,1,1,35,31,Compañeros,1,0,Arma de fuego,1,1,1,1,Intento suicidio,,,0,0,0,1,0
+Víctima no 39 / 2003,"2,003",7-VII-2003 / Lalín (Pontevedra),Pontevedra,1,L.M.C.G.,39,5,2,1,Colombia,0,0,0,España,1,1,1,32,42,Ex compañeros,0,0,Arma de fuego,2,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 40 / 2003,"2,003",9-VII-2003 / Palma de Mallorca (Illes Balears),Illes Balears,1,C.M.,40,1,1,1,España,1,1,1,España,1,1,1,47,37,Compañeros,1,0,Estrangulamiento,,0,,0,Suicidio,,,0,0,0,1,0
+Víctima no 41 / 2003,"2,003",11-VII-2003 / Ciempozuelos (Madrid),Madrid,1,M.M.S.,41,2,2,1,España,1,1,1,España,1,1,1,48,46,Cónyuges,1,1,Golpes,1,1,1,1,Detenido,Sí,,0,1,0,1,0
+Víctima no 42 / 2003,"2,003",13-VII-2003 / Pepino (Toledo),Toledo,1,A.M.C.M.,42,2,1,1,España,1,1,1,España,1,1,1,28,38,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 43 / 2003,"2,003",22-VII-2003 / Palafrugell (Girona),Girona,0,S.C.C.,43,10,2,1,España,1,1,1,España,1,1,1,29,34,Cónyuges,1,1,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 44 / 2003,"2,003",24-VII-2003 / Alcalà de Xivert (Castelló),Castelló,1,M.A.E.S.,44,4,1,1,España,1,1,1,España,1,1,1,36,45,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 45 / 2003,"2,003",27-VII-2003 / Santander (Cantabria),Cantabria,1,F.P.R.,45,1,1,1,España,1,1,1,España,1,1,1,37,33,Ex compañeros,0,0,Asfixia,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 46 / 2003,"2,003",27-VII-2003 / Premià de Dalt (Barcelona),Barcelona,0,M.M.M.A.,46,11,6,1,España,1,1,1,España,1,1,1,34,37,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 47 / 2003,"2,003",30-VII-2003 / Valladolid,Valladolid,1,M.T.G.,47,2,1,1,España,1,1,1,España,1,1,1,72,76,Cónyuges,1,1,Golpes,,0,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 48 / 2003,"2,003",3-VIII-2003 / La Matanza de Acentejo (S. C. de Tenerife),S. C. de Tenerife,1,C.P.G.,48,3,2,1,España,1,1,1,España,1,1,1,37,37,Ex cónyuges,0,0,Arma blanca,2,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 49 / 2003,"2,003",6-VIII-2003 / Palma de Mallorca (Illes Balears),Illes Balears,1,M.A.L.G.,49,2,2,2,España,1,1,1,España,1,1,1,60,58,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 50 / 2003,"2,003",6-VIII-2003 / Palma de Mallorca (Illes Balears),Illes Balears,1,M.V.B.,50,3,3,1,España,1,1,1,España,1,1,1,58,58,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 51 / 2003,"2,003",12-VIII-2003 / Barcelona,Barcelona,0,R.S.R.,51,12,7,3,España,1,1,1,España,1,1,1,40,41,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 52 / 2003,"2,003",17-VIII-2003 / Alzira (València),València,1,A.S.S.,52,5,3,1,España,1,1,1,España,1,1,1,20,36,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 53 / 2003,"2,003",23-VIII-2003 / Madrid,Madrid,1,E.C.B.A.,53,3,3,2,España,1,1,1,España,1,1,1,20,36,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 54 / 2003,"2,003",12-IX-2003 / Martos (Jaén),Jaén,1,G.A.G.,54,9,3,2,España,1,1,1,España,1,1,1,90,91,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 55 / 2003,"2,003",18-IX-2003 / Herrera (Sevilla),Sevilla,1,F.L.R.,55,10,1,1,España,1,1,1,España,1,1,1,48,50,Cónyuges,1,1,Arma blanca,3,1,1,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 56 / 2003,"2,003",18-IX-2003 / Salas (Asturias),Asturias,1,R.P.A.,56,2,2,1,España,1,1,1,Portugal,1,1,0,22,49,Ex novios,0,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 57 / 2003,"2,003",28-IX-2003 / Silla (València),València,1,M.J.G.O.,57,6,4,1,España,1,1,1,España,1,1,1,25,31,Cónyuges,1,1,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 58 / 2003,"2,003",9-X-2003 / Torre-Pacheco (Murcia),Murcia,1,S.B.P.A.,58,3,3,1,España,1,1,1,España,1,1,1,30,40,Cónyuges,1,1,Estrangulamiento,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 59 / 2003,"2,003",23-X-2003 / San Vicente de Alcántara (Badajoz),Badajoz,1,M.C.M.R.,59,1,1,1,España,1,1,1,España,1,1,1,34,34,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 60 / 2003,"2,003",3-XI-2003 / Barbate (Cádiz),Cádiz,1,M.J.P.G.,60,11,2,1,España,1,1,1,España,1,1,1,27,,Cónyuges,1,1,Arma de fuego,,0,,0,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 61 / 2003,"2,003",8-XI-2003 / Tías (Las Palmas),Las Palmas,1,D.S.,61,4,2,1,Alemania,1,1,0,Alemania,1,1,0,48,59,Ex compañeros,0,0,Arma de fuego,,0,,0,Suicidio,Sí,No,1,1,1,1,0
+Víctima no 62 / 2003,"2,003",8-XI-2003 / Algeciras (Cádiz),Cádiz,1,M.J.R.G.,62,12,3,1,España,1,1,1,España,1,1,1,45,52,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 63 / 2003,"2,003",8-XI-2003 / Córdoba,Córdoba,1,M.R.G.M.,63,13,1,1,España,1,1,1,España,1,1,1,38,44,Ex compañeros,0,0,Quemada,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 64 / 2003,"2,003",11-XI-2003 / Son Servera (Illes Balears),Illes Balears,1,C.G.M.,64,4,4,1,España,1,1,1,España,1,1,1,31,30,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 65 / 2003,"2,003",12-XI-2003 / Canals (València),València,1,C.J.,65,7,5,1,España,1,1,1,España,1,1,1,50,56,Cónyuges,1,1,Arma blanca,3,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 66 / 2003,"2,003",14-XI-2003 / Dos Hermanas (Sevilla),Sevilla,1,M.C.M.C.,66,14,2,1,España,1,1,1,España,1,1,1,36,41,Cónyuges,1,1,Asfixia,1,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 67 / 2003,"2,003",20-XI-2003 / Tordesillas (Valladolid),Valladolid,1,R.F.J.,67,3,2,1,España,1,1,1,España,1,1,1,41,45,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 68 / 2003,"2,003",26-XI-2003 / León,León,1,G.P.B.,68,4,1,1,España,1,1,1,España,1,1,1,57,56,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 69 / 2003,"2,003",4-XII-2003 / Madrid,Madrid,1,G.Y.C.O.,69,4,4,3,Colombia,0,0,0,Colombia,0,0,0,26,41,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 70 / 2003,"2,003",12-XII-2003 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,M.J.H.F.,70,5,3,1,España,1,1,1,España,1,1,1,34,46,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 71 / 2003,"2,003",20-XII-2003 / Madrid,Madrid,1,P.F.M.,71,5,5,4,España,1,1,1,España,1,1,1,40,48,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,,,0,0,0,1,0
+Víctima no 1 / 2004,"2,004",1-I-2004 / Palma de Mallorca (Illes Balears),Illes Balears,1,P.C.L.,72,5,5,3,España,1,1,1,España,1,1,1,40,41,Ex compañeros,0,0,Arma de fuego,1,1,1,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 2  / 2004,"2,004",19-I-2004 / Almendralejo (Badajoz),Badajoz,1,M.A.M.,73,2,2,1,España,1,1,1,España,1,1,1,82,84,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 3 / 2004,"2,004",30-I-2004 / Palma de Mallorca (Illes Balears),Illes Balears,1,M.I.F.S.,74,6,6,4,España,1,1,1,Marruecos,0,0,0,34,28,Compañeros,1,0,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 4  / 2004,"2,004",4-II-2004 / Bilbao (Bizkaia),Bizkaia,0,E.O.,75,1,1,1,Nigeria,0,0,0,Nigeria,0,0,0,33,36,Cónyuges,1,1,Arrojada al vacío,1,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 5  / 2004,"2,004",6-II-2004 / Córdoba,Córdoba,1,L.N.G.,76,15,2,2,España,1,1,1,España,1,1,1,24,26,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 6 / 2004,"2,004",23-II-2004 / Sevilla,Sevilla,1,J.F.L.,77,16,3,1,España,1,1,1,España,1,1,1,79,80,Cónyuges,1,1,Arma blanca,5,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 7 / 2004,"2,004",27-II-2004 / Móstoles (Madrid),Madrid,1,V.C.C.,78,6,6,1,España,1,1,1,Marruecos,0,0,0,27,36,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 8 / 2004,"2,004",1-III-2004 / Calders (Barcelona),Barcelona,0,M.E.B.A.,79,13,8,1,España,1,1,1,España,1,1,1,31,40,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 9 / 2004,"2,004",6-III-2004 / Chiclana de la Frontera (Cádiz),Cádiz,1,J.G.G.,80,17,4,1,España,1,1,1,España,1,1,1,76,79,Cónyuges,1,1,Arma de fuego,,0,,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 10 / 2004,"2,004",19-III-2004 / Roquetas de Mar (Almería),Almería,1,S.S.,81,18,3,1,España,1,1,1,España,1,1,1,24,36,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 11  / 2004,"2,004",20-III-2004 / Fuentes de Ebro (Zaragoza),Zaragoza,1,E.C.B.,82,3,2,1,España,1,1,1,España,1,1,1,22,25,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 12 / 2004,"2,004",23-III-2004 / Guadix (Granada),Granada,1,A.L.A.,83,19,2,1,España,1,1,1,España,1,1,1,39,45,Compañeros,1,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 13 / 2004,"2,004",27-III-2004 / Santa Cruz de la Palma (S. C. de Tenerife),S. C. de Tenerife,1,M.C.C.U.,84,6,3,1,España,1,1,1,España,1,1,1,59,67,Cónyuges,1,1,Arma de fuego,8,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 14 / 2004,"2,004",31-III-2004 / Cúllar Vega (Granada),Granada,1,E.R.,85,20,3,1,España,1,1,1,España,1,1,1,46,46,Cónyuges,1,1,Atropello,2,1,0,0,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 15 / 2004,"2,004",5-IV-2004 / Madrid,Madrid,1,M.P.,86,7,7,5,España,1,1,1,España,1,1,1,53,40,Compañeros,1,0,Golpes,,0,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 16 / 2004,"2,004",8-IV-2004 / Priego (Córdoba),Córdoba,1,M.A.T.,87,21,3,1,España,1,1,1,España,1,1,1,75,80,Cónyuges,1,1,Golpes,2,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 17 / 2004,"2,004",20-IV-2004 / Getafe (Madrid),Madrid,1,D.G.R.,88,8,8,1,España,1,1,1,España,1,1,1,46,44,Compañeros,1,0,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 18 / 2004,"2,004",27-IV-2004 / Málaga,Málaga,1,I.P.,89,22,3,2,Rusia,1,0,0,Ucrania,1,0,0,26,38,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 19 / 2004,"2,004",30-IV-2004 / Alzira (València),València,1,J.I.L.C.,90,8,6,2,España,1,1,1,España,1,1,1,36,45,Ex cónyuges,0,0,Incendio,3,1,3,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 20 / 2004,"2,004",3-V-2004 / Lliçà de Vall (Barcelona),Barcelona,0,S.C.A.,91,14,9,1,España,1,1,1,España,1,1,1,32,33,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 21 / 2004,"2,004",4-V-2004 / Mas de Barberans (Tarragona),Tarragona,1,M.L.,92,15,3,1,España,1,1,1,España,1,1,1,15,18,Novios,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 22 / 2004,"2,004",6-V-2004 / San Pedro de Valderaduey (León),León,1,L.P.P.,93,5,2,1,España,1,1,1,España,1,1,1,82,84,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 23 / 2004,"2,004",9-V-2004 / Llíria (València),València,1,I.,94,9,7,1,España,1,1,1,España,1,1,1,60,68,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 24 / 2004,"2,004",16-V-2004 / Córdoba,Córdoba,1,B.G.V.,95,23,4,3,España,1,1,1,España,1,1,1,19,21,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 25 / 2004,"2,004",19-V-2004 / Cariñena (Zaragoza),Zaragoza,1,A.P.M.,96,4,3,1,España,1,1,1,España,1,1,1,62,70,Cónyuges,1,1,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 26 / 2004,"2,004",27-V-2004 / Caudete (Albacete),Albacete,1,K.H.,97,3,2,1,España,1,1,1,España,1,1,1,24,43,Cónyuges,1,1,Golpes con objeto,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 27 / 2004,"2,004",30-V-2004 / Chiclana de la Frontera (Cádiz),Cádiz,1,N.S.O.,98,24,5,2,España,1,1,1,España,1,1,1,19,24,Novios,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 28 / 2004,"2,004",1-VI-2004 / Alzira (València),València,1,C.R.,99,10,8,3,España,1,1,1,España,1,1,1,18,21,Cónyuges,1,1,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 29 / 2004,"2,004",10-VI-2004 / Huéscar (Granada),Granada,1,C.M.V.,100,25,4,1,España,1,1,1,España,1,1,1,64,69,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 30 / 2004,"2,004",11-VI-2004 / Granada,Granada,1,B.J.V.J.,101,26,5,1,Colombia,0,0,0,Colombia,0,0,0,42,,Cónyuges,1,1,Estrangulamiento,4,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 31 / 2004,"2,004",22-VI-2004 / València,València,1,M.C.S.,102,11,9,2,España,1,1,1,España,1,1,1,69,70,Cónyuges,1,1,Golpes,1,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 32 / 2004,"2,004",28-VI-2004 / Benicolet / València,Benicolet / València,1,J.A.F.,103,12,10,1,España,1,1,1,España,1,1,1,74,75,Cónyuges,1,1,Arma blanca,5,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 33 / 2004,"2,004",30-VI-2004 / Ayegui (Navarra),Navarra,1,M.G.G.,104,2,2,1,España,1,1,1,España,1,1,1,60,67,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 34 / 2004,"2,004",4-VII-2004 / Alcobendas (Madrid),Madrid,1,J.A.P.,105,9,9,1,España,1,1,1,España,1,1,1,71,77,Cónyuges,1,1,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 35 / 2004,"2,004",5-VII-2004 / Murcia,Murcia,1,A.M.M.M.,106,4,4,2,España,1,1,1,España,1,1,1,15,18,Novios,1,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 36 / 2004,"2,004",5-VII-2004 / Telde (Las Palmas),Las Palmas,1,F.D.G.N.,107,7,4,1,España,1,1,1,España,1,1,1,32,39,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 37 / 2004,"2,004",7-VII-2004 / Balenyà (Barcelona),Barcelona,0,M.M.C.,108,16,10,1,España,1,1,1,España,1,1,1,46,49,Cónyuges,1,1,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 38 / 2004,"2,004",8-VII-2004 / El Ejido (Almería),Almería,1,M.C.S.N.,109,27,4,1,España,1,1,1,España,1,1,1,33,44,Cónyuges,1,1,Arma de fuego,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 39 / 2004,"2,004",30-VII-2004 / La Línea de la Concepción (Cádiz),Cádiz,1,J.B.,110,28,6,2,Reino Unido,1,1,0,Reino Unido,1,1,0,34,40,Cónyuges,1,1,Arma blanca,0,0,0,0,Suicidio,,No,0,0,0,1,0
+Víctima no 40 / 2004,"2,004",2-VIII-2004 / Picassent (València),València,1,S.L.R.,111,5,5,1,Colombia,0,0,0,Colombia,0,0,0,40,39,Ex cónyuges,0,0,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 41 / 2004,"2,004",2-VIII-2004 / Picassent (València),València,1,M.B.,112,13,11,1,España,1,1,1,España,1,1,1,39,49,Cónyuges,1,1,Arma blanca,3,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 42 / 2004,"2,004",13-VIII-2004 / Caudete (Albacete),Albacete,1,A.M.S.P.,113,4,3,2,España,1,1,1,España,1,1,1,37,50,Cónyuges,1,1,Asfixia,4,1,3,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 43 / 2004,"2,004",13-VIII-2004 / Madrid,Madrid,1,M.N.L.D.,114,10,10,6,España,1,1,1,Argelia,0,0,0,28,31,Cónyuges,1,1,Arrojada al vacío,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 44 / 2004,"2,004",19-VIII-2004 / Villamartín (Cádiz),Cádiz,1,C.S.,115,29,7,1,España,1,1,1,España,1,1,1,42,44,Ex compañeros,0,0,Arma blanca,1,1,1,1,Suicdio,Sí,Sí,0,1,0,1,0
+Víctima no 45 / 2004,"2,004",23-VIII-2004 / Mataró (Barcelona),Barcelona,0,A.M.,116,17,11,1,España,1,1,1,España,1,1,1,52,58,Cónyuges,1,1,Quemada,1,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 46 / 2004,"2,004",29-VIII-2004 / Torrelavega (Cantabria),Cantabria,1,A.P.L.,117,2,2,1,España,1,1,1,España,1,1,1,31,26,Compañeros,1,0,Estrangulamiento,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 47 / 2004,"2,004",2-IX-2004 / Alfafar (València),València,1,A.M.,118,14,12,1,Argentina,0,0,0,España,1,1,1,42,35,Ex novios,0,0,Arma de fuego,2,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 48 / 2004,"2,004",8-IX-2004 / Sitges (Barcelona),Barcelona,0,Y.B.,119,18,12,1,Bielorrusia,1,0,0,Reino Unido,1,1,0,19,29,Compañeros,1,0,Estrangulamiento,1,1,1,1,Detenido,Sí,,0,1,0,1,0
+Víctima no 49 / 2004,"2,004",13-IX-2004 / Santander (Cantabria),Cantabria,1,E.C.Z.,120,3,3,2,España,1,1,1,España,1,1,1,35,40,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 50 / 2004,"2,004",13-IX-2004 / Maspujols (Tarragona),Tarragona,1,A.N.P.,121,19,4,1,España,1,1,1,España,1,1,1,88,89,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 51 / 2004,"2,004",14-IX-2004 / Santa Coloma de Gramenet (Barcelona),Barcelona,0,S.L.,122,20,13,1,China,0,0,0,China,0,0,0,43,,Novios,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 52 / 2004,"2,004",16-IX-2004 / San Andrés del Rabanedo (León),León,1,T.H.A.,123,3,3,1,España,1,1,1,España,1,1,1,40,34,Ex compañeros,0,0,Golpes,2,1,2,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 53 / 2004,"2,004",27-IX-2004 / Bilbao (Bizkaia),Bizkaia,0,A.A.B.,124,2,2,2,Nigeria,0,0,0,Guinea Bissau,0,0,0,27,21,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 54 / 2004,"2,004",4-X-2004 / Herrera (Sevilla),Sevilla,1,M.T.R.P.,125,31,4,2,España,1,1,1,España,1,1,1,55,61,Ex compañeros,0,0,Arma de fuego,6,1,1,1,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 55 / 2004,"2,004",4-X-2004 / València,València,1,L.A.D.,126,15,13,3,Ecuador,0,0,0,Marruecos,0,0,0,41,25,Compañeros,1,0,Arma blanca,3,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 56 / 2004,"2,004",4-X-2004 / Alfaro (La Rioja),La Rioja,1,M.T.S.G.,127,3,3,1,España,1,1,1,España,1,1,1,66,67,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 57 / 2004,"2,004",8-X-2004 / La Victoria (Córdoba),Córdoba,1,A.M.R.,128,32,5,1,España,1,1,1,España,1,1,1,35,38,Cónyuges,1,1,Golpes con objeto,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 58 / 2004,"2,004",13-X-2004 / Salou (Tarragona),Tarragona,1,L.P.B.E.,129,21,5,1,Paraguay,0,0,0,Paraguay,0,0,0,15,35,Novios,1,0,Arrojada al vacío,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 59 / 2004,"2,004",14-X-2004 / Cartagena (Murcia),Murcia,1,S.S.,130,6,6,1,China,0,0,0,China,0,0,0,49,48,Cónyuges,1,1,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 60 / 2004,"2,004",22-X-2004 / Huelva,Huelva,1,M.T.O.V.,131,33,1,1,España,1,1,1,Cuba,0,0,0,36,27,Ex novios,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 61 / 2004,"2,004",23-XI-2004 / Santurtzi (Bizkaia),Bizkaia,0,A.M.,132,3,3,1,España,1,1,1,España,1,1,1,15,16,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 62 / 2004,"2,004",26-XI-2004 / Calp (Alicante),Alicante,1,C.H.,133,16,2,1,Bélgica,1,1,0,Bélgica,1,1,0,60,60,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 63 / 2004,"2,004",26-XI-2004 / Canals (València),València,1,M.V.L.,134,17,4,2,España,1,1,1,España,1,1,1,43,37,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 64 / 2004,"2,004",28-XI-2004 / Utrera (Sevilla),Sevilla,1,A.G.B.,135,34,5,1,España,1,1,1,España,1,1,1,18,26,Compañeros,1,0,Arma blanca,3,1,3,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 65 / 2004,"2,004",4-XII-2004 / Viladecans (Barcelona),Barcelona,0,M.C.C.M.,136,22,14,1,España,1,1,1,España,1,1,1,32,33,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 66 / 2004,"2,004",12-XII-2004 / Basauri (Bizkaia),Bizkaia,0,M.V.L.A.,137,4,4,1,España,1,1,1,España,1,1,1,54,60,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 67 / 2004,"2,004",13-XII-2004 / Navalmoral de la Mata (Cáceres),Cáceres,1,N.H.V.,138,3,1,1,España,1,1,1,España,1,1,1,82,80,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 68 / 2004,"2,004",13-XII-2004 / Sabadell (Barcelona),Barcelona,0,M.L.I.R.,139,23,15,1,España,1,1,1,España,1,1,1,57,53,Cónyuges,1,1,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 69 / 2004,"2,004",14-XII-2004 / A Lama (Pontevedra),Pontevedra,1,A.R.M.,140,6,3,1,España,1,1,1,España,1,1,1,33,,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 70 / 2004,"2,004",21-XII-2004 / Miguel Esteban (Toledo),Toledo,1,E.S.E.,141,5,2,1,Rumanía,1,0,0,Rumanía,1,0,0,34,27,Compañeros,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 71 / 2004,"2,004",25-XII-2004 / Murcia,Murcia,1,E.T.T.,142,7,7,3,Colombia,0,0,0,Ecuador,0,0,0,21,33,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 72 / 2004,"2,004",26-XII-2004 / Ourense,Ourense,1,R.M.P.O.,143,7,1,1,España,1,1,1,España,1,1,1,31,41,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 2  / 2005,"2,005",12-I-2005 / Tamarite de Litera (Huesca),Huesca,1,M.G.,145,5,1,1,España,1,1,1,España,1,1,1,84,86,Cónyuges,1,1,Arma blanca,1,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 1 / 2005,"2,005",9-I-2005 / Murcia,Murcia,1,J.P.A.M.,144,8,8,4,Ecuador,0,0,0,Ecuador,0,0,0,41,48,Ex compañeros,0,0,Arma blanca,3,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 3 / 2005,"2,005",16-I-2005 / Durango (Bizkaia),Bizkaia,0,M.O.H.L.,146,5,5,1,Guatemala,0,0,0,España,1,1,1,32,35,Compañeros,1,0,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 4  / 2005,"2,005",16-I-2005 / Santanyí (Illes Balears),Illes Balears,1,V.K.,147,7,7,1,Eslovaquia,1,0,0,España,1,1,1,25,29,Novios,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 5 / 2005,"2,005",23-I-2005 / Aldeanueva de Barbarroya (Toledo),Toledo,1,M.G.,148,6,3,1,España,1,1,1,España,1,1,1,61,63,Ex cónyuges,0,0,Arma de fuego,2,1,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 6 / 2005,"2,005",23-I-2004 / Vélez-Málaga (Málaga),Málaga,1,I.M.,149,34,4,1,España,1,1,1,España,1,1,1,22,21,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 7 / 2005,"2,005",6-II-2005 / Xábia (Alicante),Alicante,1,A.O.,150,18,3,1,España,1,1,1,Argentina,0,0,0,23,25,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 8 / 2005,"2,005",27-II-2005 / Móstoles (Madrid),Madrid,1,B.B.,151,3,3,1,España,1,1,1,España,1,1,1,22,26,Ex novios,0,0,Arma de fuego,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 9 / 2005,"2,005",10-II-2005 / Córdoba,Córdoba,1,R.M.M.G.,152,35,6,4,España,1,1,1,España,1,1,1,25,24,Ex compañeros,0,0,Golpes con objeto,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 10 / 2005,"2,005",18-II-2005 / Burgos,Burgos,1,A.L.J.P.,153,7,1,1,Portugal,1,1,0,España,1,1,1,32,32,Compañeros,1,0,Golpes,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 11 / 2005,"2,005",19-II-2005 / Molina de Segura (Murcia),Murcia,1,A.T.,154,9,9,2,Marruecos,0,0,0,Marruecos,0,0,0,31,38,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 12  / 2005,"2,005",28-II-2005 / Algarinejo (Granada),Granada,1,C.C.,155,36,6,1,España,1,1,1,España,1,1,1,84,83,Cónyuges,1,1,Ahorcamiento,,0,,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 13 / 2005,"2,005",28-II-2005 / Montuïri (Illes Balears),Illes Balears,1,R.M.,156,8,8,1,Alemania,1,1,0,Alemania,1,1,0,68,69,Cónyuges,1,1,Se desconoce,3,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 14 / 2005,"2,005",28-III-2005 / Roquetas de Mar (Almería),Almería,1,I.E.,157,37,5,2,Rusia,1,0,0,España,1,1,1,19,28,Compañeros,1,0,Arrojada al vacío,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 15 / 2005,"2,005",29-III-2005 / Barcelona,Barcelona,0,M.I.J.M.,158,24,16,4,España,1,1,1,España,1,1,1,52,48,Ex compañeros,0,0,Golpes con objeto,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 16 / 2005,"2,005",30-III-2005 / Madrid,Madrid,1,I.S.B.,159,11,11,7,España,1,1,1,España,1,1,1,43,48,Compañeros,1,0,Estrangulamiento,4,1,4,1,Detenido,No,No,0,0,0,1,0
+Víctima no 17 / 2005,"2,005",5-IV-2005 / Málaga,Málaga,1,M.I.O.F.,160,38,5,3,España,1,1,1,España,1,1,1,21,27,Compañeros,1,0,Estrangulamiento,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 18 / 2005,"2,005",13-IV-2005 / Elche (Alicante),Alicante,1,T.A.M.T.,161,19,4,1,España,1,1,1,España,1,1,1,34,36,Compañeros,1,0,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 19 / 2005,"2,005",19-IV-2005 / Firgas (Las Palmas),Las Palmas,1,A.M.R.,162,8,5,1,España,1,1,1,España,1,1,1,26,39,Cónyuges,1,1,Golpes con objeto,3,1,3,1,Se entrega,,,0,0,0,1,0
+Víctima no 20 / 2005,"2,005",13-V-2005 / Navatejera (León),León,1,R.F.A.,163,8,4,1,España,1,1,1,España,1,1,1,24,,Novio,1,0,Arma de fuego,0,0,0,0,0,,,0,0,0,1,0
+Víctima no 21 / 2005,"2,005",17-V-2005 / Santa Úrsula (S. C. de Tenerife),S. C. de Tenerife,1,G.F.R.,164,9,4,1,España,1,1,1,España,1,1,1,44,42,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 22 / 2005,"2,005",24-V-2005 / Granollers (Barcelona),Barcelona,0,I.D.,165,25,17,1,Marruecos,0,0,0,Marruecos,0,0,0,24,35,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 23 / 2005,"2,005",27-V-2005 / Zaragoza,Zaragoza,1,M.D.B.,166,6,4,2,España,1,1,1,España,1,1,1,73,70,Cónyuges,1,1,Golpes con objeto,1,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 24 / 2005,"2,005",1-VI-2005 / Parla (Madrid),Madrid,1,M.M.M.,167,12,12,1,R.D. del Congo,0,0,0,R.D. del Congo,0,0,0,34,36,Cónyuges,1,1,Estrangulamiento,7,1,6,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 25 / 2005,"2,005",5-VI-2005 / Barcelona,Barcelona,0,N.S.M.V.,168,26,18,5,Ecuador,0,0,0,Holanda,1,1,0,44,58,Novios,1,0,Estrangulamiento,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 26 / 2005,"2,005",6-VI-2005 / Piedrabuena (Ciudad Real),Ciudad Real,1,R.C.M.,169,7,1,1,España,1,1,1,España,1,1,1,82,79,Compañeros,1,0,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 27 / 2005,"2,005",20-VI-2005 / San Cristóbal de La Laguna (S.C. de Tenerife),S.C. de Tenerife,1,C.P.A.,170,10,5,1,España,1,1,1,España,1,1,1,46,49,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Suicidio,,,0,0,0,1,0
+Víctima no 28 / 2005,"2,005",24-VI-2005 / Orkoien (Navarra),Navarra,1,A.R.,171,4,4,1,Colombia,0,0,0,Colombia,0,0,0,37,37,Cónyuges,1,1,Golpes,1,1,1,1,Suicidio,,,0,0,0,1,0
+Víctima no 29 / 2005,"2,005",30-VI-2005 / Villanueva de Castellón (València),València,1,A.R.,172,20,15,1,España,1,1,1,España,1,1,1,66,71,Cónyuges,1,1,Golpes,3,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 30 / 2005,"2,005",4-VII-2005 / Zaragoza,Zaragoza,1,M.C.L.,173,7,5,3,España,1,1,1,España,1,1,1,66,67,Cónyuges,1,1,Arma blanca,4,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 31 / 2005,"2,005",17-VII-2005 / Getafe (Madrid),Madrid,1,I.R.V.M.,174,13,13,2,Ecuador,0,0,0,Ecuador,0,0,0,33,38,Compañeros,1,0,Arma blanca,3,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 32 / 2005,"2,005",21-VII-2005 / Sils (Girona),Girona,0,C.G.B.,175,27,3,1,España,1,1,1,España,1,1,1,55,55,Cónyuges,1,1,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 33 / 2005,"2,005",27-VII-2005 / Ciempozuelos (Madrid),Madrid,1,E.S.J.,176,14,14,2,España,1,1,1,R. Dominicana,0,0,0,25,22,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 34 / 2005,"2,005",7-VIII-2005 / Carrizo (León),León,1,J.A.M.,177,9,5,1,España,1,1,1,España,1,1,1,39,42,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,Sí,No,1,1,1,1,0
+Víctima no 35 / 2005,"2,005",19-VIII-2005 / Palma de Mallorca (Illes Balears),Illes Balears,1,A.M.,178,9,9,5,Reino Unido,1,1,0,Reino Unido,1,1,0,45,35,Compañeros,1,0,Golpes con objeto,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 36 / 2005,"2,005",20-VIII-2005 / València,València,1,M.A.H.,179,21,16,4,España,1,1,1,Paquistán,0,0,0,23,28,Novios,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 37 / 2005,"2,005",22-VIII-2005 / Oviedo (Asturias),Asturias,1,E.H.B.,180,3,3,1,España,1,1,1,España,1,1,1,27,26,Novios,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 38 / 2005,"2,005",25-VIII-2005 / Palma de Mallorca (Illes Balears),Illes Balears,1,M.J.R.,181,10,10,6,España,1,1,1,España,1,1,1,41,45,Cónyuges,1,1,Estrangulamiento,3,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 39 / 2005,"2,005",25-VIII-2005 / San Fulgencio (Alicante),Alicante,1,C.,182,22,5,1,Irlanda,1,1,0,Irlanda,1,1,0,28,31,Compañeros,1,0,Golpes,3,1,3,1,Detenido,,,0,0,0,1,0
+Víctima no 40 / 2005,"2,005",17-IX-2005 / Vícar (Almería),Almería,1,I.J.D.,183,39,6,1,España,1,1,1,España,1,1,1,18,25,Compañeros,1,0,Atropello,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 41 / 2005,"2,005",25-IX-2005 / Sevilla,Sevilla,1,G.L.G.,184,40,6,2,España,1,1,1,España,1,1,1,84,80,Cónyuges,1,1,Arma blanca,1,1,0,0,Intento suicidio,,,0,0,0,1,0
+Víctima no 42 / 2005,"2,005",25-IX-2005 / Ávila,Ávila,1,P.M.M.,185,10,1,1,España,1,1,1,Portugal,1,1,0,17,33,Cónyuges,1,1,Arrojada al vacío,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 43 / 2005,"2,005",27-IX-2005 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,M.D.R.G.,186,11,6,2,España,1,1,1,España,1,1,1,33,46,Ex compañeros,0,0,Arma de fuego,0,0,0,0,Suicidio,Sí,No,1,1,1,1,0
+Víctima no 44 / 2005,"2,005",1-X-2005 / Lleida,Lleida,0,M.A.G.,187,28,2,1,España,1,1,1,España,1,1,1,47,51,Ex cónyuges,0,0,Golpes con objeto,2,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 45 / 2005,"2,005",2-X-2005 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,C.D.V.,188,12,7,3,Bolivia,0,0,0,Bolivia,0,0,0,18,22,Novios,1,0,Estrangulamiento,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 46 / 2005,"2,005",3-X-2005 / Montblanc (Tarragona),Tarragona,1,M.C.C.J.,189,29,6,1,España,1,1,1,España,1,1,1,43,50,Ex compañeros,0,0,Estrangulamiento,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 47 / 2005,"2,005",12-X-2005 / Barakaldo (Bizkaia),Bizkaia,0,A.I.M.,190,6,6,1,España,1,1,1,España,1,1,1,38,41,Compañeros,1,0,Golpes,,0,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 48 / 2005,"2,005",15-X-2005 / Bakio (Bizkaia),Bizkaia,0,A.G.L.,191,7,7,1,España,1,1,1,España,1,1,1,26,26,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 49 / 2005,"2,005",14-XI-2005 / Ponteareas (Pontevedra),Pontevedra,1,J.S.G.,192,8,4,1,España,1,1,1,España,1,1,1,77,69,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 50 / 2005,"2,005",14-XI-2005 / Calatorao (Zaragoza),Zaragoza,1,P.V.B.,193,8,6,1,España,1,1,1,España,1,1,1,76,78,Cónyuges,1,1,Arma blanca,4,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 51 / 2005,"2,005",14-XI-2005 / Petrer (Alicante),Alicante,1,D.G.M.,194,23,6,1,España,1,1,1,España,1,1,1,33,40,Novios,1,0,Arma de fuego,2,1,2,1,Suicidio,,,0,0,0,1,0
+Víctima no 52 / 2005,"2,005",19-XI-2005 / Santa Bàrbara (Tarragona),Tarragona,1,M.I.,195,30,7,1,Rumanía,1,0,0,Rumanía,1,0,0,48,52,Cónyuges,1,1,Arma blanca,,0,,0,Se entrega,,,0,0,0,1,0
+Víctima no 53 / 2005,"2,005",29-XI-2005 / Telde (Las Palmas),Las Palmas,1,C.R.S.S.,196,13,8,2,España,1,1,1,España,1,1,1,42,43,Cónyuges,1,1,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 54 / 2005,"2,005",29-XI-2005 / Roses (Girona),Girona,0,Y.A.F.,197,31,4,1,España,1,1,1,España,1,1,1,30,31,Ex novios,0,0,Incendio,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 55 / 2005,"2,005",3-XII-2005 / Sevilla,Sevilla,1,S.V.M.,198,41,7,3,España,1,1,1,España,1,1,1,21,21,Compañeros,1,0,Arma de fuego,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 56 / 2005,"2,005",8-XII-2005 / Melilla,Melilla,1,A.H.,199,1,1,1,Marruecos,0,0,0,España,1,1,1,38,45,Compañeros,1,0,Atropello,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 57 / 2005,"2,005",22-XII-2005 / Málaga,Málaga,1,A.P.G.,200,42,6,4,España,1,1,1,Bolivia,0,0,0,31,37,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 1 / 2006,"2,006",1-I-2006 / Algarinejo (Granada),Granada,1,P.P.V.,201,43,7,2,España,1,1,1,España,1,1,1,39,39,Ex cónyuges,0,0,Arma de fuego,2,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 2 / 2006,"2,006",1-I-2006 / Marbella (Málaga),Málaga,1,K.O.,202,44,7,1,Marruecos,0,0,0,España,1,1,1,40,50,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 4 / 2006,"2,006",5-I-2006 / Palma de Mallorca (Illes Balears),Illes Balears,1,M.M.S.,204,11,11,7,Francia,1,1,0,España,1,1,1,27,44,Ex cónyuges,0,0,Arma blanca,2,1,2,1,Se entrega,,,0,0,0,1,0
+Víctima no 3 / 2006,"2,006",4-I-2006 / Irun (Gipuzkoa),Gipuzkoa,0,B.B.,203,8,1,1,España,1,1,1,España,1,1,1,40,40,Compañeros,1,0,Golpes,1,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 5 / 2006,"2,006",10-I-2006 / Alcalá de los Gazules (Cádiz),Cádiz,1,C.C.C.,205,45,8,1,España,1,1,1,España,1,1,1,43,39,Novios,1,0,Arma de fuego,2,1,1,1,Suicidio,,,0,0,0,1,0
+Víctima no 6 / 2006,"2,006",11-I-2006 / Zaragoza,Zaragoza,1,A.M.L.,206,9,7,4,España,1,1,1,España,1,1,1,35,39,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Suicidio,,,0,0,0,1,0
+Víctima no 7 / 2006,"2,006",23-I-2006 / Villanueva de la Cañada (Madrid),Madrid,1,M.E.R.F.,207,15,15,1,España,1,1,1,España,1,1,1,32,39,Compañeros,1,0,Arma blanca,3,1,3,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 8 / 2006,"2,006",27-I-2006 / Ronda (Málaga),Málaga,1,V.M.,208,46,8,1,España,1,1,1,España,1,1,1,28,33,Ex novios,0,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 9 / 2006,"2,006",30-I-2006 / Cartagena (Murcia),Murcia,1,L.C.R.,209,10,10,2,España,1,1,1,España,1,1,1,25,27,Ex novios,0,0,Golpes con objeto,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 10 / 2006,"2,006",3-II-2006 / Barcelona,Barcelona,0,M.V.C.,210,32,19,6,España,1,1,1,España,1,1,1,28,19,Ex novios,0,0,Arma blanca,0,0,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 11 / 2006,"2,006",3-II-2006 / Sort (Lleida),Lleida,0,D.F.,211,33,3,1,España,1,1,1,Rumanía,1,0,0,51,37,Compañeros,1,0,Golpes,3,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 12 / 2006,"2,006",4-II-2006 / La Rinconada (Sevilla),Sevilla,1,M.A.R.,212,47,8,1,España,1,1,1,España,1,1,1,34,37,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 13 / 2006,"2,006",13-II-2006 / Madrid,Madrid,1,A.L.V.C.,213,16,16,8,Perú,0,0,0,Perú,0,0,0,39,36,Compañeros,1,0,Estrangulamiento,2,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 14 / 2006,"2,006",28-II-2006 / Cuenca,Cuenca,1,F.M.T.,214,8,1,1,España,1,1,1,España,1,1,1,71,74,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 15 / 2006,"2,006",1-III-2006 / Valladolid,Valladolid,1,B.V.R.,215,11,3,2,España,1,1,1,España,1,1,1,49,52,Cónyuges,1,1,Estrangulamiento,4,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 16 / 2006,"2,006",14-III-2006 / Ribera de Arriba (Asturias),Asturias,1,I.P.P.,216,4,4,2,Portugal,1,1,0,España,1,1,1,30,35,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 17 / 2006,"2,006",16-III-2006 / Cartagena (Murcia),Murcia,1,A.M.G.M.,217,11,11,3,España,1,1,1,España,1,1,1,59,67,Cónyuges,1,1,Golpes con objeto,1,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 18 / 2006,"2,006",20-III-2006 / València,València,1,S.A.R.,218,24,17,5,España,1,1,1,España,1,1,1,40,44,Cónyuges,1,1,Golpes,,0,,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 19 / 2006,"2,006",21-III-2006 / Sallent (Barcelona),Barcelona,0,C.G.A.,219,34,20,1,España,1,1,1,España,1,1,1,37,38,Ex compañeros,0,0,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 20 / 2006,"2,006",27-III-2006 / Elche/Elx (Alicante),Alicante,1,N.L.,220,25,7,2,Paraguay,0,0,0,Paraguay,0,0,0,36,40,Compañeros,1,0,Incendio,,0,,0,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 21 / 2006,"2,006",28-III-2006 / Lleida,Lleida,0,M.E.A.A.,221,35,4,2,España,1,1,1,España,1,1,1,39,40,Cónyuges,1,1,Arma blanca,3,1,2,1,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 22 / 2006,"2,006",30-III-2006 / Madrid,Madrid,1,D.S.G.,222,17,17,9,España,1,1,1,España,1,1,1,65,65,Cónyuges,1,1,Arma blanca,2,1,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 23 / 2006,"2,006",3-IV-2006 / Nerja (Málaga),Málaga,1,-,223,48,9,1,Finlandia,1,1,0,Finlandia,1,1,0,65,,Cónyuges,1,1,,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 24 / 2006,"2,006",10-IV-2006 / Santa Brígida (Las Palmas),Las Palmas,1,E.G.C.,224,14,9,1,España,1,1,1,España,1,1,1,74,85,Cónyuges,1,1,Arma blanca,4,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 25 / 2006,"2,006",13-IV-2006 / Orihuela (Alicante),Alicante,1,S.E.,225,26,8,1,Reino Unido,1,1,0,Reino Unido,1,1,0,44,51,Cónyuges,1,1,Golpes con objeto,1,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 26 / 2006,"2,006",21-IV-2006 / Burgos,Burgos,1,M.J.B.G.,226,12,2,2,España,1,1,1,España,1,1,1,39,34,Compañeros,1,0,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 27 / 2006,"2,006",26-IV-2006 / Vélez-Rubio (Almería),Almería,1,M.G.M.,227,49,7,1,España,1,1,1,España,1,1,1,35,39,Ex novio,0,0,Arma blanca,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 28 / 2006,"2,006",5-V-2006 / Madrid,Madrid,1,P.L.C.,228,18,18,10,Perú,0,0,0,España,1,1,1,35,51,Ex compañeros,0,0,Arma blanca,1,1,1,1,Suicidio,,,0,0,0,1,0
+Víctima no 29 / 2006,"2,006",9-V-2006 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,M.E.P.V.,229,15,10,4,Venezuela,0,0,0,Italia,1,1,0,43,53,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 30 / 2006,"2,006",18-V-2006 / Sant Celoni (Barcelona),Barcelona,0,A.H.,230,36,21,1,Marruecos,0,0,0,Marruecos,0,0,0,40,34,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 31 / 2006,"2,006",20-V-2006 / Cáceres,Cáceres,1,M.A.P.M.,231,4,2,1,España,1,1,1,Marruecos,0,0,0,36,26,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 32 / 2006,"2,006",28-V-2006 / Barakaldo (Bizkaia),Bizkaia,0,I.B.,232,9,8,2,España,1,1,1,España,1,1,1,39,40,Compañero,1,0,Arma de fuego,1,1,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 33 / 2006,"2,006",16-VI-2006 / Peñarroya-Pueblonuevo (Córdoba),Córdoba,1,E.M.P.T.,233,50,7,1,España,1,1,1,España,1,1,1,32,50,Ex compañeros,0,0,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 34 / 2006,"2,006",19-VI-2006 / Mazarrón (Murcia),Murcia,1,P.,234,12,12,1,Reino Unido,1,1,0,Reino Unido,1,1,0,68,65,Cónyuges,1,1,Estrangulamiento,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 35 / 2006,"2,006",2-VII-2006 / Ávila,Ávila,1,A.M.U.J.,235,13,2,2,Ecuador,0,0,0,R. Dominicana,0,0,0,29,35,Novios,1,0,Arma blanca,4,1,4,1,Detenido,No,No,0,0,0,1,0
+Víctima no 36 / 2006,"2,006",3-VII-2006 / Basauri (Bizkaia),Bizkaia,0,L.A.,236,10,9,2,Rumanía,1,0,0,Rumanía,1,0,0,23,27,Compañeros,1,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 37 / 2006,"2,006",11-VII-2006 / Ayora (València),València,1,R.,237,27,18,1,España,1,1,1,España,1,1,1,70,80,Cónyuges,1,1,Golpes con objeto,,0,,0,Suicidio,,,0,0,0,1,0
+Víctima no 38 / 2006,"2,006",13-VII-2006 / Gijón (Asturias),Asturias,1,D.P.P.,238,5,5,2,España,1,1,1,España,1,1,1,22,45,Cónyuges,1,1,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 39 / 2006,"2,006",22-VII-2006 / Madrid,Madrid,1,S.S.A.,239,19,19,11,Ecuador,0,0,0,Ecuador,0,0,0,18,21,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 40 / 2006,"2,006",23-VII-2006 / Manacor (Illes Balears),Illes Balears,1,K.B.,240,12,12,1,España,1,1,1,España,1,1,1,63,71,Compañeros,1,0,Arma de fuego,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 41 / 2006,"2,006",26-VII-2006 / Níjar (Almería),Almería,1,M.D.S.,241,51,8,1,España,1,1,1,España,1,1,1,42,47,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 42 / 2006,"2,006",30-VII-2006 / Argamasilla de Alba (Ciudad Real),Ciudad Real,1,A.I.O.M.,242,9,2,1,España,1,1,1,España,1,1,1,39,42,Cónyuges,1,1,Estrangulamiento,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 43 / 2006,"2,006",2-VIII-2006 / Salobreña (Granada),Granada,1,M.D.G.V.,243,52,8,1,España,1,1,1,España,1,1,1,49,37,Cónyuges,1,1,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 44 / 2006,"2,006",2-VIII-2006 / Arucas (Las Palmas),Las Palmas,1,M.R.D.P.S.,244,16,11,1,España,1,1,1,España,1,1,1,34,40,Cónyuges,1,1,Asfixia,1,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 45 / 2006,"2,006",3-VIII-2006 / Daimiel (Ciudad Real),Ciudad Real,1,A.B.B.G.,245,10,3,1,España,1,1,1,España,1,1,1,28,28,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 46 / 2006,"2,006",7-VIII-2006 / Puertollano (Ciudad Real),Ciudad Real,1,V.R.G.,246,11,4,1,España,1,1,1,España,1,1,1,26,29,Cónyuges,1,1,Quemada,2,1,2,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 47 / 2006,"2,006",14-VIII-2006 / Barcelona,Barcelona,0,M.H.,247,37,22,7,Marruecos,0,0,0,Marruecos,0,0,0,33,33,Novios,1,0,Arma de fuego,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 48 / 2006,"2,006",19-VIII-2006 / Vilafranca del Penedès (Barcelona),Barcelona,0,J.R.Z.,248,38,23,1,Bolivia,0,0,0,Bolivia,0,0,0,32,33,Cónyuges,1,1,Arrojada al vacío,2,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 49 / 2006,"2,006",20-VIII-2006 / Alcaudete (Jaén),Jaén,1,R.C.P.,249,53,4,1,España,1,1,1,España,1,1,1,19,20,Novios,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 50 / 2006,"2,006",26-VIII-2006 / Osuna (Sevilla),Sevilla,1,C.S.,250,54,9,1,España,1,1,1,España,1,1,1,54,58,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 51 / 2006,"2,006",6-VIII-2006 / Caldes de Malavella (Girona),Girona,0,M.M.P.G.,251,39,5,2,España,1,1,1,España,1,1,1,35,34,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 52 / 2006,"2,006",1-IX-2006 / Granada,Granada,1,L.R.,252,55,9,2,España,1,1,1,España,1,1,1,42,44,Cónyuges,1,1,Arma de fuego,3,1,3,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 53 / 2006,"2,006",3-IX-2006 / Roquetas de Mar (Almería),Almería,1,K.N.,253,56,9,3,Marruecos,0,0,0,Marruecos,0,0,0,35,41,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 54 / 2006,"2,006",5-IX-2006 / Granada,Granada,1,F.F.,254,57,10,3,España,1,1,1,España,1,1,1,75,74,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 55 / 2006,"2,006",12-IX-2006 / Rute (Córdoba),Córdoba,1,C.R.R.,255,58,8,1,España,1,1,1,España,1,1,1,16,23,Ex novios,0,0,Arma de fuego,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 56 / 2006,"2,006",1-X-2006 / Palma de Mallorca (Illes Balears),Illes Balears,1,N.H.L.,256,13,13,8,Marruecos,0,0,0,Marruecos,0,0,0,29,41,Cónyuges,1,1,Arma blanca,4,1,4,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 57 / 2006,"2,006",8-X-2006 / Calonge i Sant Antoni (Girona),Girona,0,S.S.V.R.,257,40,6,1,Chile,0,0,0,España,1,1,1,30,32,Compañeros,1,0,Quemada,2,1,2,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 58 / 2006,"2,006",10-X-2006 / Cabanes (Castelló),Castelló,1,L.A.,258,28,2,1,España,1,1,1,España,1,1,1,34,29,Cónyuges,1,1,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 59 / 2006,"2,006",12-X-2006 / Jaén,Jaén,1,R.E.V.,259,59,5,1,España,1,1,1,Argentina,0,0,0,29,34,Compañeros,1,0,Asfixia,0,0,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 60 / 2006,"2,006",12-X-2006 / Vélez de Benaudalla (Granada),Granada,1,B.O.,260,60,11,1,España,1,1,1,España,1,1,1,38,47,Novios,1,0,Golpes con objeto,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 61 / 2006,"2,006",16-X-2006 / Alicante,Alicante,1,A.M.O.,261,29,9,1,España,1,1,1,España,1,1,1,74,75,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,,,0,0,0,1,0
+Víctima no 62 / 2006,"2,006",23-XI-2006 / Segorbe (Castelló),Castelló,1,C.G.M.,262,30,3,1,España,1,1,1,España,1,1,1,82,88,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 63 / 2006,"2,006",26-XI-2006 / Almensilla (Sevilla),Sevilla,1,C.P.P.,263,61,10,1,España,1,1,1,España,1,1,1,43,46,Cónyuges,1,1,Arma blanca,2,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 64 / 2006,"2,006",13-XII-2006 / Viladecans (Barcelona),Barcelona,0,M.B.A.,264,41,24,2,España,1,1,1,España,1,1,1,31,28,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 65 / 2006,"2,006",13-XII-2006 / Oviedo (Asturias),Asturias,1,M.J.R.,265,6,6,3,España,1,1,1,España,1,1,1,80,89,Cónyuges,1,1,Estrangulamiento,3,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 66 / 2006,"2,006",20-XII-2006 / Úbeda (Jaén),Jaén,1,A.B.G.S.,266,62,6,1,España,1,1,1,España,1,1,1,22,18,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 67 / 2006,"2,006",22-12-2006 / Ronda (Málaga),Málaga,1,A.M.A.M.,267,63,10,2,España,1,1,1,España,1,1,1,44,48,Cónyuges,1,1,Golpes con objeto,3,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 68 / 2006,"2,006",24-XII-2006 / Mislata (València),València,1,M.A.M.P.,268,31,19,1,España,1,1,1,España,1,1,1,44,60,Ex compañeros,0,0,Arma de fuego,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 69 / 2006,"2,006",25-XII-2006 / San Cristóbal de la Laguna (S.C. de Tenerife),S.C. de Tenerife,1,B.S.M.,269,17,6,2,España,1,1,1,España,1,1,1,21,34,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 1 / 2007,"2,007",5-I-2007 / Lleida,Lleida,0,C.I.B.,270,42,5,3,Brasil,0,0,0,España,1,1,1,32,52,Novios,1,0,Arma de fuego,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 2 / 2007,"2,007",10-I-2007 / Madrid,Madrid,1,L.M.B.B.,271,20,20,2,Ecuador,0,0,0,España,1,1,1,44,37,Compañeros,1,0,Estrangulamiento,3,1,3,1,Detenido,,,0,0,0,1,0
+Víctima no 3 / 2007,"2,007",20-I-2007 / Miguelturra (Ciudad Real),Ciudad Real,1,R.R.G.,272,12,5,1,España,1,1,1,España,1,1,1,41,45,Ex cónyuges,0,0,Arma blanca,2,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 4 / 2007,"2,007",27-I-2007 / Palma de Mallorca (Illes Balears),Illes Balears,1,O.K.T.T.,273,14,14,9,Ecuador,0,0,0,Ecuador,0,0,0,38,37,Ex cónyuges,0,0,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 5 / 2007,"2,007",29-I-2007 / Soria,Soria,1,R.C.S.A.,274,14,1,1,Brasil,0,0,0,España,1,1,1,37,49,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Intento suicidio,,,0,0,0,1,0
+Víctima no 6 / 2007,"2,007",1-II-2007 / Oviedo (Asturias),Asturias,1,M.C.V.G.,275,7,7,4,España,1,1,1,España,1,1,1,66,70,Cónyuges,1,1,Arma blanca,4,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 7 / 2007,"2,007",4-2-2007 / Meaño (Pontevedra),Pontevedra,1,M.C.F.T.,276,9,5,1,España,1,1,1,España,1,1,1,49,48,Marido,1,1,Arma blanca,3,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 8 / 2007,"2,007",7-II-2007 / El Campello (Alicante),Alicante,1,V.S.M.,277,32,10,1,España,1,1,1,España,1,1,1,33,33,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 9 / 2007,"2,007",13-II.2007 / Alcalá de Guadaíra (Sevilla),Sevilla,1,N.P.R.,278,64,11,1,España,1,1,1,España,1,1,1,33,33,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 10 / 2007,"2,007",25-II-2007 / Villanueva de la Cañada (Madrid),Madrid,1,N.K.,279,21,21,2,Ucrania,1,0,0,Ucrania,1,0,0,26,30,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 11 / 2007,"2,007",15-II-2007 / A Coruña,A Coruña,1,A.P.G.,280,10,4,2,España,1,1,1,España,1,1,1,81,75,Cónyuges,1,1,Arma blanca,1,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 12 / 2007,"2,007",19-II-2007 / Madrid,Madrid,1,G.M.P.B.,281,22,22,13,Nicaragua,0,0,0,Argelia,0,0,0,34,36,Compañeros,1,0,Arma blanca,3,1,3,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 13 / 2007,"2,007",24-II-2007 / Badalona (Barcelona),Barcelona,0,M.M.Q.,282,43,25,1,España,1,1,1,España,1,1,1,58,62,Cónyuges,1,1,Quemada,3,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 14 / 2007,"2,007",26-II-2007 / O Porriño (Pontevedra),Pontevedra,1,C.K.V.A.,283,14,6,1,Bolivia,0,0,0,España,1,1,1,25,23,Novios,1,0,Asfixia,2,1,2,1,Se entrega,,,0,0,0,1,0
+Víctima no 15 / 2007,"2,007",3-III-2007 / Ripoll (Girona),Girona,0,M.C.H.C.,284,44,7,1,España,1,1,1,España,1,1,1,45,45,Novios,1,0,Estrangulamiento,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 16 / 2007,"2,007",23-III-2007 / Bilbao (Bizkaia),Bizkaia,0,P.S.F.,285,11,10,3,España,1,1,1,España,1,1,1,74,76,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,,,0,0,0,1,0
+Víctima no 17 / 2007,"2,007",24-III-2007 / Orihuela (Alicante),Alicante,1,F.H.,286,33,11,2,Marruecos,0,0,0,Marruecos,0,0,0,29,31,Cónyuges,1,1,Arma blanca,1,1,1,1,Huido,Sí,Sí,0,1,0,1,0
+Víctima no 18 / 2007,"2,007",27-III-2007 / Burriana (Castelló),Castelló,1,C.L.D.,287,34,4,1,Rumanía,1,0,0,Rumanía,1,0,0,36,45,Cónyuges,1,1,Arma blanca,2,1,2,1,Intento suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 19 / 2007,"2,007",2-IV-2007 / El Vendrell (Tarragona),Tarragona,1,M.R.C.G.,288,45,8,1,España,1,1,1,España,1,1,1,37,24,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 20 / 2007,"2,007",16-IV-2007 / Madrid,Madrid,1,I.H.C.,289,23,23,14,España,1,1,1,Venezuela,0,0,0,26,31,Ex novio,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 21 / 2007,"2,007",19-IV-2007 / Tudela (Navarra),Navarra,1,F.M.C.T.,290,5,5,1,Ecuador,0,0,0,Ecuador,0,0,0,30,22,Compañeros,1,0,Estrangulamiento,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 22 / 2007,"2,007",21-IV-2007 / Mejorada del Campo (Madrid),Madrid,1,L.T.D.,291,24,24,1,España,1,1,1,España,1,1,1,22,34,Ex compañeros,0,0,Golpes,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 23 / 2007,"2,007",4-V-2007 / Utrera (Sevilla),Sevilla,1,C.G.O.,292,65,12,2,España,1,1,1,España,1,1,1,83,79,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 24 / 2007,"2,007",7-V-2007 / Santa Elena (Jaén),Jaén,1,M.J.M.L.,293,66,7,11,España,1,1,1,España,1,1,1,41,44,Cónyuges,1,1,Arma de fuego,2,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 25 / 2007,"2,007",7-V-2007 / Cabezón de la Sal (Cantabria),Cantabria,1,G.C.Q.,294,4,4,1,Colombia,0,0,0,España,1,1,1,41,35,Compañeros,1,0,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 26 / 2007,"2,007",20-V-2007 / Vícar (Almería),Almería,1,N.I.R.,295,67,10,2,Rumanía,1,0,0,Rumanía,1,0,0,22,27,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 27 / 2007,"2,007",28-V-2007 / La Pobla de Vallbona (València),València,1,S.C.M.,296,35,20,1,España,1,1,1,Ucrania,1,0,0,19,22,Ex novio,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 28 / 2007,"2,007",29-V-2007 / Bolaños de Calatrava (Ciudad Real),Ciudad Real,1,R.N.C.,297,13,6,1,Rumanía,1,0,0,Rumanía,1,0,0,29,33,Cónyuges,1,1,Golpes con objeto,10,1,10,1,Detenido,No,No,0,0,0,1,0
+Víctima no 29 / 2007,"2,007",31-V-2007 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,D.A.C.,298,18,7,1,España,1,1,1,España,1,1,1,23,30,Cónyuges,1,1,Arma de fuego,2,1,2,1,Suicidio,,,0,0,0,1,0
+Víctima no 30 / 2007,"2,007",1-VI-2007 / Albacete,Albacete,1,L.L.,299,14,4,2,Rumanía,1,0,0,Rumanía,1,0,0,51,54,Ex cónyuges,0,0,Arma blanca,4,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 31 / 2007,"2,007",2-VI-2007 / Vitoria-Gasteiz (Araba-Álava),Araba-Álava,0,M.A.V.M.,300,12,1,1,España,1,1,1,España,1,1,1,35,42,Cónyuges,1,1,Arma blanca,1,1,0,0,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 32 / 2007,"2,007",4-VI-2007 / Cartagena (Murcia),Murcia,1,I.Z.G.,301,13,13,4,España,1,1,1,Marruecos,0,0,0,43,38,Compañeros,1,0,Arma blanca,3,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 33 / 2007,"2,007",10-VI-2007 / Los Realejos (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,R.B.,302,19,8,2,Noruega,1,1,0,España,1,1,1,67,66,Cónyuges,1,1,Arma blanca,5,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 34 / 2007,"2,007",11-VI-2007 / Cee (A Coruña),A Coruña,1,L.J.C.S.,303,12,5,1,España,1,1,1,España,1,1,1,65,66,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 35 / 2007,"2,007",17-VI-2007 / Talavera de la Reina (Toledo),Toledo,1,N.P.D.C.,304,15,4,1,Ecuador,0,0,0,Ecuador,0,0,0,26,27,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 36 / 2007,"2,007",14-VI-2007 / Candamo (Asturias),Asturias,1,A.I.G.T.,305,8,8,1,España,1,1,1,España,1,1,1,30,33,Novios,1,0,Golpes,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 37 / 2007,"2,007",17-VI-2007 / Alcoi (Alicante),Alicante,1,M.L.F.O.,306,36,12,1,Portugal,1,1,0,Portugal,1,1,0,44,35,Compañeros,1,0,Estrangulamiento,,0,,0,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 38 / 2007,"2,007",23-VI-2007 / Oleiros (A Coruña),A Coruña,1,E.L.G.,307,13,7,1,España,1,1,1,España,1,1,1,79,74,Cónyuges,1,1,Golpes,,0,,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 39 / 2007,"2,007",28-VI-2007 / Callosa d'en Sarrià (Alicante),Alicante,1,C.O.R.,308,37,13,1,España,1,1,1,España,1,1,1,42,44,Ex cónyuges,0,0,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 40 / 2007,"2,007",11-VII-2007 / Barcelona,Barcelona,0,V.M.G.,309,46,26,8,España,1,1,1,España,1,1,1,76,66,Compañeros,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 41 / 2007,"2,007",10-VII-2007 / Jumilla (Murcia),Murcia,1,M.A.G.C.,310,14,14,1,España,1,1,1,España,1,1,1,30,29,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 42 / 2007,"2,007",10-VII-2007 / Melilla,Melilla,1,A.B.,311,2,2,2,Marruecos,0,0,0,Marruecos,0,0,0,46,65,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 43 / 2007,"2,007",15-VI-2007 / Torreiglesias (Segovia),Segovia,1,M.M.D.R.,312,15,1,1,España,1,1,1,España,1,1,1,48,52,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 44 / 2007,"2,007",18-VII-2007 / Vila-real (Castelló),Castelló,1,M.C.P.C.,313,38,5,1,España,1,1,1,España,1,1,1,45,57,Compañeros,1,0,Estrangulamiento,45,1,57,1,Se entrega,,,0,0,0,1,0
+Víctima no 45 / 2007,"2,007",19-VII-2007 / Madrid,Madrid,1,A.M.S.J.,314,25,25,15,R. Dominicana,0,0,0,R. Dominicana,0,0,0,32,40,Compañeros,1,0,Arma blanca,2,1,2,1,Se entrega,Sí,Sí,0,1,0,1,0
+Víctima no 46 / 2007,"2,007",28-VII-2007 / Badalona (Barcelona),Barcelona,0,N.E.S.,315,47,27,2,España,1,1,1,España,1,1,1,47,51,Cónyuges,1,1,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 47 / 2007,"2,007",31-VII-2007 / Fuensalida (Toledo),Toledo,1,J.M.S.E.,316,16,5,1,España,1,1,1,España,1,1,1,26,31,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 48 / 2007,"2,007",6-VIII-2007 / Santa Úrsula (S.C. de Tenerife),S.C. de Tenerife,1,E.C.A.,317,20,9,2,España,1,1,1,España,1,1,1,56,61,Compañeros,1,0,Arma de fuego,4,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 49 / 2007,"2,007",12-VIII-2007 / Novelda (Alicante),Alicante,1,V.D.,318,39,14,1,Rumanía,1,0,0,Rumanía,1,0,0,44,49,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 50 / 2007,"2,007",19-VIII-2007 / Gandia (València),València,1,S.C.,319,40,21,1,Rumanía,1,0,0,Rumanía,1,0,0,20,22,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 51 / 2007,"2,007",23-VIII-2007 / Beas (Huelva),Huelva,1,F.P.G.,320,68,2,1,España,1,1,1,España,1,1,1,59,67,Compañeros,1,0,Golpes con objeto,4,1,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 52 / 2007,"2,007",25-VIII-2007 / Arona (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,M.M.M.,321,21,10,1,Reino Unido,1,1,0,Reino Unido,1,1,0,65,47,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 53 / 2007,"2,007",26-VIII-2007 / Cambrils (Tarragona),Tarragona,1,M.A.P.,322,48,9,1,Brasil,0,0,0,Brasil,0,0,0,27,30,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 54 / 2007,"2,007",29-VII-2007 / Madrid,Madrid,1,M.T.G.,323,26,26,16,España,1,1,1,España,1,1,1,27,33,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 55 / 2007,"2,007",7-IX-2007 / Parets del Vallès (Barcelona),Barcelona,0,J.C.L.,324,49,28,1,España,1,1,1,España,1,1,1,29,28,Cónyuges,1,1,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 56 / 2007,"2,007",7-IX-2007 / Zaragoza,Zaragoza,1,A.S.T.,325,10,8,5,España,1,1,1,España,1,1,1,64,69,Cónyuges,1,1,Arma blanca,2,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 57 / 2007,"2,007",14-IX-2007 / Reus (Tarragona),Tarragona,1,J.G.M.,326,50,10,2,España,1,1,1,España,1,1,1,57,52,Novios,1,0,Golpes,3,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 58 / 2007,"2,007",15-IX-2007 / Calanda (Teruel),Teruel,1,M.P.M.L.,327,11,2,1,España,1,1,1,España,1,1,1,53,53,Cónyuges,1,1,Arma blanca,4,1,0,0,Detenido,,,0,0,0,1,0
+Víctima no 59 / 2007,"2,007",9-X-2007 / Córdoba,Córdoba,1,F.P.P.,328,69,9,5,España,1,1,1,España,1,1,1,34,36,Ex novios,0,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 60 / 2007,"2,007",13-X-2007 / Dos Hermanas (Sevilla),Sevilla,1,S.R.A.,329,70,13,2,España,1,1,1,Argentina,0,0,0,32,33,Ex novios,0,0,Asfixia,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 61 / 2007,"2,007",20-X-2007 / Madrid,Madrid,1,R.N.C.S.,330,27,27,17,R. Dominicana,0,0,0,R. Dominicana,0,0,0,48,47,Cónyuges,1,1,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 62 / 2007,"2,007",22-X-2007 / Marbella (Málaga),Málaga,1,Y.M.P.V.,331,71,11,2,Ecuador,0,0,0,Rumanía,1,0,0,25,26,Novios,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 63 / 2007,"2,007",29-X-2007 / Pedrajas de San Esteban (Valladolid),Valladolid,1,L.S.C.,332,16,4,1,España,1,1,1,España,1,1,1,58,59,Cónyuges,1,1,Arma blanca,2,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 64 / 2007,"2,007",1-XI-2007 / Roda de Berà (Tarragona),Tarragona,1,E.M.A.F.,333,51,11,1,Paraguay,0,0,0,Paraguay,0,0,0,51,51,Compañeros,1,0,Estrangulamiento,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 65 / 2007,"2,007",3-XI-2007 / Girona,Girona,0,S.L.,334,52,8,3,China,0,0,0,China,0,0,0,69,74,Cónyuges,1,1,Asfixia,1,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 66 / 2007,"2,007",11-XI-2007 / Madrid,Madrid,1,F.S.M.,335,28,28,18,Brasil,0,0,0,,0,0,0,28,30,Compañeros,1,0,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 67 / 2007,"2,007",18-XI-2007 / San Bartolomé de Tirajana (Las Palmas),Las Palmas,1,Y.J.,336,22,12,1,China,0,0,0,China,0,0,0,31,30,Ex compañeros,0,0,Arma blanca,31,1,30,1,Suicidio,,,0,0,0,1,0
+Víctima no 68 / 2007,"2,007",18-XI-2007 / Alicante,Alicante,1,S.O.,337,41,15,2,Rusia,1,0,0,España,1,1,1,30,30,Ex novios,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 69 / 2007,"2,007",21-XI-2007 / Piélagos (Cantabria),Cantabria,1,B.S.F.,338,5,5,1,España,1,1,1,España,1,1,1,76,78,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 70 / 2007,"2,007",28-XI-2007 / Vilanova del Camí (Barcelona),Barcelona,0,M.G.J.,339,53,29,1,Bolivia,0,0,0,Bolivia,0,0,0,28,42,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 71 / 2007,"2,007",16-XII-2007 / Cambados (Pontevedra),Pontevedra,1,M.L.P.F.,340,14,7,1,España,1,1,1,España,1,1,1,43,34,Ex compañeros,0,0,Arma de fuego,3,1,1,1,Detenido,Sí,No,1,1,1,1,0
+Víctima no 1 / 2008,"2,008",4-I-2008 / Coín (Málaga),Málaga,1,D.J.M.H.,341,72,12,1,Reino Unido,1,1,0,Alemania,1,1,0,42,60,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 2 / 2008,"2,008",6-I-2008 / Torrevieja (Alicante),Alicante,1,T.B.,342,42,16,1,Rusia,1,0,0,Ucrania,1,0,0,30,26,Compañeros,1,0,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 3 / 2008,"2,008",17-I-2008 / Alcalá de Henares (Madrid),Madrid,1,Y.B.P.,343,29,29,1,España,1,1,1,Cuba,0,0,0,47,34,Compañeros,1,0,Arma blanca,2,1,1,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 4 / 2008,"2,008",18-I-2008 / Pamplona (Navarra),Navarra,1,T.S.N.,344,6,6,2,Brasil,0,0,0,Brasil,0,0,0,20,23,Compañeros,1,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 5 / 2008,"2,008",22-I-2008 / Alcalá de Henares (Madrid),Madrid,1,A.B.,345,30,30,2,Rumanía,1,0,0,Rumanía,1,0,0,21,21,Ex novios,0,0,Quemada,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 6 / 2008,"2,008",25-I-2008 / Murcia,Murcia,1,M.D.C.S.,346,15,15,5,España,1,1,1,España,1,1,1,54,63,Cónyuges,1,1,Arma blanca,3,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 7 / 2008,"2,008",31-I-2008 / Cangas (Pontevedra),Pontevedra,1,C.F.M.,347,15,6,1,España,1,1,1,España,1,1,1,61,67,Cónyuges,1,1,Asfixia,2,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 8 / 2008,"2,008",4-II-2008 / Guadalajara,Guadalajara,1,A.N.G.,348,17,1,1,España,1,1,1,España,1,1,1,44,41,Cónyuges,1,1,Arma blanca,3,1,2,1,Suicidio,Sí,No,1,1,1,1,0
+Víctima no 9 / 2008,"2,008",8-II-2008 / Cheste (València),València,1,M.L.B.M.,349,43,22,1,España,1,1,1,España,1,1,1,44,46,Compañeros,1,0,,1,1,,0,Detenido,No,No,0,0,0,1,0
+Víctima no 10 / 2008,"2,008",14-II-2008 / Arganda del Rey (Madrid),Madrid,1,M.S.D.E.,350,31,31,1,España,1,1,1,España,1,1,1,47,49,Cónyuges,1,1,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 11 / 2008,"2,008",15-II-2008 / Adeje (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,S.I.R.,351,23,11,1,Bélgica,1,1,0,Italia,1,1,0,45,49,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,,,0,0,0,1,0
+Víctima no 12 / 2008,"2,008",25-II-2008 / Madrid,Madrid,1,L.M.I.,352,32,32,19,Bolivia,0,0,0,Bolivia,0,0,0,22,29,Novios,1,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 13 / 2008,"2,008",26-II-2008 / El Puerto de Santa María (Cádiz),Cádiz,1,M.V.M.J.,353,73,9,1,España,1,1,1,España,1,1,1,49,56,Ex cónyuges,0,0,Arma blanca,3,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 14 / 2008,"2,008",26-II-2008 / Cullera (València),València,1,V.G.S.,354,44,23,1,España,1,1,1,España,1,1,1,44,54,Ex cónyuges,0,0,Arma de fuego,2,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 15 / 2008,"2,008",26-II-2008 / Valladolid,Valladolid,1,M.J.M.C.,355,17,5,3,España,1,1,1,España,1,1,1,54,58,Ex cónyuges,0,0,Arma de fuego,4,1,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 16 / 2008,"2,008",3-III-2008 / Igualada (Barcelona),Barcelona,0,R.B.R.,356,54,30,1,España,1,1,1,España,1,1,1,24,29,Ex compañeros,0,0,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 17 / 2008,"2,008",5-III-2008 / Arande de Duero (Burgos),Burgos,1,H.S.S.,357,18,3,1,España,1,1,1,España,1,1,1,62,73,Compañeros,1,0,Quemada,3,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 18 / 2008,"2,008",14-III-2008 / Albox (Almería),Almería,1,J.C.L.,358,74,11,1,España,1,1,1,España,1,1,1,56,61,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,No,No,0,0,0,1,0
+Víctima no 19 / 2008,"2,008",22-III-2008 / Xixona (Alicante),Alicante,1,L.M.L.,359,45,17,1,España,1,1,1,España,1,1,1,42,49,Compañeros,1,0,Arma blanca,1,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 20 / 2008,"2,008",2-IV-2008 / San Sebastián de los Reyes (Madrid),Madrid,1,M.E.B.G.,360,33,33,1,Colombia,0,0,0,Colombia,0,0,0,37,37,Ex compañeros,0,0,Arma blanca,2,1,2,1,Intento suicidio,,,0,0,0,1,0
+Víctima no 21 / 2008,"2,008",8-IV-2008 / Fraga (Huesca),Huesca,1,G.R.L.,361,12,2,1,Brasil,0,0,0,España,1,1,1,27,27,Compañeros,1,0,Arrojada al vacío,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 22 / 2008,"2,008",10-IV-2008 / Alovera (Guadalajara),Guadalajara,1,S.J.B.,362,16,2,1,Argentina,0,0,0,España,1,1,1,33,34,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 23 / 2008,"2,008",23-IV-2008 / Pilar de la Horadada (Alicante),Alicante,1,L.J.J.,363,46,18,1,España,1,1,1,Ecuador,0,0,0,18,30,Ex novios,0,0,Golpes,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 24 / 2008,"2,008",26-IV-2008 / Aspe (Alicante),Alicante,1,X.D.,364,47,19,1,China,0,0,0,China,0,0,0,17,26,Novios,1,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 25 / 2008,"2,008",10-V-2008 / Jerez de la Frontera (Cádiz),Cádiz,1,M.J.L.L.,365,75,10,1,España,1,1,1,España,1,1,1,66,76,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 26 / 2008,"2,008",10-V-2008 / Zamora,Zamora,1,M.J.O.S.,366,19,1,1,España,1,1,1,España,1,1,1,39,43,Cónyuges,1,1,Arma blanca,3,1,2,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 27 / 2008,"2,008",20-V-2008 / Sabadell (Barcelona),Barcelona,0,R.M.G.,367,55,31,2,España,1,1,1,España,1,1,1,39,37,Cónyuges,1,1,Arma de fuego,2,1,2,1,Intento suicidio,,,0,0,0,1,0
+Víctima no 28 / 2008,"2,008",6-VI-2008 / Logroño (La Rioja),La Rioja,1,X.A.O.,368,4,4,2,Colombia,0,0,0,Camerún,0,0,0,25,33,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,0
+Víctima no 29 / 2008,"2,008",15-VI-2008 / Castelló d'Empúries (Girona),Girona,0,F.C.M.R.,369,56,9,1,Marruecos,0,0,0,Marruecos,0,0,0,28,33,Cónyuges,1,1,Golpes,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 30 / 2008,"2,008",22-VI-2008 / Vilanova del Camí (Barcelona),Barcelona,0,F.L.,370,57,32,2,Marruecos,0,0,0,Marruecos,0,0,0,52,45,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 31 / 2008,"2,008",22-VI-2008 / Carcabuey (Córdoba),Córdoba,1,P.R.R.,371,76,10,1,España,1,1,1,España,1,1,1,81,78,Cónyuges,1,1,Estrangulamiento,1,1,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 32 / 2008,"2,008",28-VI-2008 / Las Rozas (Madrid),Madrid,1,G.T.C.,372,34,34,1,Bolivia,0,0,0,Bolivia,0,0,0,32,38,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 33 / 2008,"2,008",11-VII-2008 / Yecla (Murcia),Murcia,1,J.S.A.,373,16,16,1,España,1,1,1,España,1,1,1,39,43,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 34 / 2008,"2,008",12-VII-2008 / Ciempozuelos (Madrid),Madrid,1,M.J.S.T.,374,35,35,3,España,1,1,1,R. Dominicana,0,0,0,37,42,Ex novios,0,0,Arma blanca,2,1,1,1,Suicidio,No,No,0,0,0,1,0
+Víctima no 35 / 2008,"2,008",20-VII-2008 / La Torre de Claramunt (Barcelona),Barcelona,0,E.G.M.,375,58,33,1,España,1,1,1,España,1,1,1,40,32,Novios,1,0,Golpes,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 36 / 2008,"2,008",28-VII-2008 / Logroño (La Rioja),La Rioja,1,T.S.,376,5,5,3,Rumanía,1,0,0,Rumanía,1,0,0,49,52,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 37 / 2008,"2,008",31-VII-2008 / Gijón (Asturias),Asturias,1,M.L.R.,377,9,9,3,R. Dominicana,0,0,0,España,1,1,1,37,34,Ex novios,0,0,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,0
+Víctima no 38 / 2008,"2,008",5-VIII-2008 / Figueres (Girona),Girona,0,D.G.Z.G.,378,59,10,1,Honduras,0,0,0,Venezuela,0,0,0,20,32,Ex novios,0,0,Estrangulamiento,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 39 / 2008,"2,008",7-VIII-2008 / Villamayor (Salamanca),Salamanca,1,M.S.C.R.,379,20,2,1,España,1,1,1,España,1,1,1,18,19,Novios,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 40 / 2008,"2,008",15-VIII-2008 / Baños de Ebro (Araba/Álava),Araba/Álava,0,M.E.A.M.,380,13,2,1,España,1,1,1,España,1,1,1,72,72,Cónyuges,1,1,Arma blanca,3,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 41 / 2008,"2,008",17-VIII-2008 / Vigo (Pontevedra),Pontevedra,1,A.C.,381,16,9,1,Brasil,0,0,0,Brasil,0,0,0,25,44,Cónyuges,1,1,Golpes con objeto,1,1,1,1,Se entrega,,,0,0,0,1,0
+Víctima no 42 / 2008,"2,008",18-VIII-2008 / San Miguel de Abona (S. C. de Tenerife),S. C. de Tenerife,1,K.Z.,382,24,12,1,Letonia,1,0,0,Letonia,1,0,0,26,44,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 43 / 2008,"2,008",18-VII-2008 / Ontinyent (València),València,1,B.O.P.A.,383,48,24,1,Ecuador,0,0,0,Ecuador,0,0,0,42,38,Compañeros,1,0,Arma de fuego,3,1,1,1,Suicidio,,,0,0,0,1,0
+Víctima no 44 / 2008,"2,008",20-VIII-2008 / Pamplona (Navarra),Navarra,1,M.B.V.,384,7,7,3,España,1,1,1,España,1,1,1,64,81,Cónyuges,1,1,,,0,,0,Detenido,,,0,0,0,1,0
+Víctima no 45 / 2008,"2,008",31-VIII-2008 / Madrid,Madrid,1,N.J.B.P.,385,36,36,20,España,1,1,1,España,1,1,1,53,52,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,No,No,0,0,0,1,0
+Víctima no 46 / 2008,"2,008",12-IX-2008 / Valladolid,Valladolid,1,E.M.M.J.,386,21,6,4,España,1,1,1,España,1,1,1,21,29,Novios,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 47 / 2008,"2,008",13-IX-2008 / Marratxí (Illes Balears),Illes Balears,1,L.G.N.,387,15,15,1,España,1,1,1,España,1,1,1,28,31,Compañeros,1,0,Golpes,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 48 / 2008,"2,008",16-IX-2008 / L'Hospitalet de Llobregat (Barcelona),Barcelona,0,F.C.M.,388,60,34,2,España,1,1,1,España,1,1,1,46,47,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 49 / 2008,"2,008",19-IX-2008 / Madrid,Madrid,1,N.S.,389,37,37,21,Rusia,1,0,0,Argentina,0,0,0,27,44,Cónyuges,1,1,Arma blanca,1,1,1,1,Huido,,,0,0,0,1,0
+Víctima no 50 / 2008,"2,008",22-IX-2008 / Pedrajas de San Esteban (Valladolid),Valladolid,1,M.V.,390,22,7,2,Rumanía,1,0,0,Rumanía,1,0,0,42,43,Ex compañeros,0,0,Arma blanca,1,1,0,0,Se entrega,,,0,0,0,1,0
+Víctima no 51 / 2008,"2,008",23-IX-2008 / Villanueva de la Cañada (Madrid),Madrid,1,C.H.L.,391,38,38,3,Alemania,1,1,0,España,1,1,1,66,65,Cónyuges,1,1,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 52 / 2008,"2,008",27-IX-2008 / València,València,1,K.A.J.G.,392,49,25,6,Bolivia,0,0,0,Bolivia,0,0,0,35,38,Ex cónyuges,0,0,Arma blanca,4,1,4,1,Detenido,,,0,0,0,1,0
+Víctima no 53 / 2008,"2,008",28-IX-2008 / Nerja (Málaga),Málaga,1,C.N.C.O.,393,77,13,2,Argentina,0,0,0,Marruecos,0,0,0,25,29,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 54 / 2008,"2,008",1-X-2008 / Alcantarilla (Murcia),Murcia,1,V.F.,394,17,17,1,Brasil,0,0,0,España,1,1,1,23,34,Compañeros,1,0,Compañeros,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 55 / 2008,"2,008",2-X-2008 / Granada,Granada,1,E.G.A.,395,78,12,4,España,1,1,1,España,1,1,1,34,35,Compañeros,1,0,Compañeros,0,0,0,0,Suicidio,,,0,0,0,1,0
+Víctima no 56 / 2008,"2,008",5-X-2008 / Santurtzi (Bizkaia),Bizkaia,0,D.D.,396,14,11,2,Sierra Leona,0,0,0,España,1,1,1,26,32,Cónyuges,1,1,Golpes,1,1,1,1,Detenido,,,0,0,0,1,0
+Víctima no 57 / 2008,"2,008",11-X-2008 / Estella (Navarra),Navarra,1,M.P.P.E.,397,8,8,1,España,1,1,1,España,1,1,1,50,50,Ex compañeros,0,0,Arma blanca,2,1,0,0,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 58 / 2008,"2,008",14-X-2008 / Motril (Granada),Granada,1,R.G.R.,398,79,13,1,España,1,1,1,España,1,1,1,41,51,Cónyuges,1,1,Radial,3,1,3,1,Suicidio,Sí,No,1,1,1,1,0
+Víctima no 59 / 2008,"2,008",21-X-2008 / Jerez de la Frontera (Cádiz),Cádiz,1,Z.P.,399,80,11,2,China,0,0,0,China,0,0,0,35,36,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 60 / 2008,"2,008",2-XI-2008 / Abarán (Murcia),Murcia,1,M.L.F.A.,400,18,18,1,Honduras,0,0,0,Perú,0,0,0,41,74,Ex novio,0,0,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 61 / 2008,"2,008",4-XI-2008 / Alcorcón (Madrid),Madrid,1,H.M.P.,401,39,39,1,España,1,1,1,España,1,1,1,72,74,Cónyuges,1,1,Asfixia,3,1,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 62 / 2008,"2,008",9-XI-2008 / Nigrán (Pontevedra),Pontevedra,1,M.T.C.T.,402,17,10,2,España,1,1,1,España,1,1,1,43,37,Ex compañeros,0,0,Arma blanca,4,1,2,1,Detenido,,,0,0,0,1,0
+Víctima no 63 / 2008,"2,008",11-XI-2008 / Cambre (A Coruña),A Coruña,1,F.M.S.,403,18,7,1,Brasil,0,0,0,España,1,1,1,30,43,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,,,0,0,0,1,0
+Víctima no 64 / 2008,"2,008",29-XI-2008 / Ponte Caldelas (Pontevedra),Pontevedra,1,R.P.A.,404,19,11,1,Brasil,0,0,0,España,1,1,1,57,60,Novios,1,0,Golpes con objeto,4,1,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 65 / 2008,"2,008",30-XI-2008 / València,València,1,R.L.A.,405,50,26,7,España,1,1,1,Colombia,0,0,0,25,33,Cónyuges,1,1,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 66 / 2008,"2,008",6-XII-2008 / Gandia (València),València,1,S.A.A.,406,51,27,2,Brasil,0,0,0,Marruecos,0,0,0,36,26,Novios,1,0,Golpes,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,0
+Víctima no 67 / 2008,"2,008",9-XII-2008 / Sigüenza (Guadalajara),Guadalajara,1,M.M.M.A.,407,19,3,1,España,1,1,1,España,1,1,1,27,27,Ex novios,0,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,0
+Víctima no 68 / 2008,"2,008",10-XII-2008 / Arico (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,G.M.M.M.,408,25,13,1,España,1,1,1,España,1,1,1,71,77,Compañero,1,0,Golpes,0,0,0,0,Detenido,Sí,No,1,1,1,1,0
+Víctima no 69 / 2008,"2,008",16-XII-2008 / Vilafranca del Penedès (Barcelona),Barcelona,0,P.T.M.,409,61,35,2,España,1,1,1,España,1,1,1,37,39,Ex cónyuges,0,0,Arma blanca,2,1,2,1,Suicidio,Sí,Sí,0,1,0,1,0
+Víctima no 70 / 2008,"2,008",18-XII-2008 / Torà (Lleida),Lleida,0,A.M.G.S.,410,62,6,1,España,1,1,1,España,1,1,1,50,50,Cónyuges,1,1,Arma de fuego,1,1,0,0,Se entrega,No,No,0,0,0,1,0
+Víctima no 71 / 2008,"2,008",20-XII-2008 / Portas (Pontevedra),Pontevedra,1,M.C.B.R.,411,20,12,1,España,1,1,1,España,1,1,1,42,49,Cónyuges,1,1,Estrangulamiento,6,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 72 / 2008,"2,008",24-XII-2008 / San Bartolomé de Tirajana (Las Palmas),Las Palmas,1,A.M.,412,26,13,2,Rep. Checa,1,0,0,España,1,1,1,28,37,Compañeros,1,0,Estrangulamiento,,0,,0,Suicidio,,,0,0,0,1,0
+Víctima no 73 / 2008,"2,008",24-XII-2008 / Neda (A Coruña),A Coruña,1,M.F.M.,413,21,8,1,España,1,1,1,España,1,1,1,63,74,Cónyuges,1,1,Golpes con objeto,1,1,0,0,Intento suicidio,No,No,0,0,0,1,0
+Víctima no 74 / 2008,"2,008",28-XII-2008 / Renteria (Gipuzkoa),Gipuzkoa,0,C.R.R.,414,15,2,1,Venezuela,0,0,0,Venezuela,0,0,0,35,29,Compañeros,1,0,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,0
+Víctima no 75 / 2008,"2,008",28-XII-2008 / Las Palmas,Las Palmas,1,J.R.D.,415,27,14,5,Bolivia,0,0,0,Bolivia,0,0,0,24,28,Novios,1,0,Golpes,0,0,0,0,Detenido,,,0,0,0,1,0
+Víctima no 76 / 2008,"2,008",29-XII-2008 / Cornellà de Llobregat (Barcelona),Barcelona,0,H.F.,416,63,36,1,Bosnia y H.,1,0,0,Bosnia y H.,1,0,0,52,59,Cónyuges,1,1,Golpes con objeto,7,1,6,1,Se entrega,Sí,No,1,1,1,1,0
+Víctima no 1 / 2009,"2,009",5-II-2009 / Parla (Madrid),Madrid,1,O.E.G.C.,417,40,40,2,Ecuador,0,0,0,Ecuador,0,0,0,27,33,Ex novios,0,0,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 2 / 2009,"2,009",9-II-2009 / Sevilla,Sevilla,1,C.M.R.,418,81,14,4,España,1,1,1,España,1,1,1,30,28,Cónyuges,1,1,Arma blanca,2,1,2,1,Intento suicidio,Sí,No,1,1,1,1,1
+Víctima no 3 / 2009,"2,009",20-II-2009 / Rociana del Condado (Huelva),Huelva,1,J.M.C.R.,419,82,3,1,España,1,1,1,España,1,1,1,35,38,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 4 / 2009,"2,009",20-II-2009 / Madrid,Madrid,1,M.N.M.G.,420,41,41,22,España,1,1,1,España,1,1,1,35,36,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 5 / 2009,"2,009",26-II-2009 / Lanjarón (Granada),Granada,1,C.P.E.,421,83,14,1,España,1,1,1,España,1,1,1,55,66,Ex cónyuges,0,0,Atropello,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 6 / 2009,"2,009",6-III-2009 / Beneixida (València),València,1,F.D.M.,422,52,28,1,España,1,1,1,Alemania,1,1,0,66,57,Cónyuges,1,1,Estrangulamiento,,0,,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 7 / 2009,"2,009",12-III-2009 / Alahurín de la Torre (Málaga),Málaga,1,M.J.C.F.,423,84,4,1,España,1,1,1,España,1,1,1,30,,Novios,1,0,Golpes con objeto,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 8 / 2009,"2,009",15-III-2009 / Altafulla (Tarragona),Tarragona,1,M.M.C.J.,424,64,12,1,España,1,1,1,España,1,1,1,26,39,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 9 / 2009,"2,009",21-III-2009 / San Cristóbal de la Laguna (S.C. de Tenerife),S.C. de Tenerife,1,I.C.R.,425,28,14,3,España,1,1,1,España,1,1,1,37,46,Ex compañeros,0,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 10 / 2009,"2,009",22-III-2009 / Castelló,Castelló,1,F.S.P.Q.,426,53,6,1,Colombia,0,0,0,España,1,1,1,44,50,Cónyuges,1,1,Estrangulamiento,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 11 / 2009,"2,009",24-III-2009 / Gernika (Bizkaia),Bizkaia,0,M.I.J.B.,427,16,12,1,España,1,1,1,España,1,1,1,44,46,Cónyuges,1,1,Arma blanca,4,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 12 / 2009,"2,009",3-IV-2009 / Piñar (Granada),Granada,1,M.F.J.,428,85,15,1,España,1,1,1,España,1,1,1,75,76,Cónyuges,1,1,Arma de fuego,7,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 13 / 2009,"2,009",10-IV-2009 / Cáceres,Cáceres,1,I.A.B.,429,5,3,1,España,1,1,1,España,1,1,1,54,66,Ex cónyuges,0,0,Asfixia,4,1,0,0,Intento suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 14 / 2009,"2,009",9-V-2009 / Irun (Gipuzkoa),Gipuzkoa,0,Y.Z.R.R.,430,17,3,2,Colombia,0,0,0,Colombia,0,0,0,37,37,Ex cónyuges,0,0,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 15 / 2009,"2,009",10-V-2009 / Badalona (Barcelona),Barcelona,0,M.Z.,431,63,37,3,Marruecos,0,0,0,Marruecos,0,0,0,32,60,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 16 / 2009,"2,009",11-V-2009 / Guía de Isora (S. C. de Tenerife),S. C. de Tenerife,1,C.R.D.H.,432,29,15,1,España,1,1,1,España,1,1,1,45,47,Ex cónyuges,0,0,Golpes,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 17 / 2009,"2,009",20-V-2009 / Albox (Almería),Almería,1,M.C.R.,433,86,12,2,España,1,1,1,España,1,1,1,42,48,Cónyuges,1,1,Arma blanca,2,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 18 / 2009,"2,009",20-V-2009 / Tacoronte (S. C. de Tenerife),S. C. de Tenerife,1,E.E.F.R.,434,30,16,1,España,1,1,1,España,1,1,1,34,38,Ex compañeros,0,0,Arma blanca,0,0,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 19 / 2009,"2,009",26-V-2009 / Barcelona,Barcelona,0,W.Q.,435,66,38,9,China,0,0,0,China,0,0,0,20,26,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 20 / 2009,"2,009",27-V-2009 / Castelló,Castelló,1,M.F.G.B.,436,54,7,2,El Salvador,0,0,0,El Salvador,0,0,0,36,36,Compañeros,1,0,Estrangulamiento,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 21 / 2009,"2,009",29-V-2009 / Orihuela (Alicante),Alicante,1,A.L.F.,437,55,20,3,Irlanda,1,1,0,Reino Unido,1,1,0,20,23,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 22 / 2009,"2,009",31-V-2009 / Malgrat de Mar (Barcelona),Barcelona,0,N.H.,438,66,39,1,Bosnia y H.,1,0,0,Holanda,1,1,0,21,26,Cónyuges,1,1,Arma blanca,3,1,3,1,Intento Suicidio,No,No,0,0,0,1,1
+Víctima no 23 / 2009,"2,009",4-VI-2009 / Abrera (Barcelona),Barcelona,0,M.T.G.S.,439,68,40,1,España,1,1,1,Brasil,0,0,0,32,23,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 24 / 2009,"2,009",12-VI-2009 / Elche (Alicante),Alicante,1,M.P.M.G.,440,56,21,3,España,1,1,1,España,1,1,1,34,50,Compañeros,1,0,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 25 / 2009,"2,009",14-VI-2009 / Parla (Madrid),Madrid,1,M.D.C.L.,441,42,42,3,España,1,1,1,España,1,1,1,79,83,Cónyuges,1,1,Golpes con objeto,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 26 / 2009,"2,009",15-VI-2009 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,M.R.R.D.,442,31,15,6,España,1,1,1,España,1,1,1,55,58,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2009,"2,009",20-VI-2009 / Fuenlabrada (Madrid),Madrid,1,N.Y.A.M.,443,43,43,1,R. Dominicana,0,0,0,Bolivia,0,0,0,22,23,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 28 / 2009,"2,009",1-VII-2009 / Los Palacios y Villafranca (Sevilla),Sevilla,1,I.P.C.,444,87,15,1,España,1,1,1,España,1,1,1,58,63,Compañeros,1,0,Inmersión,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 29 / 2009,"2,009",15-VII-2009 / Ceuta,Ceuta,1,E.C.A.L.,445,2,2,2,España,1,1,1,El Salvador,0,0,0,23,32,Compañeros,1,0,Estrangulamiento,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 30 / 2009,"2,009",16-VII-2009 / A Coruña,A Coruña,1,M.L.T.P.,446,22,9,3,Perú,0,0,0,Perú,0,0,0,38,44,Ex compañeros,0,0,Arma blanca,2,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 31 / 2009,"2,009",25-VII-2009 / Chozas de Canales (Toledo),Toledo,1,E.M.R.C.,447,20,6,1,España,1,1,1,Portugal,1,1,0,33,26,Ex compañeros,0,0,Golpes con objeto,2,1,2,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 32 / 2009,"2,009",27-VII-2009 / Cartagena (Murcia),Murcia,1,M.E.B.P.,448,19,19,5,España,1,1,1,España,1,1,1,48,66,Cónyuges,1,1,Arma de fuego,2,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 33 / 2009,"2,009",28-VII-2009 / Ronda (Málaga),Málaga,1,C.B.J.,449,88,15,3,España,1,1,1,España,1,1,1,52,56,Cónyuges,1,1,Arma de fuego,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 34 / 2009,"2,009",3-VIII-2009 / Tolox (Málaga),Málaga,1,A.E.V.A.,450,89,16,1,España,1,1,1,España,1,1,1,66,71,Cónyuges,1,1,Arma blanca,5,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 35 / 2009,"2,009",7-VIII-2009 / Coristanco (A Coruña),A Coruña,1,U.P.L.,451,23,10,1,España,1,1,1,España,1,1,1,74,77,Ex cónyuges,0,0,Golpes,8,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 36 / 2009,"2,009",24-VIII-2009 / Toén (Ourense),Ourense,1,L.A.P.,452,24,2,1,España,1,1,1,España,1,1,1,19,32,Ex novios,0,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2009,"2,009",24-VIII-2009 / Barcelona,Barcelona,0,N.R.C.,453,69,41,10,España,1,1,1,España,1,1,1,22,20,Compañeros,1,0,Arma de fuego,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 38 / 2009,"2,009",26-VIII-2009 / Molina de Segura (Murcia),Murcia,1,G.B.F.,454,20,20,3,Bolivia,0,0,0,Colombia,0,0,0,27,40,Compañeros,1,0,Arrojada al vacío,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 39 / 2009,"2,009",30-VIII-2009 / Badalona (Barcelona),Barcelona,0,M.R.V.H.,455,70,42,4,Colombia,0,0,0,Colombia,0,0,0,42,47,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 40 / 2009,"2,009",3-IX-2009 / Vélez-Rubio (Almería),Almería,1,I.S.S.,456,90,13,2,España,1,1,1,España,1,1,1,44,61,Ex compañeros,0,0,Arma de fuego,3,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 41 / 2009,"2,009",6-IX-2009 / Ondara (Alicante),Alicante,1,E.R.S.C.,457,57,22,1,Ecuador,0,0,0,Ecuador,0,0,0,34,44,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 42 / 2009,"2,009",7-XI-2009 / Utiel (València),València,1,I.G.H.,458,58,29,1,España,1,1,1,España,1,1,1,32,39,Cónyuges,1,1,Arma de fuego,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 43 / 2009,"2,009",12-IX-2009 / Granadilla de Abona (S. C. de Tenerife),S. C. de Tenerife,1,M.F.L.F.,459,32,17,1,Uruguay,0,0,0,Uruguay,0,0,0,31,37,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 44 / 2009,"2,009",16-IX-2009 / Ávila,Ávila,1,G.R.P.C.,460,23,3,3,Ecuador,0,0,0,Ecuador,0,0,0,25,26,Cónyuges,1,1,Asfixia,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 45 / 2009,"2,009",21-IX-2009 / Sant Pere de Ribes (Barcelona),Barcelona,0,N.C.S.,461,71,43,1,Bolivia,0,0,0,Bolivia,0,0,0,27,30,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 46 / 2009,"2,009",5-X-2009 / Vila-Seca (Tarragona),Tarragona,1,J.R.B.,462,72,13,1,España,1,1,1,España,1,1,1,48,45,Cónyuges,1,1,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 47 / 2009,"2,009",5-X-2009 / San Fulgencio (Alicante),Alicante,1,H.A.R.,463,59,23,2,Reino Unido,1,1,0,Reino Unido,1,1,0,58,70,Cónyuges,1,1,Arma de fuego,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 48 / 2009,"2,009",9-X-2009 / Reus (Tarragona),Tarragona,1,R.R.G.,464,73,14,3,España,1,1,1,España,1,1,1,40,22,Ex compañeros,0,0,Asfixia,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 49 / 2009,"2,009",12-X-2009 / Santanyí (Illes Balears),Illes Balears,1,S.B.C.,465,16,16,2,Bulgaria,1,0,0,Bulgaria,1,0,0,36,47,Compañeros,1,0,Estrangulamiento,36,1,47,1,Detenido,No,No,0,0,0,1,1
+Víctima no 50 / 2009,"2,009",16-X-2009 / Marbella (Málaga),Málaga,1,I.P.,466,91,17,3,Rumanía,1,0,0,Rumanía,1,0,0,26,30,Ex compañeros,0,0,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 51 / 2009,"2,009",23-X-2009 / Córdoba,Córdoba,1,C.F.J.,467,92,11,6,España,1,1,1,España,1,1,1,61,66,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 52 / 2009,"2,009",2-XI-2009 / Lardero (La Rioja),La Rioja,1,M.V.A.C.,468,6,6,1,España,1,1,1,España,1,1,1,34,36,Ex cónyuges,0,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 53 / 2009,"2,009",3-XII-2009 / Cóbdar (Almería),Almería,1,H.S.M.,469,93,14,1,España,1,1,1,España,1,1,1,67,72,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 54 / 2009,"2,009",3-XII-2009 / Madrid,Madrid,1,N.Y.M.,470,44,44,23,Bolivia,0,0,0,Bolivia,0,0,0,19,35,Exnovios,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 55 / 2009,"2,009",15-XII-2009 / Catadau (València),València,1,M.B.T.,471,60,30,1,España,1,1,1,España,1,1,1,80,87,Cónyuges,1,1,Golpes con objeto,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 56 / 2009,"2,009",25-XII-2009 / Huelva,Huelva,1,A.H.G.,472,94,4,2,Colombia,0,0,0,Cuba,0,0,0,42,21,Ex novios,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 57 / 2009,"2,009",28-XII-2009 / Coín (Málaga),Málaga,1,J.B.,473,95,18,2,Lituania,1,0,0,Lituania,1,0,0,25,28,Cónyuges,1,1,Asfixia,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 1 / 2010,"2,010",3-I-2010 / El Cuervo de Sevilla (Sevilla),Sevilla,1,J.R.Z.,474,96,16,1,España,1,1,1,España,1,1,1,45,54,Cónyuges,1,1,Asfixia,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 2 / 2010,"2,010",20-I-2010 / Palma de Mallorca (Illes Balears),Illes Balears,1,J.M.R.B.,475,17,17,10,España,1,1,1,España,1,1,1,42,53,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 3 / 2010,"2,010",21-I-2010 / Brunete (Madrid),Madrid,1,I.S.F.,476,45,45,1,España,1,1,1,España,1,1,1,36,34,Ex novios,0,0,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 4 / 2010,"2,010",9-II-2010 / Alvover (Tarragona),Tarragona,1,V.S.,477,74,15,1,Bielorrusia,1,0,0,España,1,1,1,35,40,Cónyuges,1,1,Arma blanca,3,1,3,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 5 / 2010,"2,010",18-II-2010 / Leganés (Madrid),Madrid,1,M.M.K.,478,46,46,1,Bulgaria,1,0,0,Bulgaria,1,0,0,25,34,Ex compañeros,0,0,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 6 / 2010,"2,010",18-II-2010 / Almería,Almería,1,M.R.E.,479,97,15,2,Bolivia,0,0,0,Bolivia,0,0,0,26,31,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 7 / 2010,"2,010",27-II-2010 / Oviedo (Asturias),Asturias,1,I.L.R.,480,10,10,5,España,1,1,1,España,1,1,1,60,64,Cónyuges,1,1,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 8 / 2010,"2,010",4-III-2010 / Burgos,Burgos,1,I.B.F.,481,24,4,3,España,1,1,1,España,1,1,1,27,34,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 9 / 2010,"2,010",15-III-2010 / Granadilla de Abona (S. C. de Tenerife),S. C. de Tenerife,1,A.T.,482,33,18,2,Rusia,1,0,0,Perú,0,0,0,36,75,Ex compañeros,0,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 10 / 2010,"2,010",18-III-2010 / Huelva,Huelva,1,J.E.M.B.,483,98,5,3,España,1,1,1,España,1,1,1,56,58,Ex cónyuges,0,0,Arma blanca,3,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 11 / 2010,"2,010",27-III-2010 / Vic (Barcelona),Barcelona,0,C.M.T.,484,75,44,1,España,1,1,1,España,1,1,1,33,35,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 12 / 2010,"2,010",28-III-2010 / Atzeneta del Maestrat (Castelló),Castelló,1,T.E.A.,485,61,8,1,España,1,1,1,España,1,1,1,60,65,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 13 / 2010,"2,010",28-III-2010 / Lucainena de las Torres (Almería),Almería,1,C.I.G.,486,99,16,1,España,1,1,1,España,1,1,1,48,49,Cónyuges,1,1,Arma de fuego,3,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 14 / 2010,"2,010",3-IV-2010 / Valladolid,Valladolid,1,S.T.Z.,487,25,8,5,Argentina,0,0,0,España,1,1,1,52,59,Compañeros,1,0,Arma blanca,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 15 / 2010,"2,010",4-IV-2010 / Burgos,Burgos,1,M.M.C.A.,488,26,5,4,España,1,1,1,España,1,1,1,54,58,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 16 / 2010,"2,010",6-IV-2010 / Málaga,Málaga,1,M.V.O.M.,489,100,19,5,España,1,1,1,España,1,1,1,64,78,Compañeros,1,0,Arma blanca,3,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 17 / 2010,"2,010",9-IV-2010 / Oviedo (Asturias),Asturias,1,E.R.A.,490,11,11,6,España,1,1,1,Portugal,1,1,0,47,39,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 18 / 2010,"2,010",11-IV-2010 / Zaragoza,Zaragoza,1,V.I.G.,491,13,9,6,R. Dominicana,0,0,0,R. Dominicana,0,0,0,30,43,Compañeros,1,0,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 19 / 2010,"2,010",11-IV-2010 / Alicante,Alicante,1,F.Z.B.,492,62,24,3,Argelia,0,0,0,Argelia,0,0,0,25,31,Ex novios,0,0,Arma de fuego,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 20 / 2010,"2,010",14-IV-2010 / Madrid,Madrid,1,M.A.F.A.,493,47,47,24,Ecuador,0,0,0,Ecuador,0,0,0,24,36,Ex novios,0,0,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 21 / 2010,"2,010",20-IV-2010 / Gijón (Asturias),Asturias,1,M.I.G.P.,494,12,12,4,España,1,1,1,España,1,1,1,58,64,Cónyuges,1,1,Arma de fuego,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 22 / 2010,"2,010",29-IV-2010 / Museros (València),València,1,I.R.P.,495,63,31,1,España,1,1,1,Bulgaria,1,0,0,56,50,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 23 / 2010,"2,010",10-V-2010 / Granadilla de Abona (S. C. de Tenerife),S. C. de Tenerife,1,A.G.L.P.,496,34,19,3,Ecuador,0,0,0,Ecuador,0,0,0,37,33,Cónyuges,1,1,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 24 / 2010,"2,010",11-V-2010 / Murcia,Murcia,1,A.G.P.,497,21,21,6,España,1,1,1,España,1,1,1,67,62,Cónyuges,1,1,Golpes con objeto,5,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 25 / 2010,"2,010",13-V-2010 / Terrassa (Barcelona),Barcelona,0,F.B.,498,76,45,2,Marruecos,0,0,0,Marruecos,0,0,0,28,41,Cónyuges,1,1,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 26 / 2010,"2,010",17-V-2010 / Sevilla,Sevilla,1,A.J.C.,499,101,17,5,Ecuador,0,0,0,Ecuador,0,0,0,49,38,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2010,"2,010",31-V-2010 / Gijón (Asturias),Asturias,1,M.D.R.B.,500,13,13,5,España,1,1,1,España,1,1,1,54,62,Cónyuges,1,1,Asfixia,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 28 / 2010,"2,010",31-V-2010 / Pruna (Sevilla),Sevilla,1,G.B.M.,501,102,18,1,España,1,1,1,España,1,1,1,40,35,Ex compañeros,0,0,Arma blanca,3,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 29 / 2010,"2,010",31-V-2010 / Salt (Girona),Girona,0,F.B.,502,77,11,1,Marruecos,0,0,0,Marruecos,0,0,0,47,53,Cónyuges,1,1,Arma blanca,4,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 30 / 2010,"2,010",4-VI-2010 / Almería,Almería,1,M.G.C.,503,103,17,3,España,1,1,1,España,1,1,1,35,35,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 31 / 2010,"2,010",6-VI-2010 / Salt (Girona),Girona,0,M.G.M.,504,78,12,2,España,1,1,1,España,1,1,1,32,30,Novios,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 32 / 2010,"2,010",16-VI-2010 / Pilar de la Horadada (Alicante),Alicante,1,I.E.F.,505,64,25,2,Alemania,1,1,0,Alemania,1,1,0,62,60,Ex compañeros,0,0,Golpes con objeto,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 33 / 2010,"2,010",22-VI-2010 / San Cristóbal de la Laguna (S. C. de Tenerife),S. C. de Tenerife,1,I.D.B.B.,506,35,20,4,España,1,1,1,España,1,1,1,47,48,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 34 / 2010,"2,010",1-VII-2010 / Pinos Puente (Granada),Granada,1,R.R.C.,507,104,16,2,España,1,1,1,España,1,1,1,41,67,Ex compañeros,0,0,Golpes con objeto,4,1,3,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 35 / 2010,"2,010",4-VII-2010 / Landete (Cuenca),Cuenca,1,F.L.M.,508,21,2,1,España,1,1,1,España,1,1,1,68,77,Cónyuges,1,1,Arma de fuego,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 36 / 2010,"2,010",4-VII-2010 / El Puerto de Santa María (Cádiz),Cádiz,1,M.G.G.,509,105,12,2,España,1,1,1,España,1,1,1,62,68,Cónyuges,1,1,Golpes,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 37 / 2010,"2,010",6-VII-2010 / Mogán (Las Palmas),Las Palmas,1,S.M.S.,510,36,16,1,Reino Unido,1,1,0,Reino Unido,1,1,0,23,36,Compañeros,1,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 38 / 2010,"2,010",7-VII-2010 / Arona (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,E.K.B.,511,37,21,2,Hungría,1,0,0,Hungría,1,0,0,37,38,Cónyuges,1,1,Golpes con objeto,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 39 / 2010,"2,010",7-VII-2010 / Barcelona,Barcelona,0,A.V.Z.L.,512,79,46,11,Ecuador,0,0,0,Ecuador,0,0,0,27,33,Novios,1,0,Estrangulamiento,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 40 / 2010,"2,010",11-VII-2010 / Villanueva de la Jara (Cuenca),Cuenca,1,Z.G.,513,22,3,1,Marruecos,0,0,0,Marruecos,0,0,0,33,44,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 41 / 2010,"2,010",16-VII-2010 / Zaragoza,Zaragoza,1,C.C.Y.S.,514,14,10,7,Ecuador,0,0,0,Ecuador,0,0,0,49,49,Ex compañeros,0,0,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 42 / 2010,"2,010",17-VIII-2010 / La Orotava (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,M.C.L.C.,515,38,22,1,España,1,1,1,España,1,1,1,50,52,Compañeros,1,0,Golpes con objeto,1,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 43 / 2010,"2,010",25-VII-2010 / Bilbao (Bizkaia),Bizkaia,0,A.A.J.,516,18,13,4,España,1,1,1,España,1,1,1,36,42,Ex compañeros,0,0,Golpes,2,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 44 / 2010,"2,010",15-VIII-2010 / Blanes (Girona),Girona,0,L.A.,517,70,13,1,Marruecos,0,0,0,España,1,1,1,42,27,Compañeros,1,0,Arrojada al vacío,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 45 / 2010,"2,010",26-VIII-2010 / Lugo,Lugo,1,M.L.C.,518,25,1,1,España,1,1,1,España,1,1,1,42,43,Cónyuges,1,1,Hacha,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 46 / 2010,"2,010",2-IX-2010 / L'Hospitalet de Llobregat (Barcelona),Barcelona,0,N.M.C.,519,8,47,3,R. Dominicana,0,0,0,R. Dominicana,0,0,0,29,40,Compañeros,1,0,Arma blanca,3,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 47 / 2010,"2,010",9-IX-2010 / Villoldo (Palencia),Palencia,1,M.B.M.P.,520,27,1,1,España,1,1,1,España,1,1,1,42,43,Ex cónyuges,0,0,Arma blanca,3,1,0,0,Intento suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 48 / 2010,"2,010",10-IX-2010 / Roquetas de Mar (Almería),Almería,1,D.M.,521,106,18,4,Guinea Bisáu,0,0,0,Guinea Bisáu,0,0,0,39,50,Ex compañeros,0,0,Golpes con objeto,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 49 / 2010,"2,010",14-IX-2010 / Oviedo (Asturias),Asturias,1,J.E.T.S.,522,14,14,7,Ecuador,0,0,0,Ecuador,0,0,0,27,27,Ex compañeros,0,0,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 50 / 2010,"2,010",15-IX-2010 / Ponteceso (A Coruña),A Coruña,1,M.R.H.R.,523,26,11,1,España,1,1,1,España,1,1,1,34,56,Ex cónyuges,0,0,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 51 / 2010,"2,010",19-IX-2010 / Córdoba,Córdoba,1,M.R.T.R.,524,107,12,7,España,1,1,1,España,1,1,1,30,34,Compañeros,1,0,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 52 / 2010,"2,010",26-IX-2010 / Moncofa (Castelló),Castelló,1,R.G.I.,525,65,9,1,España,1,1,1,España,1,1,1,33,46,Ex compañeros,0,0,Arma blanca,3,1,3,1,Intento suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 53 / 2010,"2,010",26-IX-2010 / Sant Pere Pescador (Girona),Girona,0,S.T.T.,526,82,14,1,Bélgica,1,1,0,Bélgica,1,1,0,38,40,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 54 / 2010,"2,010",6-X-2010 / Málaga,Málaga,1,C.M.G.,527,108,20,6,España,1,1,1,Italia,1,1,0,80,82,Cónyuges,1,1,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 55 / 2010,"2,010",11-X-2010 / Alhama de Granada (Granada),Granada,1,F.K.,528,109,17,1,Marruecos,0,0,0,Marruecos,0,0,0,37,57,Cónyuges,1,1,Golpes con objeto,3,1,3,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 56 / 2010,"2,010",12-X-2010 / Tarragona,Tarragona,1,S.F.,529,83,16,2,Marruecos,0,0,0,Marruecos,0,0,0,27,36,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 57 / 2010,"2,010",13-X-2010 / Benejúzar (Alicante),Alicante,1,R.L.C.,530,66,26,1,España,1,1,1,España,1,1,1,49,55,Cónyuges,1,1,Arma de fuego,5,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 58 / 2010,"2,010",14-X-2010 / Getafe (Madrid),Madrid,1,P.T.Q.,531,48,48,3,España,1,1,1,España,1,1,1,47,60,Novios,1,0,Arma blanca,2,1,1,1,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 59 / 2010,"2,010",24-X-2010 / Vilanova i la Geltrú (Barcelona),Barcelona,0,M.D.R.A.,532,84,48,1,España,1,1,1,España,1,1,1,42,43,Cónyuges,1,1,Arma de fuego,2,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 60 / 2010,"2,010",3-XI-2010 / Sevilla,Sevilla,1,M.C.R.J.,533,110,19,16,España,1,1,1,Marruecos,0,0,0,39,35,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 61 / 2010,"2,010",9-XI-2010 / Pollença (Illes Balears),Illes Balears,1,A.W.M.M.,534,18,18,1,Kenia,0,0,0,España,1,1,1,49,85,Cónyuges,1,1,Atropello,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 62 / 2010,"2,010",10-XI-2010 / Leganés (Madrid),Madrid,1,S.R.F.,535,49,49,2,España,1,1,1,Perú,0,0,0,16,21,Ex novios,0,0,Arma blanca,0,0,0,0,Huido,No,No,0,0,0,1,1
+Víctima no 63 / 2010,"2,010",12-XI-2010 / Catarroja (València),València,1,M.C.M.,536,67,32,1,Argentina,0,0,0,España,1,1,1,57,43,Novios,1,0,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 64 / 2010,"2,010",19-XI-2010 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,L.E.R.M.,537,39,23,2,España,1,1,1,Venezuela,0,0,0,32,36,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 65 / 2010,"2,010",20-XI-2010 / El Ejido (Almería),Almería,1,D.E.R.H.,538,111,19,2,España,1,1,1,España,1,1,1,34,50,Compañeros,1,0,Incendio,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 66 / 2010,"2,010",28-XI-2010 / Madrid,Madrid,1,R.N.F.,539,50,50,25,España,1,1,1,España,1,1,1,77,79,Cónyuges,1,1,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 67 / 2010,"2,010",4-XII-2010 / Catral (Alicante),Alicante,1,E.L.G.,540,68,27,1,España,1,1,1,España,1,1,1,23,23,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 68 / 2010,"2,010",6-XII-2010 / Barakaldo (Bizkaia),Bizkaia,0,C.E.B.,541,19,14,3,España,1,1,1,Cuba,0,0,0,25,25,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 69 / 2010,"2,010",8-XII-2010 / Málaga,Málaga,1,C.J.,542,112,21,7,China,0,0,0,China,0,0,0,27,28,Cónyuges,1,1,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 70 / 2010,"2,010",16-XII-2010 / Badajoz,Badajoz,1,N.S.S.,543,6,3,1,Marruecos,0,0,0,España,1,1,1,44,59,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 71 / 2010,"2,010",17-XII-2010 / Santa María de Pàlautordera (Barcelona),Barcelona,0,R.M.G.V.,544,85,49,1,España,1,1,1,España,1,1,1,43,35,Compañeros,1,0,Asfixia,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 72 / 2010,"2,010",18-XII-2010 / Porzuna (Ciudad Real),Ciudad Real,1,Y.N.N.,545,23,7,1,España,1,1,1,Marruecos,0,0,0,24,29,Cónyuges,1,1,Arma blanca,4,1,4,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 73 / 2010,"2,010",19-XII-2010 / Madrid,Madrid,1,A.C.H.M.,546,51,51,26,Irlanda,1,1,0,España,1,1,1,30,44,Compañeros,1,0,Arrojada al vacío,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 1 / 2011,"2,011",12-I-2011 / Torrecaballeros (Segovia),Segovia,1,A.M.S.V.B.,547,28,2,1,España,1,1,1,España,1,1,1,51,53,Cónyuges,1,1,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 2 / 2011,"2,011",13-I-2011 / Granada,Granada,1,W.W.,548,113,18,5,China,0,0,0,China,0,0,0,29,32,Compañeros,1,0,Golpes con objeto,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 3 / 2011,"2,011",16-I-2011 / Fuenlabrada (Madrid),Madrid,1,C.J.M.,549,52,52,2,España,1,1,1,España,1,1,1,54,47,Compañeros,1,0,Asfixia,4,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 4 / 2011,"2,011",26-I-2011 / Cartagena (Murcia),Murcia,1,L.P.A.,550,22,22,6,Cuba,0,0,0,España,1,1,1,34,56,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 5 / 2011,"2,011",29-I-2011 / Calvià (Illes Balears),Illes Balears,1,M.J.R.G.,551,19,19,1,España,1,1,1,España,1,1,1,74,86,Cónyuges,1,1,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 6 / 2011,"2,011",29-I-2011 / Puerto del Rosario (Las Palmas),Las Palmas,1,E.J.A.A.,552,40,17,1,Colombia,0,0,0,España,1,1,1,53,46,Compañeros,1,0,Golpes con objeto,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 7 / 2011,"2,011",30-I-2011 / Campo de Criptana (Ciudad Real),Ciudad Real,1,J.M.M.Q.,553,24,8,1,España,1,1,1,España,1,1,1,43,40,Cónyuges,1,1,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 8 / 2011,"2,011",30-I-2011 / Villacarrillo (Jaén),Jaén,1,R.M.F.,554,114,8,1,España,1,1,1,España,1,1,1,45,47,Cónyuges,1,1,Arma blanca,2,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 9 / 2011,"2,011",3-II-2011 / Roquetas de Mar (Almería),Almería,1,C.C.T.,555,115,20,5,España,1,1,1,España,1,1,1,46,36,Compañeros,1,0,Golpes con objeto,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 10 / 2011,"2,011",11-II-2011 / Barcelona,Barcelona,0,A.F.R.,556,86,50,12,R. Dominicana,0,0,0,R. Dominicana,0,0,0,26,27,Ex compañeros,0,0,Arma blanca,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 11 / 2011,"2,011",15-II-2011 / Málaga,Málaga,1,S.M.G.A.,557,116,22,8,España,1,1,1,España,1,1,1,37,41,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 12 / 2011,"2,011",16-II-2011 / El Ejido (Almería),Almería,1,K.Z.,558,47,21,3,Marruecos,0,0,0,Marruecos,0,0,0,30,41,Ex compañeros,0,0,,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 13 / 2011,"2,011",22-II-2011 / Reus (Tarragona),Tarragona,1,M.M.P.,559,87,17,4,España,1,1,1,Ecuador,0,0,0,43,34,Compañeros,1,0,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 14 / 2011,"2,011",23-II-2011 / València,València,1,G.C.R.C.,560,69,33,8,Bolivia,0,0,0,Uruguay,0,0,0,32,73,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 15 / 2011,"2,011",7-III-2011 / Fuente el Saz de Jarama (Madrid),Madrid,1,M.W.,561,53,53,1,Reino Unido,1,1,0,España,1,1,1,55,56,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 16 / 2011,"2,011",21-III-2011 / Granada,Granada,1,N.G.C.,562,118,19,6,España,1,1,1,España,1,1,1,61,62,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 17 / 2011,"2,011",22-III-2011 / Torredelcampo (Jaén),Jaén,1,P.A.V.,563,119,9,1,España,1,1,1,España,1,1,1,42,44,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 18 / 2011,"2,011",3-IV-2011 / Beriáin (Navarra),Navarra,1,J.M.Z.C.,564,9,9,1,Ecuador,0,0,0,Ecuador,0,0,0,23,25,Ex compañeros,0,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 19 / 2011,"2,011",4-IV-2011 / Torrejón de Ardoz (Madrid),Madrid,1,V.A.M.,565,54,54,1,Rumanía,1,0,0,Rumanía,1,0,0,19,20,Compañeros,1,0,Estrangulamiento,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 20 / 2011,"2,011",12-IV-2011 / Mutxamel (Alicante),Alicante,1,M.R.B.,566,70,28,1,España,1,1,1,España,1,1,1,29,45,Cónyuges,1,1,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 21 / 2011,"2,011",6-V-2011 / Bescanó (Girona),Girona,0,C.S.S.,567,88,15,1,España,1,1,1,España,1,1,1,71,76,Cónyuges,1,1,Arma de fuego,4,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 22 / 2011,"2,011",8-V-2011 / Madrid,Madrid,1,M.C.T.C.,568,55,55,27,Ecuador,0,0,0,Ecuador,0,0,0,40,39,Cónyuges,1,1,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 23 / 2011,"2,011",8-V-2011 / Almería,Almería,1,A.E.N.,569,120,22,4,España,1,1,1,España,1,1,1,30,42,Ex compañeros,0,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 24 / 2011,"2,011",13-V-2011 / Noia (A Coruña),A Coruña,1,G.G.M.,570,27,12,1,España,1,1,1,España,1,1,1,19,30,Ex novios,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 25 / 2011,"2,011",14-V-2011 / Sabadell (Baecelona),Baecelona,0,R.M.T.L.,571,89,51,3,España,1,1,1,España,1,1,1,38,44,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 26 / 2011,"2,011",15-V-2011 / Córdoba,Córdoba,1,J.M.O.O.,572,121,13,8,Ecuador,0,0,0,Ecuador,0,0,0,30,29,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2011,"2,011",30-V-2011 / Fines (Almería),Almería,1,R.S.G.M.,573,122,23,1,España,1,1,1,España,1,1,1,28,34,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 28 / 2011,"2,011",31-V-2011 / Móstoles (Madrid),Madrid,1,M.M.B.C.,574,56,56,2,España,1,1,1,España,1,1,1,42,42,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 29 / 2011,"2,011",1-VI-2011 / Mieres (Asturias),Asturias,1,I.A.S.,575,15,15,1,España,1,1,1,España,1,1,1,64,71,Cónyuges,1,1,Hacha,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 30 / 2011,"2,011",2-VI-2011 / Museros (València),València,1,T.C.C.,576,71,34,2,España,1,1,1,España,1,1,1,83,79,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 31 / 2011,"2,011",3-VII-2011 / Hernani (Gipuzkoa),Gipuzkoa,0,R.R.F.,577,20,4,1,España,1,1,1,Ecuador,0,0,0,55,42,Ex compañeros,0,0,Arma blanca,3,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 32 / 2011,"2,011",3-VII-2011 / Zaragoza,Zaragoza,1,A.P.C.T.,578,15,11,8,Ecuador,0,0,0,Ecuador,0,0,0,29,30,Compañeros,1,0,Estrangulamiento,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 33 / 2011,"2,011",4-VII-2011 / Barcelona,Barcelona,0,E.C.S.,579,90,52,3,Bolivia,0,0,0,Bolivia,0,0,0,29,27,Ex compañeros,0,0,Arma blanca,0,0,0,0,Intento suicidio,Sí,No,1,1,1,1,1
+Víctima no 34 / 2011,"2,011",16-VII-2011 / Chiva (València),València,1,J.F.P.,580,72,35,1,Bolivia,0,0,0,Bolivia,0,0,0,30,37,Cónyuges,1,1,Estrangulamiento,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 35 / 2011,"2,011",19-VII-2011 / Villa de Otura (Granada),Granada,1,M.C.R.,581,123,20,1,España,1,1,1,España,1,1,1,18,21,Compañeros,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 36 / 2011,"2,011",20-VII-2011 / Polop (Alicante),Alicante,1,E.F.D.,582,73,29,1,Rumanía,1,0,0,España,1,1,1,26,56,Novios,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2011,"2,011",24-VII-2011 / El Atazar (Madrid),Madrid,1,G.S.F.,583,57,57,1,Brasil,0,0,0,España,1,1,1,38,51,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 38 / 2011,"2,011",2-VIII-2011 / Madrid,Madrid,1,F.L.J.,584,58,58,28,España,1,1,1,España,1,1,1,71,70,Cónyuges,1,1,Arma blanca,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 39 / 2011,"2,011",22-VIII-2011 / Bilbao (Bizkaia),Bizkaia,0,D.M.M.C.,585,21,15,5,Ecuador,0,0,0,Ecuador,0,0,0,36,38,Cónyuges,1,1,Arma blanca,3,1,3,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 40 / 2011,"2,011",26-VIII-2011 / Murcia,Murcia,1,C.E.P.,586,23,23,7,España,1,1,1,España,1,1,1,71,75,Cónyuges,1,1,Arma blanca,4,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 41 / 2011,"2,011",29-VIII-2011 / Burgos,Burgos,1,M.I.V.S.,587,29,6,5,España,1,1,1,España,1,1,1,49,54,Cónyuges,1,1,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 42 / 2011,"2,011",15-IX-2011 / Vinaròs (Castelló),Castelló,1,E.O.J.,588,79,10,1,España,1,1,1,España,1,1,1,47,58,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 43 / 2011,"2,011",17-IX-2011 / Lora del Río (Sevilla),Sevilla,1,L.M.G.,589,24,20,1,España,1,1,1,España,1,1,1,47,44,Ex compañeros,0,0,Arma blanca,2,1,0,0,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 44 / 2011,"2,011",18-IX-2011 / Arona (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,C.M.G.,590,41,24,3,España,1,1,1,España,1,1,1,38,54,Compañeros,1,0,Arma blanca,2,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 45 / 2011,"2,011",21-IX-2011 / Puçol (València),València,1,M.C.,591,75,36,1,Marruecos,0,0,0,España,1,1,1,40,62,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 46 / 2011,"2,011",23-IX-2011 / Sanlúcar de Barrameda (Cádiz),Cádiz,1,D.F.L.,592,125,13,1,España,1,1,1,España,1,1,1,71,74,Cónyuges,1,1,Empujón-caída,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 47 / 2011,"2,011",27-IX-2011 / Vícar (Almería),Almería,1,S.G.C.,593,126,24,3,España,1,1,1,España,1,1,1,41,43,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 48 / 2011,"2,011",1-X-2011 / Marbella (Málaga),Málaga,1,R.C.D.G.,594,127,23,4,Argentina,0,0,0,Argentina,0,0,0,53,63,Compañeros,1,0,Asfixia,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 49 / 2011,"2,011",8-X-2011 / Calp (Alicante),Alicante,1,Y.P.V.,595,76,30,2,Bélgica,1,1,0,Bélgica,1,1,0,78,80,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 50 / 2011,"2,011",11-X-2011 / Vigo (Pontevedra),Pontevedra,1,C.G.S.,596,28,13,2,España,1,1,1,España,1,1,1,39,41,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 51 / 2011,"2,011",12-X-2011 / Tías (Las Palmas),Las Palmas,1,M.S.,597,42,18,1,Italia,1,1,0,Senegal,0,0,0,35,35,Compañeros,1,0,Estrangulamiento,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 52 / 2011,"2,011",13-X-2011 / Avilés (Asturias),Asturias,1,A.C.G.,598,16,16,1,España,1,1,1,Portugal,1,1,0,29,30,Compañeros,1,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 53 / 2011,"2,011",17-X-2011 / Girona,Girona,0,E.A.,599,91,16,4,Nigeria,0,0,0,Francia,1,1,0,38,48,Cónyuges,1,1,Arma de fuego,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 54 / 2011,"2,011",2-XI-2011 / Zaragoza,Zaragoza,1,T.R.,600,16,12,9,Kazajistán,0,0,0,España,1,1,1,29,51,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 55 / 2011,"2,011",4-XI-2011 / Vielha e Mijaran (Lleida),Lleida,0,S.C.C.,601,92,7,1,España,1,1,1,España,1,1,1,31,50,Cónyuges,1,1,Estrangulamiento,3,1,3,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 56 / 2011,"2,011",27-XI-2011 / Terrassa (Barcelona),Barcelona,0,S.T.C.,602,93,53,3,España,1,1,1,España,1,1,1,41,41,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 57 / 2011,"2,011",9-XII-2011 / Madrid,Madrid,1,F.F.,603,59,59,29,Marruecos,0,0,0,Marruecos,0,0,0,39,38,Cónyuges,1,1,Arma blanca,3,1,3,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 58 / 2011,"2,011",12-XII-2011 / Carral (A Coruña),A Coruña,1,M.V.R.,604,29,13,1,España,1,1,1,España,1,1,1,38,39,Ex novios,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 59 / 2011,"2,011",14-XII-2011 / Madrid,Madrid,1,M.A.M.R.,605,60,60,30,España,1,1,1,España,1,1,1,52,49,Ex compañeros,0,0,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 60 / 2011,"2,011",26-XII-2011 / Roquetas de Mar (Almería),Almería,1,Y.I.,606,128,25,6,Rusia,1,0,0,España,1,1,1,33,61,Compañeros,1,0,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 61 / 2011,"2,011",27-XII-2011 / Marchena (Sevilla),Sevilla,1,I.D.R.,607,129,21,1,España,1,1,1,España,1,1,1,28,35,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 62 / 2011,"2,011",31-XII-2011 / Girona,Girona,0,N.P.,608,94,17,5,Ucrania,1,0,0,Ucrania,1,0,0,54,53,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 1 / 2012,"2,012",3-I-2012 / Puig-Reig (Barcelona),Barcelona,0,A.M.M.,609,95,54,1,España,1,1,1,España,1,1,1,57,57,Cónyuges,1,1,Golpes con objeto,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 2 / 2012,"2,012",6-I-2012 / Zafra (Badajoz),Badajoz,1,C.A.D.,610,7,4,1,España,1,1,1,España,1,1,1,79,80,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 3 / 2012,"2,012",8-I-2012 / Tarragona,Tarragona,1,M.R.M.G.,611,96,19,3,España,1,1,1,Brasil,0,0,0,41,54,Cónyuges,1,1,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 4 / 2012,"2,012",13-I-2012 / Mollet del Vallès (Barcelona),Barcelona,0,A.R.A.,612,97,55,1,España,1,1,1,España,1,1,1,56,21,Compañeros,1,0,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 5 / 2012,"2,012",18-I-2012 / Alcaudete (Jaén),Jaén,1,E.A.M.,613,130,10,2,España,1,1,1,España,1,1,1,46,53,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 6 / 2012,"2,012",21-I-2012 / Santa Coloma de Queralt (Tarragona),Tarragona,1,A.M.A.,614,98,19,1,España,1,1,1,España,1,1,1,33,40,Cónyuges,1,1,Asfixia,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 7 / 2012,"2,012",24-I-2012 / Olot (Girona),Girona,0,M.K.,615,99,18,1,India,0,0,0,India,0,0,0,26,34,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 8 / 2012,"2,012",27-I-2012 / Granollers (Barcelona),Barcelona,0,R.S.J.,616,100,56,2,Marruecos,0,0,0,Marruecos,0,0,0,51,66,Cónyuges,1,1,Arma blanca,7,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 9 / 2012,"2,012",6-II-2012 / Guadassuar (València),València,1,E.P.M.,617,77,37,1,España,1,1,1,España,1,1,1,49,49,Ex compañeros,0,0,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 10 / 2012,"2,012",27-II-2012 / Pinto (Madrid),Madrid,1,R.D.V.V.,618,61,61,1,Perú,0,0,0,R. Dominicana,0,0,0,42,36,Compañeros,1,0,Golpes con objeto,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 11 / 2012,"2,012",2-III-2012 / Vilardevós (Ourense),Ourense,1,J.L.D.,619,30,3,1,España,1,1,1,España,1,1,1,65,74,Cónyuges,1,1,Arma de fuego,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 12 / 2012,"2,012",25-III-2012 / Tolosa (Gipuzkoa),Gipuzkoa,0,C.R.A.,620,22,5,1,Cuba,0,0,0,España,1,1,1,39,26,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 13 / 2012,"2,012",14-IV-2012 / Estepa (Sevilla),Sevilla,1,A.M.F.G.,621,131,22,1,España,1,1,1,España,1,1,1,25,21,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 14 / 2012,"2,012",14-IV-2012 / Tuineje (Las Palmas),Las Palmas,1,N.Z.,622,43,19,1,Alemania,1,1,0,España,1,1,1,28,38,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 15 / 2012,"2,012",15-IV-2012 / Sevilla,Sevilla,1,R.G.R.,623,132,23,7,España,1,1,1,España,1,1,1,53,55,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 16 / 2012,"2,012",24-IV-2012 / Madrid,Madrid,1,J.S.C.,624,62,62,31,España,1,1,1,España,1,1,1,74,84,Cónyuges,1,1,Arma blanca,3,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 17 / 2012,"2,012",2-V-2012 / Elche/Elx (Alicante),Alicante,1,C.D.F.,625,78,31,4,España,1,1,1,España,1,1,1,25,45,Ex compañeros,0,0,Arma blanca,3,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 18 / 2012,"2,012",12-V-2012 / Estepona (Málaga),Málaga,1,M.S.M.,626,133,24,1,España,1,1,1,España,1,1,1,73,76,Compañeros,1,0,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 19 / 2012,"2,012",12-V-2012 / Manzanares (Ciudad Real),Ciudad Real,1,M.J.G.L.,627,25,9,1,España,1,1,1,España,1,1,1,48,50,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 20 / 2012,"2,012",4-VI-2012 / Alicante,Alicante,1,I.E.T.,628,79,32,4,Rumanía,1,0,0,Rumanía,1,0,0,28,38,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 21 / 2012,"2,012",8-VI-2012 / L'Hospitalet de Llobregat (Barcelona),Barcelona,0,E.S.C.,629,101,57,4,España,1,1,1,España,1,1,1,70,72,Cónyuges,1,1,Arrojada al vacío,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 22 / 2012,"2,012",13-VI-2012 / Marbella (Málaga),Málaga,1,A.M.A.A.,630,34,25,5,España,1,1,1,España,1,1,1,73,80,Cónyuges,1,1,Arma blanca,,0,,0,Detenido,No,No,0,0,0,1,1
+Víctima no 23 / 2012,"2,012",17-VI-2012 / Salt (Girona),Girona,0,Y.M.R.R.,631,102,19,3,Honduras,0,0,0,Honduras,0,0,0,22,25,Compañeros,1,0,Arma blanca,2,1,2,1,Intento suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 24 / 2012,"2,012",19-VI-2012 / San Vicent del Raspeig (Alicante),Alicante,1,B.E.L.P.,632,80,33,1,Ecuador,0,0,0,Ecuador,0,0,0,43,40,Cónyuges,1,1,Golpes,3,1,2,1,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 25 / 2012,"2,012",20-VI-2012 / Reus (Tarragona),Tarragona,1,E.C.A.,633,103,20,5,España,1,1,1,Marruecos,0,0,0,28,32,Ex compañeros,0,0,Arma blanca,3,1,3,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 26 / 2012,"2,012",23-VI-2012 / Gijón (Asturias),Asturias,1,M.R.G.F.,634,17,17,6,España,1,1,1,España,1,1,1,64,66,Cónyuges,1,1,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2012,"2,012",25-VI-2012 / Narón (A Coruña),A Coruña,1,I.G.B.,635,31,14,1,España,1,1,1,España,1,1,1,28,37,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 28 / 2012,"2,012",28-VI-2012 / Sant Josep de Sa Talaia (Illes Balears),Illes Balears,1,J.R.F.,636,20,20,1,España,1,1,1,España,1,1,1,63,54,Cónyuges,1,1,Golpes con objeto,,0,,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 29 / 2012,"2,012",30-VI-2012 / Cadrete (Zaragoza),Zaragoza,1,V.B.H.,637,17,13,1,España,1,1,1,España,1,1,1,26,43,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 30 / 2012,"2,012",20-VII-2012 / Tegueste (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,M.R.B.P.,638,44,25,1,España,1,1,1,España,1,1,1,42,48,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 31 / 2012,"2,012",22-VII-2012 / Valdemoro (Madrid),Madrid,1,M.A.C.A.,639,63,63,1,España,1,1,1,Marruecos,0,0,0,56,38,Compañeros,1,0,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 32 / 2012,"2,012",24-VII-2012 / València,València,1,M.M.H.E.,640,81,38,9,Bolivia,0,0,0,Bolivia,0,0,0,53,62,Compañeros,1,0,Arma blanca,4,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 33 / 2012,"2,012",30-VII-2012 / Barcelona,Barcelona,0,A.G.H.,641,104,58,14,España,1,1,1,España,1,1,1,43,41,Ex compañeros,0,0,Golpes con objeto,5,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 34 / 2012,"2,012",7-VIII-2012 / Guadalajara,Guadalajara,1,M.M.G.Y.,642,26,4,2,Ecuador,0,0,0,Ecuador,0,0,0,28,31,Ex novios,0,0,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 35 / 2012,"2,012",14-VIII-2012 / Capdepera (Illes Balears),Illes Balears,1,I.G.F.S.,643,21,21,1,Alemania,1,1,0,Alemania,1,1,0,66,61,Compañeros,1,0,Golpes con objeto,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 36 / 2012,"2,012",18-VIII-2012 / Collado Villalba (Madrid),Madrid,1,N.H.K.,644,64,64,1,Bulgaria,1,0,0,Bulgaria,1,0,0,32,41,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2012,"2,012",4-IX-2012 / Torrent (València),València,1,C.T.S.,645,82,39,1,España,1,1,1,España,1,1,1,38,33,Novios,1,0,Estrangulamiento,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 38 / 2012,"2,012",9-IX-2012 / Sant Feliu de Codines (Barcelona),Barcelona,0,E.E.C.,646,105,59,1,España,1,1,1,España,1,1,1,34,31,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 39 / 2012,"2,012",2-X-2012 / Boñar (León),León,1,M.V.V.,647,30,6,1,España,1,1,1,España,1,1,1,29,37,Ex compañeros,0,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 40 / 2012,"2,012",11-X-2012 / Sant Carles de la Ràpita (Tarragona),Tarragona,1,C.M.C.,648,106,21,1,España,1,1,1,España,1,1,1,70,78,Cónyuges,1,1,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 41 / 2012,"2,012",13-X-2012 / Madrid,Madrid,1,Y.J.S.P.,649,65,65,32,Venezuela,0,0,0,Venezuela,0,0,0,32,32,Ex novios,0,0,Golpes,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 42 / 2012,"2,012",13-X-2012 / Úbeda (Jaén),Jaén,1,S.D.J.,650,135,11,2,España,1,1,1,España,1,1,1,28,21,Compañeros,1,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 43 / 2012,"2,012",20-X-2012 / Albacete,Albacete,1,A.M.M.,651,27,5,3,España,1,1,1,España,1,1,1,13,39,Novios,1,0,Arma de fuego,0,0,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 44 / 2012,"2,012",3-XI-2012 / Narón (A Coruña),A Coruña,1,M.A.S.,652,32,15,2,España,1,1,1,España,1,1,1,63,73,Cónyuges,1,1,Incendio,1,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 45 / 2012,"2,012",7-XI-2012 / Madrid,Madrid,1,P.R.F.,653,66,66,34,Bolivia,0,0,0,R. Dominicana,0,0,0,27,41,Cónyuges,1,1,Golpes con objeto,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 46 / 2012,"2,012",17-XI-2012 / Bembibre (León),León,1,R.M.J.C.,654,31,7,1,España,1,1,1,Portugal,1,1,0,42,53,Compañeros,1,0,Arma blanca,5,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 47 / 2012,"2,012",18-XI-2012 / Parla (Madrid),Madrid,1,M.A.J.,655,67,67,4,España,1,1,1,España,1,1,1,19,29,Compañeros,1,0,Golpes con objeto,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 48 / 2012,"2,012",27-XI-2012 / Asparrena (Araba/Álava),Araba/Álava,0,T.E.G.,656,23,3,1,España,1,1,1,España,1,1,1,65,66,Cónyuges,1,1,Golpes con objeto,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 49 / 2012,"2,012",30-XI-2012 / Pinos Puente (Granada),Granada,1,I.P.S.,657,136,21,3,España,1,1,1,España,1,1,1,76,77,Cónyuges,1,1,Arma de fuego,4,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 50 / 2012,"2,012",7-XII-2012 / Terrassa (Barcelona),Barcelona,0,F.O.M.,658,107,60,4,España,1,1,1,España,1,1,1,75,80,Cónyuges,1,1,Arma blanca,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 51 / 2012,"2,012",21-XII-2012 / Ferrol (A Coruña),A Coruña,1,M.H.B.,659,33,16,1,España,1,1,1,España,1,1,1,42,47,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 1 / 2013,"2,013",3-i-2013 / Benaguasil (València),València,1,R.T.M.,660,83,40,1,España,1,1,1,España,1,1,1,33,39,Ex compañeros,0,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 2 / 2013,"2,013",20-I-2013 / Madrid,Madrid,1,T.T.T.T.,661,68,68,34,Vietnam,0,0,0,España,1,1,1,38,46,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 3 / 2013,"2,013",25-I-2013 / Calp (Alicante),Alicante,1,L.C.,662,84,34,3,Moldavia,1,0,0,España,1,1,1,35,44,Compañeros,1,0,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 4 / 2013,"2,013",28-I-2013 / Elche de la Sierra (Albacete),Albacete,1,E.V.V.,663,28,6,1,Paraguay,0,0,0,España,1,1,1,28,52,Compañeros,1,0,Arma de fuego,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 5 / 2013,"2,013",1-II-2013 / Artà (Illes Balears),Illes Balears,1,M.P.T.,664,22,22,1,España,1,1,1,España,1,1,1,50,50,Ex cónyuges,0,0,Arma blanca,2,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 6 / 2013,"2,013",6-II-2013 / Ciudad Real,Ciudad Real,1,M.P.T.C.,665,29,10,1,España,1,1,1,España,1,1,1,28,38,Ex compañeros,0,0,Arma de fuego,1,1,1,1,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 7 / 2013,"2,013",18-II-2013 / Zaragoza,Zaragoza,1,A.S.,666,18,14,10,Polonia,1,0,0,Polonia,1,0,0,31,38,Ex compañeros,0,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 8 / 2013,"2,013",20-II-2013 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,G.R.R.,667,45,26,3,España,1,1,1,España,1,1,1,35,42,Ex compañeros,0,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 9 / 2013,"2,013",10-III-2013 / Aranjuez (Madrid),Madrid,1,S.E.M.,668,69,69,1,España,1,1,1,España,1,1,1,31,32,Cónyuges,1,1,Arma de fuego,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 10 / 2013,"2,013",17-III-2013 / Reus (Tarragona),Tarragona,1,M.E.F.C.,669,108,22,6,España,1,1,1,España,1,1,1,38,33,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 11 / 2013,"2,013",18-III-2013 / Écija (Sevilla),Sevilla,1,P.M.M.,670,137,24,1,España,1,1,1,España,1,1,1,45,47,Cónyuges,1,1,Hacha,3,1,0,0,Intento suicidio,Sí,No,1,1,1,1,1
+Víctima no 12 / 2013,"2,013",22-III-2013 / Mejorada del Campo (Madrid),Madrid,1,M.C.C.G.,671,70,70,2,España,1,1,1,España,1,1,1,66,67,Cónyuges,1,1,Golpes,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 13 / 2013,"2,013",28-III-2013 / Oliva (València),València,1,I.G.R.,672,85,41,1,España,1,1,1,España,1,1,1,33,41,Ex compañeros,0,0,Golpes con objeto,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 14 / 2013,"2,013",28-III-2013 / Benijófar (Alicante),Alicante,1,M.R.L.B.,673,86,35,1,Argentina,0,0,0,Argentina,0,0,0,46,45,Cónyuges,1,1,Anestésicos,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 15 / 2013,"2,013",29-III-2013 / Lugo,Lugo,1,E.D.,674,34,2,2,Rumanía,1,0,0,Rumanía,1,0,0,37,43,Compañeros,1,0,Hacha,4,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 16 / 2013,"2,013",31-III-2013 / Palma de Mallorca (Illes Balears),Illes Balears,1,S.A.C.,675,23,23,11,Bolivia,0,0,0,Marruecos,0,0,0,34,38,Ex compañeros,0,0,Arma blanca,3,1,3,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 17 / 2013,"2,013",18-IV-2013 / Peal de Becerro (Jaén),Jaén,1,N.C.A.,676,138,12,1,España,1,1,1,España,1,1,1,72,77,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 18 / 2013,"2,013",19-IV-2013 / Vegalatrave (Zamora),Zamora,1,M.A.P.C.,677,32,2,1,España,1,1,1,España,1,1,1,62,74,Cónyuges,1,1,Arma de fuego,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 19 / 2013,"2,013",20-IV-2013 / Madrid,Madrid,1,H.A.,678,71,71,35,Angola,0,0,0,Angola,0,0,0,39,41,Compañeros,1,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 20 / 2013,"2,013",24-IV-2013 / Madrid,Madrid,1,M.S.G.C.,679,72,72,36,España,1,1,1,España,1,1,1,68,75,Cónyuges,1,1,Arma de fuego,3,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 21 / 2013,"2,013",30-IV-2013 / Zaragoza,Zaragoza,1,M.P.R.,680,19,15,11,España,1,1,1,España,1,1,1,42,57,Compañeros,1,0,Golpes con objeto,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 22 / 2013,"2,013",30-IV-2013 / Alcarràs (Lleida),Lleida,0,I.L.,681,109,8,1,Marruecos,0,0,0,Marruecos,0,0,0,26,36,Cónyuges,1,1,Hacha,2,1,2,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 23 / 2013,"2,013",5-V-2013 / Collado Villalba (Madrid),Madrid,1,G.D.T.E.,682,73,73,2,Argentina,0,0,0,Argentina,0,0,0,39,27,Novios,1,0,Estrangulamiento,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 24 / 2013,"2,013",21-V-2013 / Cuadros (León),León,1,I.R.B.,683,33,8,1,España,1,1,1,España,1,1,1,19,29,Ex novios,0,0,Asfixia,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 25 / 2013,"2,013",22-V-2013 / Córdoba,Córdoba,1,M.R.R.,684,139,14,9,España,1,1,1,España,1,1,1,55,57,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 26 / 2013,"2,013",23-V-2013 / Santander (Cantabria),Cantabria,1,L.G.A.E.,685,6,6,3,Perú,0,0,0,Perú,0,0,0,30,37,Cónyuges,1,1,Estrangulamiento,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 27 / 2013,"2,013",23-V-2013 / Laudio/Llodio (Araba/Álava),Araba/Álava,0,A.E.C.,686,24,4,1,España,1,1,1,España,1,1,1,26,49,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 28 / 2013,"2,013",30-V-2013 / Alcalá la Real (Jaén),Jaén,1,D.E.L.,687,140,13,1,España,1,1,1,España,1,1,1,54,43,Ex compañeros,0,0,Golpes con objeto,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 29 / 2013,"2,013",12-VI-2013 / Jerez de la Frontera (Cádiz),Cádiz,1,M.T.R.,688,141,14,3,España,1,1,1,España,1,1,1,21,26,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 30 / 2013,"2,013",15-VI-2013 / Pozoblanco (Córdoba),Córdoba,1,I.R.B.M.,689,142,15,1,España,1,1,1,España,1,1,1,81,80,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 31 / 2013,"2,013",10-VII-2013 / Granada,Granada,1,A.M.C.R.V.,690,143,22,7,España,1,1,1,España,1,1,1,29,37,Ex compañeros,0,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 32 / 2013,"2,013",15-VII-2013 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,A.C.P.A.,691,46,20,7,España,1,1,1,Suecia,1,1,0,31,27,Novios,1,0,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 33 / 2013,"2,013",4-VIII-2013 / Villafranca de los Barros (Badajoz),Badajoz,1,C.T.M.,692,8,5,1,España,1,1,1,España,1,1,1,69,78,Cónyuges,1,1,Arma blanca,4,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 34 / 2013,"2,013",17-VIII-2013 / Castrillón (Asturias),Asturias,1,I.O.G.,693,18,18,1,España,1,1,1,España,1,1,1,83,86,Cónyuges,1,1,Arma blanca,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 35 / 2013,"2,013",3-IX-2013 / León,León,1,D.C.,694,34,9,2,Rumanía,1,0,0,Rumanía,1,0,0,21,29,Compañeros,1,0,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 36 / 2013,"2,013",4-IX-2013 / Madrid,Madrid,1,V.P.,695,74,74,37,Bulgaria,1,0,0,Bulgaria,1,0,0,44,38,Compañeros,1,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2013,"2,013",11-IX-2013 / Verín (Ourense),Ourense,1,M.F.M.S.,696,35,4,1,Portugal,1,1,0,Portugal,1,1,0,52,68,Ex compañeros,0,0,Estrangulamiento,4,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 38 / 2013,"2,013",14-IX-2013 / València,València,1,M.G.C.,697,87,42,10,España,1,1,1,España,1,1,1,43,48,Compañeros,1,0,Arma blanca,3,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 39 / 2013,"2,013",19-IX-2013 / Pesaguero (Cantabria),Cantabria,1,M.C.G.F.,698,7,7,1,España,1,1,1,España,1,1,1,44,46,Compañeros,1,0,Arma blanca,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 40 / 2013,"2,013",23-IX-2013 / Málaga,Málaga,1,E.T.V.,699,144,26,9,España,1,1,1,España,1,1,1,26,36,Ex compañeros,0,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 41 / 2013,"2,013",28-IX-2013 / Madrid,Madrid,1,B.A.G.G.,700,75,75,38,Ecuador,0,0,0,Marruecos,0,0,0,38,42,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 42 / 2013,"2,013",30-IX-2013 / Cifuentes (Guadalajara),Guadalajara,1,C.D.C.C.C.,701,30,5,1,Perú,0,0,0,España,1,1,1,32,36,Compañeros,1,0,Golpes con objeto,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 43 / 2013,"2,013",7-X-2013 / Tàrrega (Leida),Leida,0,A.M.E.,702,110,9,1,España,1,1,1,España,1,1,1,14,18,Ex novios,0,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 44 / 2013,"2,013",9-X-2013 / Paiporta (València),València,1,M.A.A.S.,703,88,43,1,España,1,1,1,Sierra Leona,0,0,0,48,43,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 45 / 2013,"2,013",21-X-2013 / Torremanzanas (Alicante),Alicante,1,S.P.,704,89,36,1,Rumanía,1,0,0,España,1,1,1,26,36,Compañeros,1,0,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 46 / 2013,"2,013",28-X-2013 / Vila-real (Castelló),Castelló,1,M.R.S.B.,705,90,11,2,España,1,1,1,España,1,1,1,52,50,Cónyuges,1,1,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 47 / 2013,"2,013",2-XI-2013 / Villanueva de la Jara (Cuenca),Cuenca,1,A.N.P.M.,706,31,4,2,España,1,1,1,España,1,1,1,40,47,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 48 / 2013,"2,013",6-XI-2013 / Málaga,Málaga,1,R.C.G.L.,707,145,27,10,España,1,1,1,España,1,1,1,66,68,Ex cónyuges,0,0,Arma blanca,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 49 / 2013,"2,013",12-XI-2013 / Torremolinos (Málaga),Málaga,1,E.V.P.,708,146,28,1,España,1,1,1,España,1,1,1,36,50,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 50 / 2013,"2,013",23-XI-2013 / Torrelaguna (Madrid),Madrid,1,C.E.J.,709,76,76,1,España,1,1,1,España,1,1,1,44,36,Ex compañeros,0,0,Golpes,2,1,1,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 51 / 2013,"2,013",27-XI-2013 / València,València,1,E.B.C.,710,91,44,11,España,1,1,1,España,1,1,1,26,31,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 52 / 2013,"2,013",26-XII-2013 / Marín (Pontevedra),Pontevedra,1,I.P.F.,711,36,14,1,España,1,1,1,España,1,1,1,45,39,Novios,1,0,Estrangulamiento,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 53 / 2013,"2,013",1-X-2013 / Níjar (Almería),Almería,1,H.A.,712,147,26,2,Marruecos,0,0,0,Marruecos,0,0,0,27,38,Ex cónyuges,0,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 54 / 2013,"2,013",22-XII-2013 / Vilanova i la Geltrú (Barcelona),Barcelona,0,J.L.S.,713,111,61,2,España,1,1,1,Marruecos,0,0,0,37,32,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 1 / 2014,"2,014",5-I-2014 / Vilanova i la Geltrú (Barcelona),Barcelona,0,N.R.P.,714,112,62,3,España,1,1,1,España,1,1,1,43,43,Compañeros,1,0,Arma blanca,3,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 2 / 2014,"2,014",13-I-2014 / Cervo (Lugo),Lugo,1,M.J.S.L.,715,37,3,1,España,1,1,1,España,1,1,1,44,52,Cónyuges,1,1,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 3 / 2014,"2,014",14-I-2014 / Pozoblanco (Córdoba),Córdoba,1,M.A.S.L.,716,148,16,2,España,1,1,1,España,1,1,1,46,37,Ex compañeros,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 4 / 2014,"2,014",15-I-2014 / Arona (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,M.Z.L.S.,717,47,27,4,Venezuela,0,0,0,México,0,0,0,37,31,Compañeros,1,0,Arma blanca,2,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 5 / 2014,"2,014",15-I-2014 / Madrid,Madrid,1,P.S.L.,718,77,77,39,Brasil,0,0,0,R. Dominicana,0,0,0,28,19,Novios,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 6 / 2014,"2,014",28-I-2014 / Amposta (Tarragona),Tarragona,1,L.H.S.,719,113,23,1,Polonia,1,0,0,Polonia,1,0,0,51,62,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 7 / 2014,"2,014",30-I-2014 / Santa Pola (Alicante),Alicante,1,M.D.P.M.,720,92,37,1,España,1,1,1,España,1,1,1,59,58,Cónyuges,1,1,Asfixia,,0,,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 8 / 2014,"2,014",1-II-2014 / Calella (Barcelona),Barcelona,0,M.L.F.H.,721,114,63,1,España,1,1,1,España,1,1,1,50,46,Compañeros,1,0,Estrangulamiento,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 9 / 2014,"2,014",7-II-2014 / El Campello (Alicante),Alicante,1,A.Z.T.,722,93,38,2,España,1,1,1,Paquistán,0,0,0,58,30,Novios,1,0,Golpes con objeto,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 10 / 2014,"2,014",24-II-2014 / Vilaboa (Pontevedra),Pontevedra,1,M.L.J.J.,723,38,15,1,España,1,1,1,España,1,1,1,37,43,Cónyuges,1,1,Arma blanca,6,1,5,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 11 / 2014,"2,014",26-II-2014 / Barcelona,Barcelona,0,M.J.S.,724,115,64,15,España,1,1,1,España,1,1,1,77,76,Cónyuges,1,1,Arma de fuego,,0,,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 12 / 2014,"2,014",26-II-2014 / Fuenlabrada (Madrid),Madrid,1,N.T.S.,725,78,78,3,España,1,1,1,España,1,1,1,43,40,Ex compañeros,0,0,Golpes con objeto,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 13 / 2014,"2,014",5-III-2014 / Torremolinos (Málaga),Málaga,1,A.G.M.,726,149,29,2,España,1,1,1,España,1,1,1,47,46,Ex compañeros,0,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 14 / 2014,"2,014",6-III-2014 / Chiclana de la Frontera (Cádiz),Cádiz,1,J.G.G.,727,150,15,3,España,1,1,1,España,1,1,1,76,79,Cónyuges,1,1,Arma de fuego,5,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 15 / 2014,"2,014",7-III-2014 / Santa Margalida (Illes Balears),Illes Balears,1,O.Y.F.,728,24,24,1,Ucrania,1,0,0,Rusia,1,0,0,38,29,Cónyuges,1,1,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 16 / 2014,"2,014",17-III-2014 / Mungia (Bizkaia),Bizkaia,0,A.R.P.B.,729,25,16,1,Brasil,0,0,0,España,1,1,1,35,35,Ex compañeros,0,0,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 17 / 2014,"2,014",17-III-2014 / Madrid,Madrid,1,M.J.S.C.,730,79,79,40,España,1,1,1,España,1,1,1,49,50,Ex compañeros,0,0,Asfixia,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 18 / 2014,"2,014",18-III-2014 / Melilla,Melilla,1,F.M.M.,731,3,3,3,Marruecos,0,0,0,España,1,1,1,63,65,Cónyuges,1,1,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 19 / 2014,"2,014",26-III-2014 / Medina del Campo (Valladolid),Valladolid,1,M.H.G.L.,732,55,9,1,España,1,1,1,España,1,1,1,32,41,Ex compañeros,0,0,Arma de fuego,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 20 / 2014,"2,014",28-III-2014 / Barcelona,Barcelona,0,M.D.F.R.,733,116,65,16,España,1,1,1,España,1,1,1,54,55,Compañeros,1,0,Arma blanca,6,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 21 / 2014,"2,014",2-IV-2014 / Valls (Tarragona),Tarragona,1,A.F.C.,734,117,24,1,España,1,1,1,España,1,1,1,83,77,Cónyuges,1,1,Golpes con objeto,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 22 / 2014,"2,014",4-IV-2014 / Mataró (Barcelona),Barcelona,0,P.M.R.,735,118,66,2,España,1,1,1,Marruecos,0,0,0,44,46,Cónyuges,1,1,,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 23 / 2014,"2,014",6-IV-2014 / Jerez de la Frontera (Cádiz),Cádiz,1,R.B.G.,736,151,16,4,España,1,1,1,España,1,1,1,43,45,Cónyuges,1,1,Arma blanca,1,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 24 / 2014,"2,014",24-IV-2014 / Foz (Lugo),Lugo,1,M.E.R.Q.,737,39,4,1,España,1,1,1,España,1,1,1,72,68,Cónyuges,1,1,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 25 / 2014,"2,014",30-IV-2014 / A Coruña,A Coruña,1,M.B.E.V.,738,40,17,4,España,1,1,1,España,1,1,1,43,47,Cónyuges,1,1,Atropello,,0,,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 26 / 2014,"2,014",5-V-2014 / Villarejo de Salvanés (Madrid),Madrid,1,H.B.,739,80,80,1,Marruecos,0,0,0,Marruecos,0,0,0,23,32,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 27 / 2014,"2,014",20-V-2014 / Motril (Granada),Granada,1,A.M.B.,740,152,23,2,España,1,1,1,España,1,1,1,61,51,Cónyuges,1,1,Golpes con objeto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 28 / 2014,"2,014",31-V-2014 / Almería,Almería,1,M.M.,741,153,27,5,Rumanía,1,0,0,Rumanía,1,0,0,32,31,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 29 / 2014,"2,014",9-VI-2014 / Sóller (Illes Balears),Illes Balears,1,M.R.M.D.,742,25,25,1,España,1,1,1,España,1,1,1,45,48,Cónyuges,1,1,Asfixia,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 30 / 2014,"2,014",24-VI-2014 / Cubillos del Sil (León),León,1,E.N.G.,743,36,10,1,España,1,1,1,España,1,1,1,63,64,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 31 / 2014,"2,014",23-VII-2014 / Felanitx (Illes Balears),Illes Balears,1,I.B.G.,744,26,26,1,España,1,1,1,España,1,1,1,47,52,Ex compañeros,0,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 32 / 2014,"2,014",29-VII-2014 / Pazos de Borbén (Pontevedra),Pontevedra,1,S.P.C.,745,41,16,1,España,1,1,1,España,1,1,1,81,79,Cónyuges,1,1,Golpes,10,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 33 / 2014,"2,014",28-VII-2014 / Málaga,Málaga,1,V.F.C.,746,154,30,11,España,1,1,1,España,1,1,1,24,27,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 34 / 2014,"2,014",2-VIII-2014 / Berja (Almería),Almería,1,M.C.M.C.,747,155,28,1,España,1,1,1,Marruecos,0,0,0,41,21,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 35 / 2014,"2,014",3-VIII-2014 / Orihuela (Alicante),Alicante,1,M.Y.A.C.,748,94,39,4,España,1,1,1,España,1,1,1,40,37,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 36 / 2014,"2,014",8-VIII-2014 / Torrox (Málaga),Málaga,1,A.M.M.A.,749,156,31,1,España,1,1,1,España,1,1,1,37,40,Novios,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2014,"2,014",14-VIII-2014 / Móstoles (Madrid),Madrid,1,V.A.C.,750,81,81,3,Rumanía,1,0,0,Perú,0,0,0,39,61,Compañeros,1,0,Arma blanca,2,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 38 / 2014,"2,014",25-VIII-2014 / Barro (Pontevedra),Pontevedra,1,M.L.L.,751,42,17,1,España,1,1,1,España,1,1,1,38,48,Cónyuges,1,1,Arma de fuego,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 39 / 2014,"2,014",25-VIII-2014 / El Campello (Alicante),Alicante,1,E.U.C.,752,95,40,3,España,1,1,1,España,1,1,1,87,90,Cónyuges,1,1,Arma blanca,,0,,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 40 / 2014,"2,014",27-VIII-2014 / Barcelona,Barcelona,0,E.B.S.,753,119,67,17,España,1,1,1,España,1,1,1,48,68,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 41 / 2014,"2,014",28-VIII-2014 / L'Hospitalet de Llobregat (Barcelona),Barcelona,0,G.U.M.,754,120,68,5,España,1,1,1,España,1,1,1,45,48,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 42 / 2014,"2,014",4-IX-2014 / Cúllar (Granada),Granada,1,A.L.B.,755,157,24,1,España,1,1,1,España,1,1,1,62,60,Cónyuges,1,1,Arma de fuego,1,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 43 / 2014,"2,014",13-IX-2014 / San Miguel de Salinas (Alicante),Alicante,1,R.B.,756,96,41,1,Reino Unido,1,1,0,Reino Unido,1,1,0,75,76,Compañeros,1,0,Golpes con objeto,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 44 / 2014,"2,014",3-X-2014 / L'Hospitalet de Llobregat (Barcelona),Barcelona,0,G.D.F.,757,121,69,6,Brasil,0,0,0,Brasil,0,0,0,28,45,Ex compañeros,0,0,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 45 / 2014,"2,014",24-X-2014 / València,València,1,S.M.R.,758,97,45,12,España,1,1,1,España,1,1,1,46,51,Compañeros,1,0,Asfixia,,0,,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 46 / 2014,"2,014",1-XI-2014 / Araba/Álava (Vitoria-Gasteiz),Vitoria-Gasteiz,0,R.L.C.E.,759,26,5,2,R. Dominicana,0,0,0,Venezuela,0,0,0,42,45,Ex compañeros,0,0,Golpes con objeto,4,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 47 / 2014,"2,014",11-XI-2014 / Barcelona,Barcelona,0,A.M.G.O.,760,122,70,18,Argentina,0,0,0,España,1,1,1,45,45,Ex compañeros,0,0,Golpes con objeto,3,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 48 / 2014,"2,014",17-XI-2014 / Sant Pere Pescador (Girona),Girona,0,H.J.,761,123,20,2,España,1,1,1,España,1,1,1,32,55,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 49 / 2014,"2,014",22-XI-2014 / Barcelona,Barcelona,0,Z.R.R.,762,124,71,19,Paraguay,0,0,0,Paraguay,0,0,0,32,31,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 50 / 2014,"2,014",29-VI-2014 / Madrid,Madrid,1,A.P.S.,763,82,82,41,R. Dominicana,0,0,0,España,1,1,1,32,34,Compañeros,1,0,Estrangulamiento,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 51 / 2014,"2,014",2-XII-2014 / Melilla,Melilla,1,H.O.,764,4,4,4,Marruecos,0,0,0,Marruecos,0,0,0,20,43,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 52 / 2014,"2,014",8-XII-2014 / Paterna (València),València,1,A.M.A.M.,765,98,46,1,España,1,1,1,España,1,1,1,37,37,Cónyuges,1,1,Arma de fuego,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 53 / 2014,"2,014",8-XII-2014 / Valladolid,Valladolid,1,R.A.M.F.,766,37,10,6,España,1,1,1,Marruecos,0,0,0,38,48,Compañeros,1,0,Arma blanca,4,1,4,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 54 / 2014,"2,014",10-XII-2014 / Abadiño (Bizkaia),Bizkaia,0,M.L.A.R.,767,27,17,1,España,1,1,1,España,1,1,1,58,55,Cónyuges,1,1,Asfixia,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 55 / 2014,"2,014",17-XII-2014 / Alcobendas (Madrid),Madrid,1,L.M.M.P.,768,83,83,2,Colombia,0,0,0,Argentina,0,0,0,36,53,Ex compañeros,0,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 1 / 2015,"2,015",12-I-2015 / Elche/Elx (Alicante),Alicante,1,T.F.S.,769,99,42,5,España,1,1,1,España,1,1,1,70,68,Ex compañeros,0,0,Golpes con objeto,0,0,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 2 / 2015,"2,015",19-I-2015 / Orba (Alicante),Alicante,1,G.G.S.R.,770,100,43,1,Alemania,1,1,0,Alemania,1,1,0,69,53,Compañeros,1,0,Asfixia,,0,,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 3 / 2015,"2,015",21-I-2015 / Terrassa (Barcelona),Barcelona,0,S.M.A.,771,125,72,2,España,1,1,1,España,1,1,1,39,44,Cónyuges,1,1,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 4 / 2015,"2,015",5-II-2015 / Ronda (Málaga),Málaga,1,E.B.,772,158,32,4,Lituania,1,0,0,Lituania,1,0,0,39,52,Cónyuges,1,1,Estrangulamiento,3,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 5 / 2015,"2,015",12-II-2015 / València,València,1,S.C.P.,773,101,47,13,España,1,1,1,España,1,1,1,37,44,Ex compañeros,0,0,Arma blanca,3,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 6 / 2015,"2,015",9-III-2015 / Xábia (Alicante),Alicante,1,H.O.C.B.,774,102,44,2,Marruecos,0,0,0,Marruecos,0,0,0,43,39,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 7 / 2015,"2,015",11-III-2015 / Cáceres,Cáceres,1,T.S.B.,775,9,4,2,España,1,1,1,España,1,1,1,21,23,Cónyuges,1,1,Golpes,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 8 / 2015,"2,015",29-III-2015 / Alahurín de la Torre (Málaga),Málaga,1,D.V.A.,776,159,33,2,España,1,1,1,España,1,1,1,30,48,Compañeros,1,0,Estrangulamiento,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 9 / 2015,"2,015",30-III-2015 / Lleida,Lleida,0,M.P.G.,777,126,10,4,España,1,1,1,España,1,1,1,24,32,Compañeros,1,0,Arma de fuego,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 10 / 2015,"2,015",2-IV-2015 / Vitoria-Gasteiz (Araba/Álava),Araba/Álava,0,M.A.P.,778,28,6,3,Rumanía,1,0,0,Rumanía,1,0,0,29,34,Cónyuges,1,1,Arma blanca,3,1,3,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 11 / 2015,"2,015",3-V-2015 / Sorbas (Almería),Almería,1,F.M.H.H.,779,160,29,1,España,1,1,1,España,1,1,1,47,50,Cónyuges,1,1,Arma de fuego,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 12 / 2015,"2,015",8-V-2015 / Ourense,Ourense,1,M.I.F.F.,780,43,5,2,España,1,1,1,España,1,1,1,66,76,Cónyuges,1,1,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 13 / 2015,"2,015",14-V-2015 / Dénia (Alicante),Alicante,1,G.M.G.,781,13,45,1,España,1,1,1,España,1,1,1,48,48,Compañeros,1,0,Arma blanca,1,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 14 / 2015,"2,015",15-V-2015 / Villaviciosa de Odón (Madrid),Madrid,1,E.C.B.,782,84,84,1,España,1,1,1,España,1,1,1,41,41,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 15 / 2015,"2,015",2-VI-2015 / Alcala de Guadaíra (Sevilla),Sevilla,1,M.A.P.H.,783,161,25,2,España,1,1,1,España,1,1,1,50,52,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 16 / 2015,"2,015",13-VI-2015 / Camargo (Cantabria),Cantabria,1,M.A.Q.R.,784,8,8,1,España,1,1,1,España,1,1,1,40,46,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 17 / 2015,"2,015",21-VI-2015 / Vélez-Málaga (Málaga),Málaga,1,A.C.M.,785,162,34,2,Dinamarca,1,1,0,Dinamarca,1,1,0,40,51,Compañeros,1,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 18 / 2015,"2,015",22-VI-2015 / Soria,Soria,1,R.N.,786,38,2,2,Marruecos,0,0,0,Marruecos,0,0,0,36,37,Cónyuges,1,1,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 19 / 2015,"2,015",26-VI-2015 / Granollers (Barcelona),Barcelona,0,V.P.L.,787,127,73,3,España,1,1,1,España,1,1,1,41,49,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 20 / 2015,"2,015",3-VII-2015 / Arbo (Pontevedra),Pontevedra,1,B.R.M.,788,44,18,1,España,1,1,1,España,1,1,1,30,37,Ex novios,0,0,Arma de fuego,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 21 / 2015,"2,015",5-VII-2015 / Pravia (Asturias),Asturias,1,F.R.P.M.,789,19,19,1,Portugal,1,1,0,España,1,1,1,68,64,Compañeros,1,0,Arma blanca,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 22 / 2015,"2,015",8-VII-2015 / Arganda del Rey (Madrid),Madrid,1,A.I.O.,790,85,85,2,Rumanía,1,0,0,Rumanía,1,0,0,22,25,Ex compañeros,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 23 / 2015,"2,015",10-VII-2015 / Santa Cruz de la Palma (S. C. de Tenerife),S. C. de Tenerife,1,L.G.L.,791,48,28,2,España,1,1,1,España,1,1,1,24,32,Ex compañeros,0,0,Quemada,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 24 / 2015,"2,015",11-VII-2015 / Calella (Barcelona),Barcelona,0,A.T.B.,792,128,74,2,Suecia,1,1,0,Chile,0,0,0,34,43,Compañeros,1,0,Asfixia,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 25 / 2015,"2,015",15-VII-2015 / Mollina (Málaga),Málaga,1,R.E.R.,793,163,35,1,España,1,1,1,España,1,1,1,60,58,Compañeros,1,0,Arma blanca,3,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 26 / 2015,"2,015",16-VII-2015 / Gijón (Asturias),Asturias,1,S.M.M.,794,20,20,7,España,1,1,1,Senegal,0,0,0,48,34,Ex novios,0,0,Estrangulamiento,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2015,"2,015",29-VII-2015 / Serra (València),València,1,D.M.G.,795,104,48,1,España,1,1,1,España,1,1,1,42,43,Cónyuges,1,1,Incendio,4,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 28 / 2015,"2,015",31-VII-2015 / Palma de Mallorca (Illes Balears),Illes Balears,1,G.V.R.,796,27,27,2,España,1,1,1,España,1,1,1,33,38,Ex compañeros,0,0,Arma blanca,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 29 / 2015,"2,015",5-VIII-2015 / Castelldefels (Barcelona),Barcelona,0,M.B.,797,129,75,1,Bielorrusia,1,0,0,Uruguay,0,0,0,46,62,Compañeros,1,0,Arma de fuego,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 30 / 2015,"2,015",6-VIII-2015 / Cuenca,Cuenca,1,M.O.,798,32,5,2,Ucrania,1,0,0,España,1,1,1,23,29,Ex novios,0,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 31 / 2015,"2,015",7-VIII-2015 / Bilbao (Bizkaia),Bizkaia,0,L.R.M.,799,29,18,6,España,1,1,1,España,1,1,1,34,35,Cónyuges,1,1,Atropello,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 32 / 2015,"2,015",12-VIII-2015 / Castelldefels (Barcelona),Barcelona,0,O.F.G.,800,130,76,2,España,1,1,1,España,1,1,1,40,50,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 33 / 2015,"2,015",17-VIII-2015 / Armilla (Granada),Granada,1,O.M.H.,801,164,25,1,España,1,1,1,España,1,1,1,68,72,Cónyuges,1,1,Hacha,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 34 / 2015,"2,015",28-VIII-2015 / Noalejo (Jaén),Jaén,1,A.C.L.,802,165,14,1,España,1,1,1,España,1,1,1,43,51,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 35 / 2015,"2,015",6-IX-2015 / Vigo (Pontevedra),Pontevedra,1,D.M.P.S.,803,45,19,3,Brasil,0,0,0,España,1,1,1,46,31,Ex compañeros,0,0,Golpes,2,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 36 / 2015,"2,015",17-IX-2015 / València,València,1,F.L.G.,804,105,49,14,España,1,1,1,España,1,1,1,42,46,Novios,1,0,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 37 / 2015,"2,015",3-X-2015 / Erandio (Bizkaia),Bizkaia,0,A.M.V.,805,30,19,1,España,1,1,1,España,1,1,1,39,38,Novios,1,0,Asfixia,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 38 / 2015,"2,015",5-X-2015 / Beniel (Murcia),Murcia,1,M.D.,806,24,24,1,Malí,1,0,0,Malí,0,0,0,23,35,Cónyuges,1,1,Golpes con objeto,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 39 / 2015,"2,015",5-X-2015 / Vigo (Pontevedra),Pontevedra,1,S.O.D.,807,46,20,4,Portugal,1,1,0,Portugal,1,1,0,34,35,Compañeros,1,0,Golpes con objeto,,0,,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 40 / 2015,"2,015",6-X-2015 / Guardo (Palencia),Palencia,1,C.M.O.,808,39,2,1,Nicaragua,0,0,0,España,1,1,1,33,47,Compañeros,1,0,Arma blanca,3,1,3,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 41 / 2015,"2,015",22-X-2015 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,M.I.F.L.,809,49,29,4,España,1,1,1,España,1,1,1,36,36,Ex compañeros,0,0,Arma blanca,3,1,3,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 42 / 2015,"2,015",24-X-2015 / Pontevedra,Pontevedra,1,M.C.R.P.,810,47,21,1,España,1,1,1,España,1,1,1,38,35,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 43 / 2015,"2,015",29-X-2015 / Vigo (Pontevedra),Pontevedra,1,M.J.R.F.,811,48,22,5,Portugal,1,1,0,España,1,1,1,71,61,Cónyuges,1,1,Arrojada al vacío,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 44 / 2015,"2,015",1-XI-2015 / Elche/Elx (Alicante),Alicante,1,C.J.,812,106,46,6,Rumanía,1,0,0,Rumanía,1,0,0,42,46,Compañeros,1,0,Golpes con objeto,,0,,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 45 / 2015,"2,015",5-XI-2015 / Oviedo (Asturias),Asturias,1,M.I.M.U.,813,21,21,8,España,1,1,1,España,1,1,1,65,51,Compañeros,1,0,Golpes con objeto,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 46 / 2015,"2,015",8-XI-2015 / Baena (Córdoba),Córdoba,1,M.A.B.G.,814,166,17,1,España,1,1,1,España,1,1,1,28,51,Compañeros,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 47 / 2015,"2,015",8-XI-2015 / Llíria (València),València,1,E.M.T.,815,107,50,2,España,1,1,1,España,1,1,1,45,41,Ex cónyuges,0,0,Arma de fuego,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 48 / 2015,"2,015",12-XI-2015 / Sanlúcar la Mayor (Sevilla),Sevilla,1,M.C.A.D.,816,167,26,1,España,1,1,1,España,1,1,1,45,45,Compañeros,1,0,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 49 / 2015,"2,015",14-XI-2015 / Madrid,Madrid,1,S.N.E.,817,86,86,42,Bulgaria,1,0,0,España,1,1,1,32,34,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 50 / 2015,"2,015",14-XI-2015 / Marchena (Sevilla),Sevilla,1,E.M.P.D.,818,168,27,2,España,1,1,1,España,1,1,1,42,51,Cónyuges,1,1,Arma blanca,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 51 / 2015,"2,015",3-XII-2015 / Baza (Granada),Granada,1,R.M.M.,819,169,25,1,España,1,1,1,España,1,1,1,57,61,Cónyuges,1,1,Arma de fuego,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 52 / 2015,"2,015",9-XII-2015 / Lebrija (Sevilla),Sevilla,1,M.C.V.A.,820,170,28,1,España,1,1,1,España,1,1,1,37,39,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 53 / 2015,"2,015",9-XII-2015 / Puerto del Rosario (Las Palmas),Las Palmas,1,Y.P.G.P.,821,50,21,2,Colombia,0,0,0,R. Dominicana,0,0,0,24,23,Compañeros,1,0,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 54 / 2015,"2,015",11-XII-2015 / Alcobendas (Madrid),Madrid,1,N.L.F.,822,87,87,3,Argentina,0,0,0,Argentina,0,0,0,44,49,Ex compañeros,0,0,Arma blanca,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 55 / 2015,"2,015",16-XII-2015 / Zaragoza,Zaragoza,1,C.G.C.,823,20,16,12,España,1,1,1,España,1,1,1,44,49,Cónyuges,1,1,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 56 / 2015,"2,015",23-XII-2015 / Villena (Alicante),Alicante,1,M.E.D.,824,108,47,1,España,1,1,1,España,1,1,1,36,36,Compañeros,1,0,Golpes con objeto,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 57 / 2015,"2,015",29-XII-2015 / Mos (Pontevedra),Pontevedra,1,M.R.B.,825,49,23,1,España,1,1,1,España,1,1,1,69,71,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 58 / 2015,"2,015",29-XII-2015 / Narón (A Coruña),A Coruña,1,C.P.C.,826,50,18,2,España,1,1,1,España,1,1,1,79,78,Cónyuges,1,1,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 59 / 2015,"2,015",29-XII-2015 / Adra (Almería),Almería,1,D.M.,827,171,30,2,Marruecos,0,0,0,España,1,1,1,25,62,Compañeros,1,0,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 60 / 2015,"2,015",29-XII-2015 / Torrevieja (Alicante),Alicante,1,A.N.,828,109,48,2,Polonia,1,0,0,Polonia,1,0,0,25,35,Cónyuges,1,1,Asfixia,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 1 / 2016,"2,016",4-I-2016 / Madrid,Madrid,1,M.C.R.,829,88,88,43,Rumanía,1,0,0,Serbia,1,0,0,42,40,Cónyuges,1,1,Estrangulamiento,1,1,0,0,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 2 / 2016,"2,016",5-I-2016 / Galápagos (Guadalajara),Guadalajara,1,S.G.S.,830,33,6,1,España,1,1,1,España,1,1,1,33,35,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 4 / 2016,"2,016",13-I-2016 / Vila-Seca (Tarragona),Tarragona,1,L.M.E.M.,832,131,25,2,España,1,1,1,España,1,1,1,43,59,Ex compañeros,0,0,Arma de fuego,2,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 3 / 2016,"2,016",7-I-2016 / Alange (Badajoz),Badajoz,1,M.G.,831,10,6,1,Rumanía,1,0,0,Rumanía,1,0,0,21,26,Ex compañeros,0,0,Golpes con objeto,1,1,1,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 5 / 2016,"2,016",21-I-2016 / València,València,1,M.S.G.,833,110,51,15,España,1,1,1,España,1,1,1,73,77,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 6 / 2016,"2,016",23-I-2016 / Calvià (Illes Balears),Illes Balears,1,L.J.L.,834,28,28,2,Reino Unido,1,1,0,Reino Unido,1,1,0,49,50,Cónyuges,1,1,Asfixia,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 7 / 2016,"2,016",26-I-2016 / Avilés (Asturias),Asturias,1,A.A.P.,835,22,22,2,España,1,1,1,España,1,1,1,46,47,Cónyuges,1,1,Asfixia,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 8 / 2016,"2,016",11-II-2016 / Becerreá (Lugo),Lugo,1,A.G.N.,836,51,5,1,España,1,1,1,España,1,1,1,40,29,Cónyuges,1,1,Arma de fuego,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 9 / 2016,"2,016",12-II-2016 / Fuengirola (Málaga),Málaga,1,H.B.,837,172,36,2,Dinamarca,1,1,0,Dinamarca,1,1,0,72,68,Cónyuges,1,1,Arrojada al vacío,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 10 / 2016,"2,016",13-II-2016 / València,València,1,F.M.M.,838,111,52,16,España,1,1,1,España,1,1,1,72,75,Cónyuges,1,1,Asfixia,3,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 11 / 2016,"2,016",22-II-2016 / Zaragoza,Zaragoza,1,S.G.S.,839,21,17,13,España,1,1,1,España,1,1,1,37,42,Ex novios,0,0,Arma de fuego,1,1,1,1,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 12 / 2016,"2,016",11-III-2016 / Son Servera (Illes Balears),Illes Balears,1,V.S.M.,840,29,29,2,España,1,1,1,Colombia,0,0,0,19,22,Novios,1,0,Asfixia,0,0,0,0,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 13 / 2016,"2,016",14-III-2016 / Gijón (Asturias),Asturias,1,S.H.A.,841,23,23,8,España,1,1,1,España,1,1,1,35,46,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 14 / 2016,"2,016",9-IV-2016 / Lugo,Lugo,1,T.V.A.,842,52,6,3,España,1,1,1,Senegal,0,0,0,24,31,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 15 / 2016,"2,016",12-IV-2016 / Benidorm (Alicante),Alicante,1,M.C.L.,843,112,49,1,Argentina,0,0,0,España,1,1,1,48,49,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 16 / 2016,"2,016",14-IV-2016 / Sant Feliu de Llobregat (Barcelona),Barcelona,0,C.G.A.,844,132,77,1,España,1,1,1,España,1,1,1,37,47,Cónyuges,1,1,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 17 / 2016,"2,016",17-IV-2016 / Salamanca,Salamanca,1,Y.J.J.,845,40,3,1,España,1,1,1,Honduras,0,0,0,48,36,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 18 / 2016,"2,016",8-V-2016 / Zaragoza,Zaragoza,1,R.R.A.,846,22,18,14,España,1,1,1,España,1,1,1,72,73,Cónyuges,1,1,Golpes con objeto,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 19 / 2016,"2,016",12-V-2016 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,M.C.G.D.,847,51,30,5,España,1,1,1,España,1,1,1,51,71,Compañeros,1,0,Estrangulamiento,1,1,1,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 20 / 2016,"2,016",16-V-2016 / Madrid,Madrid,1,K.J.A.P.,848,89,89,44,Ecuador,0,0,0,Ecuador,0,0,0,23,24,Ex compañeros,0,0,Coche impacto,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 21 / 2016,"2,016",29-V-2016 / Pollença (Illes Balears),Illes Balears,1,L.P.,849,30,30,2,Rumanía,1,0,0,Rumanía,1,0,0,46,58,Cónyuges,1,1,Arma blanca,2,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 22 / 2016,"2,016",1-VI-2016 / Sevilla,Sevilla,1,J.E.,850,173,29,8,Rumanía,1,0,0,Rumanía,1,0,0,32,34,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 23 / 2016,"2,016",11-VI-2016 / Badalona (Barcelona),Barcelona,0,M.A.F.V.,851,133,78,5,España,1,1,1,España,1,1,1,40,62,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 24 / 2016,"2,016",13-VI-2016 / Torrevieja (Alicante),Alicante,1,J.B.P.G.,852,113,50,3,Chile,0,0,0,Chile,0,0,0,32,38,Cónyuges,1,1,Estrangulamiento,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 25 / 2016,"2,016",29-VI-2016 / Alcúdia (Illes Balears),Illes Balears,1,X.S.S.M.,853,31,31,1,España,1,1,1,España,1,1,1,34,36,Compañeros,1,0,Quemada,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 26 / 2016,"2,016",2-VII-2016 / Lepe (Huelva),Huelva,1,T.S.N.,854,174,6,1,España,1,1,1,España,1,1,1,47,45,Ex compañeros,0,0,Arma blanca,2,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 27 / 2016,"2,016",10-VII-2016 / Melilla,Melilla,1,K.B.P.M.,855,5,5,5,Ecuador,0,0,0,Marruecos,0,0,0,22,34,Ex compañeros,0,0,Estrangulamiento,1,1,1,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 28 / 2016,"2,016",10-VII-2016 / Zaragoza,Zaragoza,1,A.R.D.,856,23,19,15,Rumanía,1,0,0,Rumanía,1,0,0,27,32,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Intento suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 29 / 2016,"2,016",11-VII-2016 / Frigiliana (Málaga),Málaga,1,C.G.L.,857,175,37,1,España,1,1,1,España,1,1,1,71,76,Cónyuges,1,1,Estrangulamiento,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 30 / 2016,"2,016",17-VII-2016 / Aranda de Duero (Burgos),Burgos,1,B.N.P.,858,41,7,2,España,1,1,1,España,1,1,1,50,54,Ex cónyuges,0,0,Arma blanca,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 31 / 2016,"2,016",20-VII-2016 / Benicasim (Castelló),Castelló,1,K.S.,859,114,12,1,Hungría,1,0,0,España,1,1,1,43,39,Compañeros,1,0,Arma blanca,2,1,2,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 32 / 2016,"2,016",20-VIII-2016 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,J.R.M.,860,52,22,8,España,1,1,1,España,1,1,1,52,50,Ex compañeros,0,0,,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 33 / 2016,"2,016",23-VIII-2016 / Santa Brígida (Las Palmas),Las Palmas,1,J.M.E.R.,861,53,23,2,Reino Unido,1,1,0,España,1,1,1,58,56,Compañeros,1,0,Golpes,4,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 34 / 2016,"2,016",15-IX-2016 / Esplugues de Llobregat (Barcelona),Barcelona,0,F.M.,862,134,79,1,España,1,1,1,España,1,1,1,32,39,Ex compañeros,0,0,Arma blanca,1,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 35 / 2016,"2,016",17-IX-2016 / Eivissa (Illes Balears),Illes Balears,1,A.G.B.C.,863,32,32,1,Paraguay,0,0,0,Paraguay,0,0,0,34,27,Ex compañeros,0,0,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 36 / 2016,"2,016",6-X-2016 / Arévalo (Ávila),Ávila,1,M.B.M.,864,42,4,1,España,1,1,1,España,1,1,1,32,32,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 37 / 2016,"2,016",16-X-2016 / Olivares (Sevilla),Sevilla,1,S.M.G.E.,865,176,30,1,R. Dominicana,0,0,0,R. Dominicana,0,0,0,26,41,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 38 / 2016,"2,016",21-X-2016 / Fuentes de Oñoro (Salamanca),Salamanca,1,M.I.P.N.,866,43,4,1,Portugal,1,1,0,España,1,1,1,51,51,Cónyuges,1,1,Arma de fuego,1,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 39 / 2016,"2,016",27-X-2016 / Calp (Alicante),Alicante,1,J.S.V.L.,867,115,51,4,Bélgica,1,1,0,Bélgica,1,1,0,76,76,Cónyuges,1,1,Golpes,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 40 / 2016,"2,016",2-XI-2016 / Burgos,Burgos,1,Y.P.E.,868,44,8,6,España,1,1,1,España,1,1,1,50,62,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 41 / 2016,"2,016",16-XI-2016 / Palma de Mallorca (Illes Balears),Illes Balears,1,C.N.M.,869,33,33,13,España,1,1,1,España,1,1,1,56,60,Cónyuges,1,1,Estrangulamiento,5,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 42 / 2016,"2,016",17-XI-2016 / Valverde de la Virgen (León),León,1,J.M.V.,870,45,11,1,España,1,1,1,España,1,1,1,53,58,Cónyuges,1,1,Hacha,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 43 / 2016,"2,016",24-XI-2016 / Fuenlabrada (Madrid),Madrid,1,A.D.G.,871,90,90,4,España,1,1,1,España,1,1,1,26,28,Novios,1,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 44 / 2016,"2,016",28-XI-2016 / Granada,Granada,1,S.C.Y.,872,177,27,8,España,1,1,1,España,1,1,1,35,37,Compañeros,1,0,Arma de fuego,3,1,3,1,Detenido,No,No,0,0,0,1,1
+Víctima no 45 / 2016,"2,016",16-XII-2016 / Santiago de Compostela (A Coruña),A Coruña,1,E.M.M.,873,53,19,1,Rumanía,1,0,0,Rumanía,1,0,0,30,40,Ex novios,0,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 46 / 2016,"2,016",17-XII-2016 / La Pobla de Mafumet (Tarragona),Tarragona,1,C.G.A.,874,135,26,1,España,1,1,1,España,1,1,1,45,45,Cónyuges,1,1,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 47 / 2016,"2,016",17-XII-2016 / Vigo (Pontevedra),Pontevedra,1,A.M.E.C.,875,54,24,6,España,1,1,1,España,1,1,1,25,38,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 48 / 2016,"2,016",19-XII-2016 / Barcelona,Barcelona,0,V.B.F.,876,136,80,20,España,1,1,1,España,1,1,1,56,73,Cónyuges,1,1,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 49 / 2016,"2,016",24-XII-2016 / Telde (Las Palmas),Las Palmas,1,M.I.G.,877,54,24,3,España,1,1,1,España,1,1,1,42,48,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 1,"2,017",1-I-2017 / Rivas Vaciamadrid (Madrid),Madrid,1,M.T.C.H.,878,91,91,1,España,1,1,1,España,1,1,1,40,19,Ex compañeros,0,0,Arma blanca,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 2,"2,017",14-I-2017 / Burlada (Navarra),Navarra,1,B.E.M.A.,879,10,10,1,España,1,1,1,España,1,1,1,49,51,Novios,1,0,Asfixia,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 3,"2,017",15-I-2017 / Huércal de Almería (Almería),Almería,1,A.G.A.,880,178,31,1,España,1,1,1,España,1,1,1,34,31,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 4,"2,017",28-I-2017 / Seseña (Toledo),Toledo,1,J.L.M.,881,34,7,1,Ecuador,0,0,0,Colombia,0,0,0,40,49,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 5,"2,017",29-I-2017 / O Carballiño (Ourense),Ourense,1,V.F.V.,882,55,6,1,España,1,1,1,España,1,1,1,55,60,Cónyuges,1,1,Asfixia,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 6,"2,017",5-II-2017 / Mora (Toledo),Toledo,1,C.M.T.C.,883,35,8,1,España,1,1,1,España,1,1,1,38,43,Cónyuges,1,1,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 7,"2,017",7-II-2017 / Súria (Barcelona),Barcelona,0,C.G.R.,884,137,81,1,España,1,1,1,España,1,1,1,79,82,Cónyuges,1,1,Arma blanca,4,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 8,"2,017",11-II-2017 / Seseña (Toledo),Toledo,1,L.N.N.,885,36,9,2,España,1,1,1,España,1,1,1,26,40,Compañeros,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 9,"2,017",13-II-2017 / Daimiel (Ciudad Real),Ciudad Real,1,A.B.L.S.,886,37,11,2,España,1,1,1,España,1,1,1,46,56,Cónyuges,1,1,Arma blanca,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 10,"2,017",19-II-2017 / Villanueva del Fresno (Badajoz),Badajoz,1,N.C.L.,887,11,7,1,España,1,1,1,España,1,1,1,91,92,Cónyuges,1,1,Arma blanca,,0,,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 11,"2,017",19-II-2017 / El Campello (Alicante),Alicante,1,M.L.M.S.,888,116,52,4,Reino Unido,1,1,0,Reino Unido,1,1,0,79,86,Cónyuges,1,1,Arma blanca,1,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 12,"2,017",20-II-2017 / Redondela (Pontevedra),Pontevedra,1,M.J.M.G.,889,56,25,1,España,1,1,1,España,1,1,1,52,47,Cónyuges,1,1,Incendio,3,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 13,"2,017",21-II-2017 / Gandia (València),València,1,D.C.P.,890,117,53,3,España,1,1,1,España,1,1,1,47,40,Ex Compañeros,0,0,Asfixia,2,1,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 14,"2,017",21-II-2017 / Santa Perpètua de Mogoda (Barcelona),Barcelona,0,L.Y.A.D.,891,138,82,1,Ecuador,0,0,0,España,1,1,1,34,54,Cónyuges,1,1,Arma blanca,5,1,5,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 15,"2,017",1-III-2017 / Madrid,Madrid,1,E.L.B.A.,892,92,92,45,Honduras,0,0,0,Honduras,0,0,0,32,32,Compañeros,1,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 16,"2,017",29-III-2017 / Campo de Criptana (Ciudad Real),Ciudad Real,1,A.M.R.M.,893,38,12,2,España,1,1,1,España,1,1,1,42,48,Cónyuges,1,1,Estrangulamiento,3,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 17,"2,017",31-III-2017 / Telde (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,Y.L.E.,894,55,25,4,España,1,1,1,España,1,1,1,24,34,Compañeros,1,0,Estrangulamiento,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 18,"2,017",3-IV-2017 / San Cristóbal de la Laguna (S. C. de Tenerife),S. C. de Tenerife,1,M.V.Z.F.,895,56,31,5,España,1,1,1,España,1,1,1,44,36,Compañeros,1,0,Golpe con objeto,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 19,"2,017",9-IV-2017 / Almería,Almería,1,A.V.N.,896,179,32,6,Rumanía,1,0,0,Rumanía,1,0,0,24,29,Ex novios,0,0,Golpe con objeto,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 20,"2,017",16-IV-2017 / Alcolea del Río (Sevilla),Sevilla,1,M.R.L.B.,897,180,31,1,España,1,1,1,España,1,1,1,39,37,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 21,"2,017",21-IV-2017 / Barcelona,Barcelona,0,R.M.L.P.,898,139,83,21,España,1,1,1,Moldavia,1,0,0,45,40,Cónyuges,1,1,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 22,"2,017",2-V-2017 / Alcobendas (Madrid),Madrid,1,R.L.A.,899,93,93,4,España,1,1,1,Marruecos,0,0,0,45,35,Compañeros,1,0,Arma blanca,3,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 23,"2,017",12-V-2017 / Madrid,Madrid,1,E.G.O.,900,94,94,46,Colombia,0,0,0,Marruecos,0,0,0,27,39,Cónyuges,1,1,Arma blanca,2,1,2,1,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 24,"2,017",20-V-2017 / La Llagosta (Barcelona),Barcelona,0,M.A.C.,901,140,84,1,Bolivia,0,0,0,Bolivia,0,0,0,48,41,Compañeros,1,0,Quemada,1,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 25,"2,017",27-V-2017 / Collado Villalba (Madrid),Madrid,1,V.C.,902,95,95,3,Rumanía,1,0,0,España,1,1,1,38,42,Cónyuges,1,1,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 26,"2,017",28-V-2017 / Madrid,Madrid,1,S.G.M.,903,96,96,47,España,1,1,1,España,1,1,1,55,61,Cónyuges,1,1,Estrangulamiento,1,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 27,"2,017",28-V-2017 / Molina de Segura (Murcia),Murcia,1,B.R.G.,904,25,25,4,España,1,1,1,España,1,1,1,31,47,Ex novios,0,0,Arma blanca,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 28,"2,017",13-VI-2017 / Las Gabias (Granada),Granada,1,E.G.M.,905,181,28,1,España,1,1,1,España,1,1,1,55,40,Compañeros,1,0,Arma de fuego,1,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 29,"2,017",24-VI-2017 / Sevilla,Sevilla,1,E.B.M.,906,182,32,9,España,1,1,1,España,1,1,1,39,54,Ex compañeros,0,0,Arma blanca,4,1,2,1,Se entrega,Sí,Sí,0,1,0,1,1
+Víctima no 30,"2,017",25-VI-2017 / Salou (Tarragona),Tarragona,1,F.T.B.,907,141,27,2,Marruecos,0,0,0,Marruecos,0,0,0,30,43,Ex compañeros,0,0,Arma blanca,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 31,"2,017",30-VI-2017 / Mogán (LasPalmas),LasPalmas,1,D.C.,908,57,32,2,Reino Unido,1,1,0,Reino Unido,1,1,0,47,80,Compañeros,1,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 32,"2,017",15-VII-2017 / Huéscar (Granada),Granada,1,M.C.C.R.,909,183,29,2,España,1,1,1,España,1,1,1,67,71,Cónyuges,1,1,Hacha,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 33,"2,017",16-VII-2017 / València,València,1,I.G.,910,118,54,17,Rusia,1,0,0,Bulgaria,1,0,0,38,31,Compañeros,1,0,Asfixia,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 34,"2,017",1-VII-2017 / Getafe (Madrid),Madrid,1,M.R.C.F.,911,97,97,4,España,1,1,1,España,1,1,1,63,71,Compañeros,1,0,Arma blanca,0,0,0,0,Se entrega,Sí,No,1,1,1,1,1
+Víctima no 35,"2,017",4-VIII-2017 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,A.B.G.P.,912,58,33,6,España,1,1,1,España,1,1,1,37,39,Compañeros,1,0,Estrangulamiento,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 36,"2,017",16-VIII-2017 / Totana (Murcia),Murcia,1,C.M.G.,913,26,26,1,España,1,1,1,España,1,1,1,48,49,Ex compañeros,0,0,Arma de fuego,2,1,0,0,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 37,"2,017",24-VIII-2017 / Arroyo de la Luz (Cáceres),Cáceres,1,S.T.P.,914,12,5,1,España,1,1,1,España,1,1,1,41,42,Cónyuges,1,1,Arma blanca,2,1,2,1,Intento Suicidio,No,No,0,0,0,1,1
+Víctima no 38,"2,017",25-IX-2017 / Cartagena (Murcia),Murcia,1,R.M.S.P.,915,27,27,7,España,1,1,1,España,1,1,1,20,22,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 39,"2,017",28-IX-2017 / Sestao (Bizkaia),Bizkaia,0,N.N.B.G.,916,31,20,1,Paraguay,0,0,0,España,1,1,1,32,33,Cónyuges,1,1,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 40,"2,017",1-X-2017 / Barcelona,Barcelona,0,I.F.B.,917,142,85,22,Alemania,1,1,0,Alemania,1,1,0,23,55,Compañeros,1,0,Arma de fuego,1,1,1,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 41,"2,017",3-X-2017 / Lantarón (Araba/Álava),Araba/Álava,0,A.B.J.H.,918,32,7,1,España,1,1,1,España,1,1,1,45,50,Cónyuges,1,1,Arma blanca,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 42,"2,017",14-X-2017 / Rubí (Barcelona),Barcelona,0,M.S.C.,919,143,86,1,España,1,1,1,España,1,1,1,67,73,Ex compañeros,0,0,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 43,"2,017",22-X-2017 / Cuevas del Almanzora (Almería),Almería,1,M.P.R.O.,920,184,33,1,Paraguay,0,0,0,Bolivia,0,0,0,37,38,Compañeros,1,0,Estrangulamiento,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 44,"2,017",1-XI-2017 / Arona (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,L.H.R.,921,59,34,5,Cuba,0,0,0,Cuba,0,0,0,27,45,Cónyuges,1,1,Estrangulamiento,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 45,"2,017",8-XI-2017 / Elda (Alicante),Alicante,1,J.B.C.,922,119,53,1,España,1,1,1,España,1,1,1,28,31,Ex compañeros,0,0,Arma de fuego,1,1,1,1,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 46,"2,017",24-XI-2017 / Vinaròs (Castelló),Castelló,1,K.W.,923,120,13,1,Alemania,1,1,0,Alemania,1,1,0,31,38,Ex compañeros,0,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 47,"2,017",30-XI-2017 / Guadassuar (València),València,1,M.G.,924,121,55,2,Rumanía,1,0,0,Rumanía,1,0,0,53,40,Ex compañeros,0,0,Golpes,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 48,"2,017",23-XII-2017 / Benicassim (Castelló),Castelló,1,A.C.C.,925,122,14,2,España,1,1,1,España,1,1,1,20,29,Ex compañeros,0,0,Coche impacto,0,0,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 49,"2,017",25-XII-2017 / Sant Adrià de Bessòs (Barcelona),Barcelona,0,K.A.V.,926,144,87,1,España,1,1,1,España,1,1,1,30,34,Novios,1,0,Arma blanca,1,1,1,1,Intento suicidio,Sí,No,1,1,1,1,1
+Víctima no 50,"2,017",27-XII-2017 / Azuqueca de Henares (Guadalajara),Guadalajara,1,A.F.B.,927,39,7,1,España,1,1,1,España,1,1,1,39,41,Cónyuges,1,1,Arma blanca,3,1,3,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 1 / 2018,"2,018",19-I-2018 / Los Realejos (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,Y.S.S.,928,60,35,3,Venezuela,0,0,0,España,1,1,1,43,68,Cónyuges,1,1,Arma blanca,4,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 2 / 2018,"2,018",29-I-2018 / Mazarambroz (Toledo),Toledo,1,C.R.A.,929,40,10,1,España,1,1,1,España,1,1,1,90,91,Cónyuges,1,1,Envenenamiento,0,0,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 3 / 2018,"2,018",4-II-2018 / Guadix (Granada),Granada,1,M.P.C.L.,930,185,30,2,España,1,1,1,España,1,1,1,56,74,Cónyuges,1,1,Golpes con objeto,5,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 4 / 2018,"2,018",12-II-2018 / Viñuela (Málaga),Málaga,1,M.A.F.L.,931,186,38,1,España,1,1,1,España,1,1,1,44,48,Novios,1,0,Arma blanca,1,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 5 / 2018,"2,018",13-II-2018 / Navia (Asturias),Asturias,1,M.P.F.B.,932,24,24,1,España,1,1,1,España,1,1,1,43,42,Ex novios,0,0,Golpes con objeto,2,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 6 / 2018,"2,018",24-III-2018 / Madrid,Madrid,1,D.V.S.,933,98,98,48,España,1,1,1,España,1,1,1,41,39,Cónyuges,1,1,Atropello,3,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 7 / 2018,"2,018",30-III-2018 / Albox (Almería),Almería,1,M.C.O.S.,934,187,34,3,España,1,1,1,Lituania,1,0,0,48,38,Compañeros,1,0,Arma blanca,1,1,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 8 / 2018,"2,018",9-IV-2018 / Blanes (Girona),Girona,0,P.Z.P.,935,145,21,2,Bolivia,0,0,0,Bolivia,0,0,0,40,41,Cónyuges,1,1,Arma blanca,3,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 9 / 2018,"2,018",11-IV-2018 / Murcia,Murcia,1,D.V.A.,936,28,28,8,España,1,1,1,España,1,1,1,38,46,Compañeros,1,0,Arma blanca,4,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 10 / 2018,"2,018",20-IV-2018 / Vitoria-Gasteiz,Vitoria-Gasteiz,0,M.J.B.J.,937,33,8,4,España,1,1,1,España,1,1,1,43,46,Ex compañeros,0,0,Arma blanca,2,1,2,1,Intento Suicidio,No,No,0,0,0,1,1
+Víctima no 11 / 2018,"2,018",29-IV-2018 / Burgos,Burgos,1,S.P.M.,938,46,9,7,España,1,1,1,Colombia,0,0,0,34,36,Ex compañeros,0,0,Golpes,0,0,0,0,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 12 / 2018,"2,018",11-V-2018 / Las Gabias (Granada),Granada,1,M.M.C.C.,939,188,31,2,España,1,1,1,España,1,1,1,21,24,Novios,1,0,Arma de fuego,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 13 / 2018,"2,018",8-VI-2018 / Las Palmas de Gran Canaria,Las Palmas de Gran Canaria,1,M.S.A.R.,940,61,26,9,España,1,1,1,España,1,1,1,49,64,Cónyuges,1,1,Arma blanca,2,1,2,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 14 / 2018,"2,018",16-VI-2018 / Guadahortuna (Granada),Granada,1,J.M.U.,941,189,32,1,España,1,1,1,España,1,1,1,43,53,Cónyuges,1,1,Arma de fuego,3,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 15 / 2018,"2,018",18-VI-2018 / Badalona (Barcelona),Barcelona,0,F.J.P.I.,942,146,88,6,Guatemala,0,0,0,Guatemala,0,0,0,40,48,Compañeros,1,0,Estrangulamiento,3,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 16 / 2018,"2,018",18-VI-2018 / Ciutadella de Menorca (Illes Balears),Illes Balears,1,E.P.M.,943,34,34,1,Venezuela,0,0,0,España,1,1,1,36,39,Cónyuges,1,1,Inmersión,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 17 / 2018,"2,018",19-VI-2018 / O Porriño (Pontevedra),Pontevedra,1,M.M.M.A.,944,57,26,2,España,1,1,1,España,1,1,1,46,55,Ex cónyuges,0,0,Arma de fuego,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 18 / 2018,"2,018",25-VI-2018 / Zaragoza,Zaragoza,1,R.D.P.,945,24,20,16,España,1,1,1,España,1,1,1,36,40,Compañeros,1,0,Estrangulamiento,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 19 / 2018,"2,018",6-VII-2018 / Madrid,Madrid,1,M.J.A.A.,946,99,99,49,Paraguay,0,0,0,Cuba,0,0,0,47,43,Ex novios,0,0,Asfixia,2,1,0,0,Dey¡tenido,Sí,Sí,0,1,0,1,1
+Víctima no 20 / 2018,"2,018",6-VII-2018 / Langreo,Langreo,1,M.I.F.A.,947,25,25,1,España,1,1,1,España,1,1,1,84,88,Cónyuges,1,1,Arma blanca,3,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 21 / 2018,"2,018",7-VII-2018 / Lepe (Huelva),Huelva,1,C.M.,948,190,7,2,Rumanía,1,0,0,Rumanía,1,0,0,24,33,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 22 / 2018,"2,018",9-VII-2018 / Collado Villalba (Madrid),Madrid,1,A.I.,949,100,100,4,Rumanía,1,0,0,Rumanía,1,0,0,48,48,Compañeros,1,0,Golpes con objeto,,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 23 / 2018,"2,018",16-VII-2018 / Granollers (Barcelona),Barcelona,0,V.A.R.A.,950,72,36,2,Bolivia,0,0,0,Rep. Dominicana,0,0,0,25,37,Cónyuges,1,1,,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 24 / 2018,"2,018",16-VII-2018 / La Orotava (Santa Cruz de Tenerife),Santa Cruz de Tenerife,1,P.T.M.L.,951,147,89,4,España,1,1,1,España,1,1,1,40,45,Cónyuges,1,1,Asfixia,3,1,3,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 25 / 2018,"2,018",18-VII-2018 / A Coruña,A Coruña,1,M.J.M.A.,952,58,20,5,Portugal,1,1,0,España,1,1,1,57,53,Cónyuges,1,1,Arma blanca,,0,,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 26 / 2018,"2,018",24-VII-2018 / Astorga (León),León,1,M.I.A.L.,953,47,12,1,España,1,1,1,España,1,1,1,62,69,Cónyuges,1,1,Arma de fuego,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 27 / 2018,"2,018",6-VIII-2018 / Barcelona,Barcelona,0,M.P.M.P.,954,148,90,23,España,1,1,1,España,1,1,1,78,82,Cónyuges,1,1,Arma blanca,2,1,0,0,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 28 / 2018,"2,018",7-VIII-2018 / Terrassa (Barcelona),Barcelona,0,M.B.V.,955,149,91,6,España,1,1,1,España,1,1,1,49,54,Ex compañeros,0,0,,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 29 / 2018,"2,018",13-VII-2018 / Madrid,Madrid,1,H.J.P.B.,956,101,101,50,Honduras,0,0,0,España,1,1,1,25,45,Compañeros,1,0,,2,1,2,1,Detenido,No,No,0,0,0,1,1
+Víctima no 30 / 2018,"2,018",14-VIII-2018 / Dúrcal (Granada),Granada,1,L.G.J.,957,191,33,1,España,1,1,1,Marruecos,0,0,0,20,39,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 31 / 2018,"2,018",19-VIII-2019 / Cabana de Bergantiños (A Coruña),A Coruña,1,A.B.V.O.,958,59,21,1,España,1,1,1,España,1,1,1,50,56,Cónyuges,1,1,Arma de fuego,2,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 32 / 2018,"2,018",23-VIII-2018 / Barcelona,Barcelona,0,M.E.I.,959,150,92,24,España,1,1,1,España,1,1,1,35,27,Compañeros,1,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 33 / 2018,"2,018",27-VIII-2018 / Orihuela (Alicante),Alicante,1,I.P.H.,960,123,54,5,Bulgaria,1,0,0,Bulgaria,1,0,0,61,58,Compañeros,1,0,Asfixia,0,0,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 34 / 2018,"2,018",30-VIII-2018 / Huarte (Navarra),Navarra,1,N.B.,961,11,11,1,Ucrania,1,0,0,Ucrania,1,0,0,38,41,Cónyuges,1,1,Golpes,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 35 / 2018,"2,018",2-IX-2018 / Borriol (Castelló),Castelló,1,E.B.F.,962,124,15,1,España,1,1,1,España,1,1,1,34,40,Compañeros,1,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 36 / 2018,"2,018",6-IX-2018 / Zaragoza,Zaragoza,1,M.D.M.H.,963,25,21,17,España,1,1,1,España,1,1,1,68,67,Cónyuges,1,1,Arma blanca,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 37 / 2018,"2,018",9-IX-2018 / El Franco (Asturias),Asturias,1,Y.M.F.,964,26,26,1,España,1,1,1,Brasil,0,0,0,29,51,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 38 / 2018,"2,018",10-IX-2018 / Madrid,Madrid,1,J.L.R.,965,102,102,51,R. Dominicana,0,0,0,R. Dominicana,0,0,0,32,48,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 39 / 2018,"2,018",15-IX-2018 / Barcelona,Barcelona,0,M.Q.C.,966,151,93,25,España,1,1,1,España,1,1,1,71,81,Cónyuges,1,1,Golpes con objeto,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 40 / 2018,"2,018",21-XI-2018 / Úbeda (Jaén),Jaén,1,M.A.E.J.,967,192,15,3,España,1,1,1,España,1,1,1,41,51,Ex compañeros,0,0,Estrangulamiento,4,1,3,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 41 / 2018,"2,018",24-IX-2018 / Roquetas de Mar (Almería),Almería,1,A.B.,968,193,35,7,Marruecos,0,0,0,Mauritania,0,0,0,28,30,Compañeros,1,0,Estrangulamiento,4,1,4,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 42 / 2018,"2,018",25-IX-2018 / Maracena (Granada),Granada,1,N.A.M.,969,194,34,1,España,1,1,1,España,1,1,1,39,49,Ex cónyuges,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 43 / 2018,"2,018",25-IX-2018 / Bilbao (Bizkaia),Bizkaia,0,M.M.,970,34,21,7,Senegal,0,0,0,Senegal,0,0,0,25,38,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 44 / 2018,"2,018",27-IX-2018 / Torrox (Málaga),Málaga,1,M.C.S.,971,195,39,2,España,1,1,1,España,1,1,1,44,46,Compañeros,1,0,Arma blanca,2,1,2,1,Detenido,Sí,Sí,0,1,0,1,1
+Víctima no 45 / 2018,"2,018",6-X-2018 / Sant Joan Les Fonts (Girona),Girona,0,A.M.G.M.,972,152,22,1,España,1,1,1,España,1,1,1,48,48,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,Sí,Sí,0,1,0,1,1
+Víctima no 46 / 2018,"2,018",11-X-2018 / Arganda del Rey (Madrid),Madrid,1,M.J.P.D.M.,973,103,103,3,España,1,1,1,España,1,1,1,67,70,Cónyuges,1,1,Golpes con objeto,4,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 47 / 2018,"2,018",16-X-2018 / Pamplona (Navarra),Navarra,1,Y.J.G.,974,12,12,4,España,1,1,1,España,1,1,1,50,47,Compañeros,1,0,Quemada,0,0,0,0,Detenido,Sí,No,1,1,1,1,1
+Víctima no 48 / 2018,"2,018",23-X-2018 / Sevilla,Sevilla,1,F.O.,975,196,33,10,Marruecos,0,0,0,España,1,1,1,35,51,Ex compañeros,0,0,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 49 / 2018,"2,018",16-XI-2018 / Palma de Mallorca,Palma de Mallorca,1,S.R.M.,976,35,35,14,España,1,1,1,España,1,1,1,36,45,Ex compañeros,0,0,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 50 / 2018,"2,018",25-XI-2018 / Monzón (Huesca),Huesca,1,R.D.,977,26,3,1,Senegal,0,0,0,Senegal,0,0,0,38,48,Ex cónyuges,0,0,Arma blanca,4,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 51 / 2018,"2,018",25-XI-2018 / Alcorcón (Madrid),Madrid,1,D.M.D.,978,104,104,2,Rumanía,1,0,0,España,1,1,1,17,22,Ex novios,0,0,Arma blanca,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 52 / 2018,"2,018",15-XII-2018 / Manresa (Barcelona),Barcelona,0,S.H.G.,979,153,94,1,España,1,1,1,España,1,1,1,57,64,Cónyuges,1,1,Omisión ayuda,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 53 / 2018,"2,018",16-XII-2018 / Barbastro (Huesca),Huesca,1,L.S.P.,980,27,4,1,España,1,1,1,España,1,1,1,83,89,Cónyuges,1,1,Arma blanca,5,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 54 / 2018,"2,018",25-XII-2018 / Cartagena (Murcia),Murcia,1,M.D.S.R.,981,29,29,28,España,1,1,1,España,1,1,1,54,56,Compañeros,1,0,,3,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 1 / 2019,"2,019",1-I-2019 / Teguise (Las Palmas),Las Palmas,1,R.C.N.R.,982,63,27,1,Paraguay,0,0,0,España,1,1,1,28,41,Cónyuges,1,1,Arma blanca,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 2 / 2019,"2,019",3-I-2019 / Laredo (Cantabria),Cantabria,1,R.A.C.S.,983,9,9,1,R. Dominicana,0,0,0,Ecuador,0,0,0,26,29,Ex compañeros,0,0,Arma blanca,1,1,1,1,Se entrega,No,No,0,0,0,1,1
+Víctima no 3 / 2019,"2,019",12-I-2019 / Fuengirola (Málaga),Málaga,1,L.M.G.,984,197,40,3,España,1,1,1,Alemania,1,1,0,47,50,Ex compañeros,0,0,Arma blanca,1,1,1,1,Detenido,No,No,0,0,0,1,1
+Víctima no 4 / 2019,"2,019",14-I-2019 / Toreno (León),León,1,E.M.P.,985,48,13,1,España,1,1,1,España,1,1,1,95,95,Cónyuges,1,1,Golpes,5,1,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 5 / 2019,"2,019",16-I-2019 / San Cristóbal de la Laguna (S. C. de Tenerife),S. C. de Tenerife,1,M.S.B.C.,986,64,37,6,España,1,1,1,España,1,1,1,48,53,Ex compañeros,0,0,Incendio,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 6 / 2019,"2,019",17-I-2019 / Zaragoza,Zaragoza,1,R.P.S.C.,987,28,22,18,España,1,1,1,España,1,1,1,47,49,Novios,1,0,Arma blanca,1,1,1,1,Suicidio,Sí,No,1,1,1,1,1
+Víctima no 7 / 2019,"2,019",26-I-2019 / Dos Hermanas (Sevilla),Sevilla,1,R.R.R.,988,198,34,3,España,1,1,1,España,1,1,1,66,67,Cónyuges,1,1,Golpes con objeto,3,1,0,0,Se entrega,No,No,0,0,0,1,1
+Víctima no 8 / 2019,"2,019",30-I-2019 / Reus (Tarragona),Tarragona,1,K.M.Q.M.,989,154,28,7,Ecuador,0,0,0,R. Dominicana,0,0,0,17,19,Compañeros,1,0,Arma blanca,0,0,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 9 / 2019,"2,019",2-II-2019 / Santa Cruz de Tenerife,Santa Cruz de Tenerife,1,R.M.C.H.,990,65,38,7,España,1,1,1,España,1,1,1,60,58,Compañeros,1,0,Golpes,0,0,0,0,Intento suicidio,Sí,No,1,1,1,1,1
+Víctima no 10 / 2019,"2,019",7-II-2019 / Alcalá de Henares (Madrid),Madrid,1,D.O.L.,991,105,105,3,España,1,1,1,España,1,1,1,22,42,Compañeros,1,0,,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 11 / 2019,"2,019",9-II-2019 / Alcoi (Alicante),Alicante,1,S.C.M.,992,125,55,2,España,1,1,1,España,1,1,1,29,36,Compañeros,1,0,Arma blanca,5,1,5,1,Detenido,No,No,0,0,0,1,1
+Víctima no 12 / 2019,"2,019",17-II-2019 / Vinaròs (Castelló),Castelló,1,N.S.A.,993,126,16,3,Moldavia,1,0,0,Rumanía,1,0,0,27,22,Compañeros,1,0,,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 13 / 2019,"2,019",9-III-2019 / Estepona (Málaga),Málaga,1,A.T.N.,994,199,41,2,España,1,1,1,Reino Unido,1,1,0,58,55,Cónyuges,1,1,Arma blanca,3,1,1,1,Intento suicidio,No,No,0,0,0,1,1
+Víctima no 14 / 2019,"2,019",10-III-2019 / Valga (Pontevedra),Pontevedra,1,M.J.A.G.,995,60,27,1,España,1,1,1,España,1,1,1,43,46,Cónyuges,1,1,Arma de fuego,2,1,0,0,Suicidio,No,No,0,0,0,1,1
+Víctima no 15 / 2019,"2,019",25-III-2019 / Loeches (Madrid),Madrid,1,M.C.A.C.,996,106,106,1,Perú,0,0,0,Perú,0,0,0,38,47,Cónyuges,1,1,Arma blanca,2,1,2,1,Suicidio,No,No,0,0,0,1,1
+Víctima no 16 / 2019,"2,019",31-III-2019 / Almería,Almería,1,M.D.M.M.,997,200,36,7,España,1,1,1,España,1,1,1,39,49,Ex novios,0,0,Arma blanca,1,1,1,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 17 / 2019,"2,019",1-IV-2019 / Rojales (Alicante),Alicante,1,A.S.S.,998,127,56,1,Hungría,1,0,0,Hungría,1,0,0,39,49,Compañeros,1,0,Golpes,0,0,0,0,Detenido,No,No,0,0,0,1,1
+Víctima no 18 / 2019,"2,019",11-IV-2019 / Mogán (Las Palmas),Las Palmas,1,M.B.F.,999,66,28,3,Suecia,1,1,0,Suecia,1,1,0,42,45,Compañeros,1,0,Golpes,2,1,2,1,Detenido,Sí,No,1,1,1,1,1
+Víctima no 19 / 2019,"2,019",20-IV-2019 / Olot (Girona),Girona,0,I.L.L.,1000,155,23,2,España,1,1,1,España,1,1,1,44,38,Novios,1,0,Arma de fuego,2,1,1,1,Intento suicidio,No,No,0,0,0,1,1
